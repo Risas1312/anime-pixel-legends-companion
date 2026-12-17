@@ -1,0 +1,52 @@
+{
+ "order": [
+  "Fire",
+  "Nature",
+  "Water",
+  "Light",
+  "Dark"
+ ],
+ "chart": {
+  "Fire": {
+   "Fire": "?",
+   "Nature": "x2",
+   "Water": "x0.5",
+   "Light": "x1",
+   "Dark": "x1"
+  },
+  "Nature": {
+   "Fire": "x0.5",
+   "Nature": "?",
+   "Water": "x2",
+   "Light": "x1",
+   "Dark": "x1"
+  },
+  "Water": {
+   "Fire": "x2",
+   "Nature": "x0.5",
+   "Water": "?",
+   "Light": "x1",
+   "Dark": "x1"
+  },
+  "Light": {
+   "Fire": "x1",
+   "Nature": "x1",
+   "Water": "x1",
+   "Light": "?",
+   "Dark": "x2"
+  },
+  "Dark": {
+   "Fire": "x1",
+   "Nature": "x1",
+   "Water": "x1",
+   "Light": "x2",
+   "Dark": "?"
+  }
+ },
+ "rules": [
+  "Fire beats Nature, Nature beats Water, Water beats Fire: double damage, and half damage back.",
+  "Light and Dark deal double damage to each other.",
+  "Light and Dark deal normal damage to and from Fire, Water and Nature.",
+  "Same element against same element is not written in the game. A question mark indicates an unconfirmed multiplier."
+ ]
+}

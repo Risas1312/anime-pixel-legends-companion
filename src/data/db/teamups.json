@@ -1,0 +1,801 @@
+[
+ {
+  "id": "siblings-bond",
+  "name": "Siblings' Bond",
+  "heroes": [
+   "Checkered Swordsman",
+   "Bamboo Demon Girl"
+  ],
+  "heroSlugs": [
+   "checkered-swordsman",
+   "bamboo-demon-girl"
+  ],
+  "rarities": [
+   "Rare"
+  ],
+  "bonusText": "+70% ATK, +50% max HP and +15% lifesteal",
+  "mods": {
+   "atkPct": 70,
+   "hpPct": 50,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 15,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "thunder-and-beast",
+  "name": "Thunder and Beast",
+  "heroes": [
+   "Thunder Swordsman",
+   "Boar Swordsman"
+  ],
+  "heroSlugs": [
+   "thunder-swordsman",
+   "boar-swordsman"
+  ],
+  "rarities": [
+   "Rare"
+  ],
+  "bonusText": "+70% ATK, +25% attack speed and +25% crit chance",
+  "mods": {
+   "atkPct": 70,
+   "hpPct": 0,
+   "atkSpeedPct": 25,
+   "critPct": 25,
+   "critDmgPct": 0,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "best-friends",
+  "name": "Best Friends",
+  "heroes": [
+   "Jungle Boy",
+   "Silver Assassin"
+  ],
+  "heroSlugs": [
+   "jungle-boy",
+   "silver-assassin"
+  ],
+  "rarities": [
+   "Rare",
+   "Epic"
+  ],
+  "bonusText": "+65% ATK, +20% attack speed and +40% crit damage",
+  "mods": {
+   "atkPct": 65,
+   "hpPct": 0,
+   "atkSpeedPct": 20,
+   "critPct": 0,
+   "critDmgPct": 40,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "sniper-and-doctor",
+  "name": "Sniper and Doctor",
+  "heroes": [
+   "Goggle Slinger",
+   "Reindeer Doctor"
+  ],
+  "heroSlugs": [
+   "goggle-slinger",
+   "reindeer-doctor"
+  ],
+  "rarities": [
+   "Rare",
+   "Epic"
+  ],
+  "bonusText": "+60% ATK, +50% max HP and dodges 20% of attacks",
+  "mods": {
+   "atkPct": 60,
+   "hpPct": 50,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 20,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "guild-mates",
+  "name": "Guild Mates",
+  "heroes": [
+   "Tide Witch",
+   "Sky Dragon Slayer"
+  ],
+  "heroSlugs": [
+   "tide-witch",
+   "sky-dragon-slayer"
+  ],
+  "rarities": [
+   "Rare",
+   "Epic"
+  ],
+  "bonusText": "+60% ATK, +25% energy gain and +40% special damage",
+  "mods": {
+   "atkPct": 60,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 40,
+   "energyGainPct": 25,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "flame-and-butterfly",
+  "name": "Flame and Butterfly",
+  "heroes": [
+   "Flame Pillar",
+   "Butterfly Swordswoman"
+  ],
+  "heroSlugs": [
+   "flame-pillar",
+   "butterfly-swordswoman"
+  ],
+  "rarities": [
+   "Epic",
+   "Rare"
+  ],
+  "bonusText": "+60% ATK, +30% max HP and +20% crit chance",
+  "mods": {
+   "atkPct": 60,
+   "hpPct": 30,
+   "atkSpeedPct": 0,
+   "critPct": 20,
+   "critDmgPct": 0,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "monster-trio",
+  "name": "Monster Trio",
+  "heroes": [
+   "Rubber Pirate",
+   "Three-Sword Swordsman",
+   "Black Leg Cook"
+  ],
+  "heroSlugs": [
+   "rubber-pirate",
+   "three-sword-swordsman",
+   "black-leg-cook"
+  ],
+  "rarities": [
+   "Legendary",
+   "Epic",
+   "Rare"
+  ],
+  "bonusText": "+55% ATK, +20% attack speed and +30% crit damage",
+  "mods": {
+   "atkPct": 55,
+   "hpPct": 0,
+   "atkSpeedPct": 20,
+   "critPct": 0,
+   "critDmgPct": 30,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": true
+ },
+ {
+  "id": "the-vessel-and-the-king",
+  "name": "The Vessel and the King",
+  "heroes": [
+   "Pink Brawler",
+   "Cursed King"
+  ],
+  "heroSlugs": [
+   "pink-brawler",
+   "cursed-king"
+  ],
+  "rarities": [
+   "Rare",
+   "Legendary"
+  ],
+  "bonusText": "+50% ATK, +30% crit chance and +40% crit damage. When a wave starts, every enemy gets Weaken (25% for 8 seconds)",
+  "mods": {
+   "atkPct": 50,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 30,
+   "critDmgPct": 40,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": "When a wave starts, every enemy gets Weaken (25% for 8 seconds)",
+  "trio": false
+ },
+ {
+  "id": "earths-defenders",
+  "name": "Earth's Defenders",
+  "heroes": [
+   "Spiky Martial Artist",
+   "Proud Prince",
+   "Verdant Healer"
+  ],
+  "heroSlugs": [
+   "spiky-martial-artist",
+   "proud-prince",
+   "verdant-healer"
+  ],
+  "rarities": [
+   "Legendary",
+   "Epic",
+   "Rare"
+  ],
+  "bonusText": "+50% ATK, +25% crit chance and +40% special damage",
+  "mods": {
+   "atkPct": 50,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 25,
+   "critDmgPct": 0,
+   "specialDmgPct": 40,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": true
+ },
+ {
+  "id": "colonel-and-hawks-eye",
+  "name": "Colonel and Hawk's Eye",
+  "heroes": [
+   "Snap Flame",
+   "Golden Marksman"
+  ],
+  "heroSlugs": [
+   "snap-flame",
+   "golden-marksman"
+  ],
+  "rarities": [
+   "Legendary",
+   "Rare"
+  ],
+  "bonusText": "+50% ATK, +20% crit chance and +40% special damage",
+  "mods": {
+   "atkPct": 50,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 20,
+   "critDmgPct": 0,
+   "specialDmgPct": 40,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "beast-hosts",
+  "name": "Beast Hosts",
+  "heroes": [
+   "Orange Ninja",
+   "Sand Ninja"
+  ],
+  "heroSlugs": [
+   "orange-ninja",
+   "sand-ninja"
+  ],
+  "rarities": [
+   "Legendary",
+   "Rare"
+  ],
+  "bonusText": "+50% ATK, +40% max HP and takes 20% less damage",
+  "mods": {
+   "atkPct": 50,
+   "hpPct": 40,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 20,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "gang-star-and-gunman",
+  "name": "Gang-Star and Gunman",
+  "heroes": [
+   "Golden Gangstar",
+   "Checker Gunner"
+  ],
+  "heroSlugs": [
+   "golden-gangstar",
+   "checker-gunner"
+  ],
+  "rarities": [
+   "Legendary",
+   "Rare"
+  ],
+  "bonusText": "+50% ATK, +30% crit chance and +20% lifesteal",
+  "mods": {
+   "atkPct": 50,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 30,
+   "critDmgPct": 0,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 20,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "classmates",
+  "name": "Classmates",
+  "heroes": [
+   "Blindfold Sorcerer",
+   "Reverse Cursed Doctor"
+  ],
+  "heroSlugs": [
+   "blindfold-sorcerer",
+   "reverse-cursed-doctor"
+  ],
+  "rarities": [
+   "Legendary",
+   "Rare"
+  ],
+  "bonusText": "+45% ATK, +25% energy gain and +40% special damage",
+  "mods": {
+   "atkPct": 45,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 40,
+   "energyGainPct": 25,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "brothers-of-the-crimson-eye",
+  "name": "Brothers of the Crimson Eye",
+  "heroes": [
+   "Lightning Avenger",
+   "Crow Ninja"
+  ],
+  "heroSlugs": [
+   "lightning-avenger",
+   "crow-ninja"
+  ],
+  "rarities": [
+   "Legendary",
+   "Epic"
+  ],
+  "bonusText": "+45% ATK, +30% crit chance and +35% special damage",
+  "mods": {
+   "atkPct": 45,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 30,
+   "critDmgPct": 0,
+   "specialDmgPct": 35,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "floor-guardians",
+  "name": "Floor Guardians",
+  "heroes": [
+   "True Vampire",
+   "Arch-Devil"
+  ],
+  "heroSlugs": [
+   "true-vampire",
+   "arch-devil"
+  ],
+  "rarities": [
+   "Legendary"
+  ],
+  "bonusText": "+45% ATK, +35% special damage and +25% lifesteal",
+  "mods": {
+   "atkPct": 45,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 35,
+   "energyGainPct": 0,
+   "lifestealPct": 25,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "ill-protect-you",
+  "name": "I'll Protect You",
+  "heroes": [
+   "Orange Reaper",
+   "Hairpin Healer"
+  ],
+  "heroSlugs": [
+   "orange-reaper",
+   "hairpin-healer"
+  ],
+  "rarities": [
+   "Epic",
+   "Legendary"
+  ],
+  "bonusText": "+45% ATK, +30% max HP and +30% special damage",
+  "mods": {
+   "atkPct": 45,
+   "hpPct": 30,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 30,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "explosion-party",
+  "name": "Explosion Party",
+  "heroes": [
+   "Crimson Witch",
+   "Crusader Knight",
+   "Water Goddess"
+  ],
+  "heroSlugs": [
+   "crimson-witch",
+   "crusader-knight",
+   "water-goddess"
+  ],
+  "rarities": [
+   "Legendary",
+   "Epic"
+  ],
+  "bonusText": "+45% ATK, +35% special damage and takes 20% less damage",
+  "mods": {
+   "atkPct": 45,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 35,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 20,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": true
+ },
+ {
+  "id": "the-inherited-mask",
+  "name": "The Inherited Mask",
+  "heroes": [
+   "Tempest Slime",
+   "Masked Flame Swordswoman"
+  ],
+  "heroSlugs": [
+   "tempest-slime",
+   "masked-flame-swordswoman"
+  ],
+  "rarities": [
+   "Mythic"
+  ],
+  "bonusText": "+35% ATK, +30% crit damage and +25% special damage. When a wave starts, every enemy gets Armor Break (25% for 8 seconds)",
+  "mods": {
+   "atkPct": 35,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 30,
+   "specialDmgPct": 25,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": "When a wave starts, every enemy gets Armor Break (25% for 8 seconds)",
+  "trio": false
+ },
+ {
+  "id": "promise-of-the-wizard-king",
+  "name": "Promise of the Wizard King",
+  "heroes": [
+   "Anti-Magic Swordsman",
+   "Wind Spirit Mage"
+  ],
+  "heroSlugs": [
+   "anti-magic-swordsman",
+   "wind-spirit-mage"
+  ],
+  "rarities": [
+   "Mythic"
+  ],
+  "bonusText": "+35% ATK, +20% crit chance and +30% special damage. When a wave starts, every enemy gets Weaken (25% for 8 seconds)",
+  "mods": {
+   "atkPct": 35,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 20,
+   "critDmgPct": 0,
+   "specialDmgPct": 30,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": "When a wave starts, every enemy gets Weaken (25% for 8 seconds)",
+  "trio": false
+ },
+ {
+  "id": "two-strays",
+  "name": "Two Strays",
+  "heroes": [
+   "Sawtooth Hound",
+   "Crimson Hound"
+  ],
+  "heroSlugs": [
+   "sawtooth-hound",
+   "crimson-hound"
+  ],
+  "rarities": [
+   "Mythic"
+  ],
+  "bonusText": "+35% ATK, +20% max HP and +25% special damage. When a wave starts, every enemy gets Bleed (8% ATK a second for 8 seconds)",
+  "mods": {
+   "atkPct": 35,
+   "hpPct": 20,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 25,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": "When a wave starts, every enemy gets Bleed (8% ATK a second for 8 seconds)",
+  "trio": false
+ },
+ {
+  "id": "hero-and-monster",
+  "name": "Hero and Monster",
+  "heroes": [
+   "Hero Hunter",
+   "Bald Hero"
+  ],
+  "heroSlugs": [
+   "hero-hunter",
+   "bald-hero"
+  ],
+  "rarities": [
+   "Mythic",
+   "Legendary"
+  ],
+  "bonusText": "+35% ATK and +30% crit damage. When a wave starts, every enemy gets Weaken (25% for 8 seconds)",
+  "mods": {
+   "atkPct": 35,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 30,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": "When a wave starts, every enemy gets Weaken (25% for 8 seconds)",
+  "trio": false
+ },
+ {
+  "id": "supreme-being-and-overseer",
+  "name": "Supreme Being and Overseer",
+  "heroes": [
+   "Sorcerer King",
+   "Pure-White Devil"
+  ],
+  "heroSlugs": [
+   "sorcerer-king",
+   "pure-white-devil"
+  ],
+  "rarities": [
+   "Mythic"
+  ],
+  "bonusText": "+30% ATK, +30% special damage and takes 20% less damage",
+  "mods": {
+   "atkPct": 30,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 30,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 20,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ },
+ {
+  "id": "brothers-of-the-flame",
+  "name": "Brothers of the Flame",
+  "heroes": [
+   "Devil's Footprints",
+   "Ashen Knight Commander"
+  ],
+  "heroSlugs": [
+   "devils-footprints",
+   "ashen-knight-commander"
+  ],
+  "rarities": [
+   "Mythic"
+  ],
+  "bonusText": "+30% ATK, +20% attack speed and +25% special damage. When a wave starts, every enemy gets Slow (25% for 8 seconds)",
+  "mods": {
+   "atkPct": 30,
+   "hpPct": 0,
+   "atkSpeedPct": 20,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 25,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": "When a wave starts, every enemy gets Slow (25% for 8 seconds)",
+  "trio": false
+ },
+ {
+  "id": "band-of-the-hawk",
+  "name": "Band of the Hawk",
+  "heroes": [
+   "White Hawk",
+   "Black Swordsman"
+  ],
+  "heroSlugs": [
+   "white-hawk",
+   "black-swordsman"
+  ],
+  "rarities": [
+   "Mythic"
+  ],
+  "bonusText": "+30% ATK and +25% special damage. When a wave starts, every enemy gets Armor Break (25% for 8 seconds)",
+  "mods": {
+   "atkPct": 30,
+   "hpPct": 0,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 25,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": "When a wave starts, every enemy gets Armor Break (25% for 8 seconds)",
+  "trio": false
+ },
+ {
+  "id": "magus-and-bride",
+  "name": "Magus and Bride",
+  "heroes": [
+   "Thorn Mage",
+   "Sleigh Beggy"
+  ],
+  "heroSlugs": [
+   "thorn-mage",
+   "sleigh-beggy"
+  ],
+  "rarities": [
+   "Mythic",
+   "Legendary"
+  ],
+  "bonusText": "+30% ATK and +20% max HP",
+  "mods": {
+   "atkPct": 30,
+   "hpPct": 20,
+   "atkSpeedPct": 0,
+   "critPct": 0,
+   "critDmgPct": 0,
+   "specialDmgPct": 0,
+   "energyGainPct": 0,
+   "lifestealPct": 0,
+   "dodgePct": 0,
+   "damageReductionPct": 0,
+   "defensePct": 0
+  },
+  "effect": null,
+  "trio": false
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "name": "Void Monarch",
+  "sprite": "crest-void-monarch.webp",
+  "rarity": "Secret",
+  "rate": "0.0005%",
+  "stats": "+30% HP · +25% Attack · +25% Special · +15% Defense · +15% Speed · +20% Energy Gain"
+ },
+ {
+  "name": "Celestial Sovereign",
+  "sprite": "crest-celestial-sovereign.webp",
+  "rarity": "Secret",
+  "rate": "0.0005%",
+  "stats": "+40% HP · +20% Attack · +20% Special · +25% Defense · +10% Speed · +25% Energy Gain"
+ },
+ {
+  "name": "Drums of Liberation",
+  "sprite": "crest-drums-of-liberation.webp",
+  "rarity": "Mythic",
+  "rate": "0.033%",
+  "stats": "+30% Attack · +25% Speed · +10% Dodge Chance"
+ },
+ {
+  "name": "Twin Dragon Sovereign",
+  "sprite": "crest-twin-dragon-sovereign.webp",
+  "rarity": "Mythic",
+  "rate": "0.033%",
+  "stats": "+40% Special · +30% Energy Gain · +12% Critical Chance"
+ },
+ {
+  "name": "Moonlight Miracle",
+  "sprite": "crest-moonlight-miracle.webp",
+  "rarity": "Mythic",
+  "rate": "0.033%",
+  "stats": "+45% HP · +15% Defense · +5% Lifesteal"
+ },
+ {
+  "name": "Perfect Susanoo",
+  "sprite": "crest-perfect-susanoo.webp",
+  "rarity": "Legendary",
+  "rate": "0.33%",
+  "stats": "+25% Attack · +12% Defense"
+ },
+ {
+  "name": "Phoenix of Rebirth",
+  "sprite": "crest-phoenix-of-rebirth.webp",
+  "rarity": "Legendary",
+  "rate": "0.33%",
+  "stats": "+20% Attack · +4% Lifesteal"
+ },
+ {
+  "name": "Eternal Dragon",
+  "sprite": "crest-eternal-dragon.webp",
+  "rarity": "Legendary",
+  "rate": "0.33%",
+  "stats": "+30% HP · +10% Defense"
+ },
+ {
+  "name": "Frozen Soul",
+  "sprite": "crest-frozen-soul.webp",
+  "rarity": "Epic",
+  "rate": "3.33%",
+  "stats": "+20% Special · +15% Energy Gain"
+ },
+ {
+  "name": "Sharingan",
+  "sprite": "crest-sharingan.webp",
+  "rarity": "Epic",
+  "rate": "3.33%",
+  "stats": "+8% Critical Chance · +5% Dodge Chance"
+ },
+ {
+  "name": "Water Breathing",
+  "sprite": "crest-water-breathing.webp",
+  "rarity": "Epic",
+  "rate": "3.33%",
+  "stats": "+15% Speed · +10% Attack"
+ },
+ {
+  "name": "Thunder Breathing",
+  "sprite": "crest-thunder-breathing.webp",
+  "rarity": "Common",
+  "rate": "29.63%",
+  "stats": "+10% Attack"
+ },
+ {
+  "name": "Wings of Freedom",
+  "sprite": "crest-wings-of-freedom.webp",
+  "rarity": "Common",
+  "rate": "29.63%",
+  "stats": "+8% Speed"
+ },
+ {
+  "name": "Will of Fire",
+  "sprite": "crest-will-of-fire.webp",
+  "rarity": "Common",
+  "rate": "29.63%",
+  "stats": "+15% HP"
+ }
+]

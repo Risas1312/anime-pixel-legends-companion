@@ -1,0 +1,344 @@
+[
+ {
+  "id": "void-monarch",
+  "name": "Void Monarch",
+  "rarity": "Secret",
+  "rollChancePct": 0.0005,
+  "rate": "0.0005%",
+  "stats": [
+   [
+    "hpPct",
+    30
+   ],
+   [
+    "atkPct",
+    25
+   ],
+   [
+    "specialDmgPct",
+    25
+   ],
+   [
+    "defensePct",
+    15
+   ],
+   [
+    "atkSpeedPct",
+    15
+   ],
+   [
+    "energyGainPct",
+    20
+   ]
+  ],
+  "text": "+30% HP, +25% ATK, +25% special, +15% defense, +15% speed, +20% energy gain",
+  "sprite": "/assets/crests/void-monarch.webp",
+  "core": true,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "celestial-sovereign",
+  "name": "Celestial Sovereign",
+  "rarity": "Secret",
+  "rollChancePct": 0.0005,
+  "rate": "0.0005%",
+  "stats": [
+   [
+    "hpPct",
+    40
+   ],
+   [
+    "atkPct",
+    20
+   ],
+   [
+    "specialDmgPct",
+    20
+   ],
+   [
+    "defensePct",
+    25
+   ],
+   [
+    "atkSpeedPct",
+    10
+   ],
+   [
+    "energyGainPct",
+    25
+   ]
+  ],
+  "text": "+40% HP, +20% ATK, +20% special, +25% defense, +10% speed, +25% energy gain",
+  "sprite": "/assets/crests/celestial-sovereign.webp",
+  "core": false,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "drums-of-liberation",
+  "name": "Drums of Liberation",
+  "rarity": "Mythic",
+  "rollChancePct": 0.033,
+  "rate": "0.033%",
+  "stats": [
+   [
+    "atkPct",
+    30
+   ],
+   [
+    "atkSpeedPct",
+    25
+   ],
+   [
+    "dodgePct",
+    10
+   ]
+  ],
+  "text": "+30% ATK, +25% speed, +10% dodge chance",
+  "sprite": "/assets/crests/drums-of-liberation.webp",
+  "core": true,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "twin-dragon-sovereign",
+  "name": "Twin Dragon Sovereign",
+  "rarity": "Mythic",
+  "rollChancePct": 0.033,
+  "rate": "0.033%",
+  "stats": [
+   [
+    "specialDmgPct",
+    40
+   ],
+   [
+    "energyGainPct",
+    30
+   ],
+   [
+    "critPct",
+    12
+   ]
+  ],
+  "text": "+40% special, +30% energy gain, +12% crit chance",
+  "sprite": "/assets/crests/twin-dragon-sovereign.webp",
+  "core": true,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "moonlight-miracle",
+  "name": "Moonlight Miracle",
+  "rarity": "Mythic",
+  "rollChancePct": 0.033,
+  "rate": "0.033%",
+  "stats": [
+   [
+    "hpPct",
+    45
+   ],
+   [
+    "defensePct",
+    15
+   ],
+   [
+    "lifestealPct",
+    5
+   ]
+  ],
+  "text": "+45% HP, +15% defense, +5% lifesteal",
+  "sprite": "/assets/crests/moonlight-miracle.webp",
+  "core": true,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "perfect-susanoo",
+  "name": "Perfect Susanoo",
+  "rarity": "Legendary",
+  "rollChancePct": 0.33,
+  "rate": "0.33%",
+  "stats": [
+   [
+    "atkPct",
+    25
+   ],
+   [
+    "defensePct",
+    12
+   ]
+  ],
+  "text": "+25% ATK, +12% defense",
+  "sprite": "/assets/crests/perfect-susanoo.webp",
+  "core": false,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "phoenix-of-rebirth",
+  "name": "Phoenix of Rebirth",
+  "rarity": "Legendary",
+  "rollChancePct": 0.33,
+  "rate": "0.33%",
+  "stats": [
+   [
+    "atkPct",
+    20
+   ],
+   [
+    "lifestealPct",
+    4
+   ]
+  ],
+  "text": "+20% ATK, +4% lifesteal",
+  "sprite": "/assets/crests/phoenix-of-rebirth.webp",
+  "core": false,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "eternal-dragon",
+  "name": "Eternal Dragon",
+  "rarity": "Legendary",
+  "rollChancePct": 0.33,
+  "rate": "0.33%",
+  "stats": [
+   [
+    "hpPct",
+    30
+   ],
+   [
+    "defensePct",
+    10
+   ]
+  ],
+  "text": "+30% HP, +10% defense",
+  "sprite": "/assets/crests/eternal-dragon.webp",
+  "core": true,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "frozen-soul",
+  "name": "Frozen Soul",
+  "rarity": "Epic",
+  "rollChancePct": 3.33,
+  "rate": "3.33%",
+  "stats": [
+   [
+    "specialDmgPct",
+    20
+   ],
+   [
+    "energyGainPct",
+    15
+   ]
+  ],
+  "text": "+20% special, +15% energy gain",
+  "sprite": "/assets/crests/frozen-soul.webp",
+  "core": false,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "sharingan",
+  "name": "Sharingan",
+  "rarity": "Epic",
+  "rollChancePct": 3.33,
+  "rate": "3.33%",
+  "stats": [
+   [
+    "critPct",
+    8
+   ],
+   [
+    "dodgePct",
+    5
+   ]
+  ],
+  "text": "+8% crit chance, +5% dodge chance",
+  "sprite": "/assets/crests/sharingan.webp",
+  "core": false,
+  "aliases": [
+   "Crimson Insight"
+  ],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "water-breathing",
+  "name": "Water Breathing",
+  "rarity": "Epic",
+  "rollChancePct": 3.33,
+  "rate": "3.33%",
+  "stats": [
+   [
+    "atkSpeedPct",
+    15
+   ],
+   [
+    "atkPct",
+    10
+   ]
+  ],
+  "text": "+15% speed, +10% ATK",
+  "sprite": "/assets/crests/water-breathing.webp",
+  "core": false,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "thunder-breathing",
+  "name": "Thunder Breathing",
+  "rarity": "Common",
+  "rollChancePct": 29.63,
+  "rate": "29.63%",
+  "stats": [
+   [
+    "atkPct",
+    10
+   ]
+  ],
+  "text": "+10% ATK",
+  "sprite": "/assets/crests/thunder-breathing.webp",
+  "core": false,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "wings-of-freedom",
+  "name": "Wings of Freedom",
+  "rarity": "Common",
+  "rollChancePct": 29.63,
+  "rate": "29.63%",
+  "stats": [
+   [
+    "atkSpeedPct",
+    8
+   ]
+  ],
+  "text": "+8% speed",
+  "sprite": "/assets/crests/wings-of-freedom.webp",
+  "core": false,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ },
+ {
+  "id": "will-of-fire",
+  "name": "Will of Fire",
+  "rarity": "Common",
+  "rollChancePct": 29.63,
+  "rate": "29.63%",
+  "stats": [
+   [
+    "hpPct",
+    15
+   ]
+  ],
+  "text": "+15% HP",
+  "sprite": "/assets/crests/will-of-fire.webp",
+  "core": false,
+  "aliases": [],
+  "obtain": "Crest Tokens (1 por tirada). Cualquier rareza puede salir en cada tirada; la probabilidad de una crest concreta es la de su rareza dividida entre las crests de esa rareza."
+ }
+]

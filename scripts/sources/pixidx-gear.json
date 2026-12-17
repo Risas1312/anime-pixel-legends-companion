@@ -1,0 +1,3626 @@
+[
+ {
+  "id": "beast-s-end-scythe",
+  "name": "Beast's End Scythe",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Elemental Rush",
+  "set": "Puck",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "Special Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Absolute Zero",
+  "ability": "The White End",
+  "rolls": [
+   "52–83",
+   "20.4–35.7%",
+   "45–81%",
+   "33.6–54.6%",
+   "15.6–27.3%"
+  ],
+  "effect": "40% chance on hit: SLOW (40%, 4s). 15% chance on hit: FREEZE (1s). +35% damage to enemies with SLOW",
+  "activeEffect": "A blizzard of ice spears buries every enemy and freezes them where they stand. 400% ATK to EVERY enemy, FREEZE (2s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-beast-s-end-scythe.png"
+ },
+ {
+  "id": "hellfire-fang",
+  "name": "Hellfire Fang",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Elemental Rush",
+  "set": "Ifrit",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Hellfire",
+  "ability": "Meteor Strike",
+  "rolls": [
+   "52–83",
+   "51–91.8%",
+   "18–31.5%",
+   "33.6–54.6%",
+   "15.6–27.3%"
+  ],
+  "effect": "50% chance on hit: BURN (5% ATK/s, 5s). +35% damage to enemies with BURN",
+  "activeEffect": "A ball of hellfire falls out of the sky on every enemy. 450% ATK to EVERY enemy, BURN (5% ATK/s, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-hellfire-fang.png"
+ },
+ {
+  "id": "lance-of-the-first",
+  "name": "Lance of the First",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Elemental Rush",
+  "set": "Adam",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg",
+   "HP"
+  ],
+  "passive": "Field Breaker",
+  "ability": "Impale",
+  "rolls": [
+   "52–83",
+   "51–91.8%",
+   "18–31.5%",
+   "33.6–54.6%",
+   "710–1124"
+  ],
+  "effect": "40% chance on hit: ARMOR BREAK (20%, 5s). +35% damage to bosses and elites",
+  "activeEffect": "The lance falls out of the sky and runs one enemy through; the shock reaches the others. 700% ATK to ONE enemy, 50% to the others, ARMOR BREAK (30%, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-lance-of-the-first.png"
+ },
+ {
+  "id": "thousand-hand-fan",
+  "name": "Thousand-Hand Fan",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Elemental Rush",
+  "set": "Guanyin",
+  "stats": [
+   "ATK",
+   "ATK Speed",
+   "Crit",
+   "Crit Dmg",
+   "Special Dmg"
+  ],
+  "passive": "A Thousand Hands",
+  "ability": "Hundred Palms",
+  "rolls": [
+   "52–83",
+   "20.4–35.7%",
+   "18–31.5%",
+   "42–75.6%",
+   "31.2–50.7%"
+  ],
+  "effect": "Every 3rd hit deals +200% ATK and inflicts WEAKEN (25%, 4s)",
+  "activeEffect": "A hundred wooden palms rain on every enemy. 420% ATK to EVERY enemy, WEAKEN (30%, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-thousand-hand-fan.png"
+ },
+ {
+  "id": "blazing-bat",
+  "name": "Blazing Bat",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "World 2",
+  "set": "Sky Dungeon",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Home Run",
+  "ability": "Exploding Fireball",
+  "sprite": "g-blazing-bat.png",
+  "rolls": [
+   "52–83",
+   "51–91.8%",
+   "18–31.5%",
+   "33.6–54.6%",
+   "15.6–27.3%"
+  ],
+  "effect": "Every 3rd hit deals +200% ATK and inflicts BURN (5% ATK/s, 5s)",
+  "activeEffect": "One swing sends a ball of fire into the enemy line: it bursts over every enemy and sets them alight. 420% ATK to EVERY enemy, BURN (5% ATK/s, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "mad-clown-scythe",
+  "name": "Mad Clown Scythe",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "World 2",
+  "set": "Ant Nest",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "ATK Speed",
+   "Special Dmg"
+  ],
+  "passive": "Lucky Number",
+  "ability": "Silent Waltz",
+  "rolls": [
+   "52–83",
+   "51–91.8%",
+   "18–31.5%",
+   "16.8–29.4%",
+   "31.2–50.7%"
+  ],
+  "effect": "40% chance on hit: BLEED (8% ATK/s, 4s). +35% damage to enemies with BLEED",
+  "activeEffect": "The clown laughs and the scythe goes all the way round: every enemy is cut and bleeds. 450% ATK to EVERY enemy, BLEED (8% ATK/s, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-mad-clown-scythe.png"
+ },
+ {
+  "id": "three-section-staff",
+  "name": "Three-Section Staff",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "World 2",
+  "set": "Cursed Station",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "ATK Speed",
+   "HP"
+  ],
+  "passive": "No Cursed Energy",
+  "ability": "Whirling Staff",
+  "sprite": "g-three-section-staff.png",
+  "rolls": [
+   "55–87",
+   "21.4–37.5%",
+   "47.3–85.1%",
+   "17.6–30.9%",
+   "746–1,180"
+  ],
+  "effect": "Every 3rd hit deals +180% ATK and inflicts STUN (1s). Immune to SEAL, WEAKEN",
+  "activeEffect": "The three sections spin around the wielder and crash into every enemy, breaking their guard. 480% ATK to EVERY enemy, ARMOR BREAK (30%, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "fused-devil-scythe",
+  "name": "Fused Devil Scythe",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Raid Boss",
+  "set": "Twin Devils",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Burning Frost",
+  "ability": "Fire and Ice",
+  "sprite": "g-fused-devil-scythe.png",
+  "rolls": [
+   "48–76",
+   "49.3–88.7%",
+   "17.4–30.5%",
+   "32.5–52.8%",
+   "15.1–26.4%"
+  ],
+  "effect": "50% chance on hit: BURN (5% ATK/s, 5s). +35% damage to enemies with BURN",
+  "activeEffect": "One sweep of the scythe, fire on the edge and ice behind it: every enemy is cut and frozen. 450% ATK to EVERY enemy, FREEZE (2s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "gun-devil-s-maw",
+  "name": "Gun Devil's Maw",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Raid Boss",
+  "set": "Gun Devil (Raid Boss)",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "ATK Speed",
+   "Special Dmg"
+  ],
+  "passive": "Endless Magazine",
+  "ability": "Jaws of Guns",
+  "sprite": "g-gun-devil-s-maw.png",
+  "rolls": [
+   "48–76",
+   "19.7–34.5%",
+   "43.5–78.3%",
+   "16.2–28.4%",
+   "30.2–49%"
+  ],
+  "effect": "35% chance on hit: BLEED (8% ATK/s, 4s). Every attack: +4% ATK (up to +40%, resets each wave)",
+  "activeEffect": "The skull opens its jaws and every barrel inside it fires into every enemy. 450% ATK to EVERY enemy, ARMOR BREAK (30%, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "abyssal-carapace",
+  "name": "Abyssal Carapace",
+  "rarity": "Secret",
+  "use": "Tank",
+  "source": "World Boss",
+  "set": "Abyssal Devil",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Healing",
+   "Dodge"
+  ],
+  "passive": "Devil's Hide",
+  "ability": "Abyssal Bulwark",
+  "sprite": "g-abyssal-carapace.png",
+  "rolls": [
+   "1,092–1,729",
+   "15.3–25.5%",
+   "39–62",
+   "33.6–50.4%",
+   "11.7–19.5%"
+  ],
+  "effect": "Attackers get BLEED (8% ATK/s, 4s). Immune to BLEED, WEAKEN",
+  "activeEffect": "The carapace closes: for 3 seconds nothing can bring the wearer down, and half of every blow goes back. wearer: UNDYING (3s), wearer: REFLECT (50%, 5s).",
+  "cooldown": 25
+ },
+ {
+  "id": "undying-rose-bulwark",
+  "name": "Undying Rose Bulwark",
+  "rarity": "Secret",
+  "use": "Tank",
+  "source": "Limited",
+  "set": "Skeleton Knight",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Healing",
+   "Dodge"
+  ],
+  "passive": "Undying",
+  "ability": "Thorned Rose — Taunts enemies, grants team Guard, and reflects incoming damage",
+  "sprite": "g-undying-rose-bulwark.png"
+ },
+ {
+  "id": "crown-of-the-black-eclipse",
+  "name": "Crown of the Black Eclipse",
+  "rarity": "Secret",
+  "use": "Support",
+  "source": "Limited",
+  "set": "Void",
+  "stats": [
+   "Special Dmg",
+   "ATK",
+   "Energy",
+   "HP",
+   "Crit Dmg"
+  ],
+  "passive": "Eye of the Eclipse",
+  "ability": "Total Eclipse — AoE + Silence",
+  "effect": "Gain 50 Energy at wave start. All enemies begin each wave with 30% Weaken for 6s.",
+  "sprite": "g-crown-of-the-black-eclipse.png"
+ },
+ {
+  "id": "eclipse-scepter",
+  "name": "Eclipse Scepter",
+  "rarity": "Limited",
+  "use": "Support",
+  "source": "Limited",
+  "set": "Void",
+  "stats": [
+   "Special Dmg",
+   "ATK",
+   "Crit Dmg",
+   "Energy"
+  ],
+  "passive": "Black Sun",
+  "ability": "Black Eclipse — AoE shadow burst",
+  "sprite": "g-eclipse-scepter.png"
+ },
+ {
+  "id": "judgment-flail",
+  "name": "Judgment Flail",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Elemental Rush",
+  "set": "Statue of God",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Judgment",
+  "ability": "Prove Your Faith",
+  "rolls": [
+   "52–83",
+   "51–91.8%",
+   "18–31.5%",
+   "33.6–54.6%",
+   "15.6–27.3%"
+  ],
+  "effect": "Every 3rd hit deals +200% ATK and inflicts SEAL (4s)",
+  "activeEffect": "The idol's judgment falls on every enemy and seals them. 450% ATK to EVERY enemy, SEAL (3s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-judgment-flail.png"
+ },
+ {
+  "id": "dragon-emperor-robe",
+  "name": "Dragon Emperor Robe",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "HP",
+   "Defense",
+   "Healing",
+   "ATK"
+  ],
+  "passive": "Imperial Robe",
+  "ability": "Heaven's Shelter",
+  "rolls": [
+   "704–1114",
+   "9.8–16.3%",
+   "22.9–34.3%",
+   "20–32"
+  ],
+  "effect": "Once per wave, survives a lethal hit with 1 HP and heals 40%. Wave start: a shield of 30% max HP",
+  "activeEffect": "Golden clouds wrap the whole team: it takes less damage and heals. team: GUARD (35%, 5s), team: REGEN (4%, 5s).",
+  "cooldown": 25,
+  "sprite": "g-dragon-emperor-robe.png"
+ },
+ {
+  "id": "slime-lord-s-katana",
+  "name": "Slime Lord's Katana",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "World 2",
+  "set": "Monster Village",
+  "stats": [
+   "ATK",
+   "Special Dmg",
+   "Crit Dmg",
+   "Crit",
+   "Energy"
+  ],
+  "passive": "Predator",
+  "ability": "Storm Slash",
+  "sprite": "g-slime-lord-s-katana.png",
+  "rolls": [
+   "52–83",
+   "40.8–66.3%",
+   "45–81%",
+   "16.8–29.4%",
+   "23.4–39%"
+  ],
+  "effect": "Attacks also hit another enemy for 25%. On kill: heals 15%",
+  "activeEffect": "One black cut crosses the whole field: every enemy is struck and its guard broken. 400% ATK to EVERY enemy, ARMOR BREAK (30%, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "staff-of-seven-jewels",
+  "name": "Staff of Seven Jewels",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Raid Boss",
+  "set": "Siege Golem",
+  "stats": [
+   "ATK",
+   "Special Dmg",
+   "Crit Dmg",
+   "Crit",
+   "Energy"
+  ],
+  "passive": "Seven Jewels",
+  "ability": "Jewel Cataclysm",
+  "sprite": "g-staff-of-seven-jewels.png",
+  "rolls": [
+   "48–76",
+   "39.4–64.1%",
+   "43.5–78.3%",
+   "16.2–28.4%",
+   "22.6–37.7%"
+  ],
+  "effect": "Attacks also hit another enemy for 25%. +35% damage to bosses and elites",
+  "activeEffect": "All seven jewels flare at once: every enemy is crushed and stunned. 450% ATK to EVERY enemy, STUN (2s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "devilbreaker",
+  "name": "Devilbreaker",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "World Boss",
+  "set": "Abyssal Devil",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg",
+   "HP"
+  ],
+  "passive": "Worldbreaker",
+  "ability": "Cataclysm",
+  "sprite": "g-devilbreaker.png",
+  "rolls": [
+   "52–83",
+   "51–91.8%",
+   "18–31.5%",
+   "33.6–54.6%",
+   "710–1,124"
+  ],
+  "effect": "15% chance on hit: STUN (1s). +35% damage to enemies with STUN",
+  "activeEffect": "The hammer comes down on the whole field: every enemy is crushed and stunned. 400% ATK to EVERY enemy, STUN (3s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "event-horizon",
+  "name": "Event Horizon",
+  "rarity": "Secret",
+  "use": "DPS",
+  "source": "Guild Boss",
+  "set": "Spiral Nemesis",
+  "stats": [
+   "ATK",
+   "HP",
+   "Crit Dmg",
+   "Special Dmg",
+   "Crit"
+  ],
+  "passive": "Nothing Escapes",
+  "ability": "Singularity",
+  "sprite": "g-event-horizon.png",
+  "rolls": [
+   "48–76",
+   "850–1345",
+   "43.5–78.3%",
+   "32.5–52.8%",
+   "15.1–26.4%"
+  ],
+  "effect": "Attacks also hit another enemy for 25%. +35% damage to bosses and elites",
+  "activeEffect": "A black hole opens in the palm and drags every enemy in. 400% ATK to EVERY enemy, STUN (3s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "skeleton-knight-gauntlet",
+  "name": "Skeleton Knight Gauntlet",
+  "rarity": "Limited",
+  "use": "DPS",
+  "source": "Limited",
+  "set": "Skeleton Knight",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "ATK Speed"
+  ],
+  "passive": "Bone Crusher",
+  "ability": "Bone Crusher — Frontline break strike with AoE shockwave",
+  "sprite": "g-skeleton-knight-gauntlet.png"
+ },
+ {
+  "id": "dragon-knuckle",
+  "name": "Dragon Knuckle",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "World 2",
+  "set": "Monster Village",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "Special Dmg"
+  ],
+  "passive": "Dragon's Might",
+  "ability": "Dragon Buster",
+  "sprite": "g-dragon-knuckle.png",
+  "rolls": [
+   "32–52",
+   "12.6–22%",
+   "27.4–49.4%",
+   "18.8–30.5%"
+  ],
+  "effect": "Every attack: +3% ATK (up to +30%, resets each wave)",
+  "activeEffect": "A dragon's punch lands on one enemy; the blast knocks the others back. 500% ATK to ONE enemy, 80% to the others, STUN (1s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "lanza-del-relampago",
+  "name": "Lanza del Relampago",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "Special Dmg"
+  ],
+  "passive": "Segunda Etapa",
+  "ability": "Lightning Lance",
+  "rolls": [
+   "32–50",
+   "12.2–21.4%",
+   "26.8–48.2%",
+   "18.4–29.8%"
+  ],
+  "effect": "+30% damage to bosses and elites",
+  "activeEffect": "Hurls a lance of green lightning at one enemy; the blast hits the rest. 600% ATK to ONE enemy, 100% to the others, STUN (1s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-lanza-del-relampago.png"
+ },
+ {
+  "id": "crown-of-thorns",
+  "name": "Crown of Thorns",
+  "rarity": "Limited",
+  "use": "Tank",
+  "source": "Limited",
+  "set": "Skeleton Knight",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Healing"
+  ],
+  "passive": "King of Thorns",
+  "ability": "Thorn Coronation — Grants a team-wide defensive thorn buff",
+  "sprite": "g-crown-of-thorns.png"
+ },
+ {
+  "id": "rose-shield",
+  "name": "Rose Shield",
+  "rarity": "Limited",
+  "use": "Tank",
+  "source": "Limited",
+  "set": "Skeleton Knight",
+  "stats": [
+   "HP",
+   "Defense",
+   "Healing",
+   "ATK"
+  ],
+  "passive": "Rose Ward",
+  "ability": "Rose Bulwark — Taunts enemies onto the wearer to protect teammates",
+  "sprite": "g-rose-shield.png"
+ },
+ {
+  "id": "void-mantle",
+  "name": "Void Mantle",
+  "rarity": "Limited",
+  "use": "Tank",
+  "source": "Limited",
+  "set": "Void",
+  "stats": [
+   "HP",
+   "Defense",
+   "Dodge",
+   "ATK"
+  ],
+  "passive": "Folded Space",
+  "ability": "Spatial Distortion — Reflects incoming damage back at attackers",
+  "sprite": "g-void-mantle.png"
+ },
+ {
+  "id": "core-plate",
+  "name": "Core Plate",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "Elemental Rush",
+  "set": "Adam",
+  "stats": [
+   "HP",
+   "Defense",
+   "Healing",
+   "ATK"
+  ],
+  "passive": "Absolute Field",
+  "ability": "Field of Light",
+  "rolls": [
+   "704–1114",
+   "9.8–16.3%",
+   "22.9–34.3%",
+   "20–32"
+  ],
+  "effect": "Immune to BLIND, SEAL. Wave start: a shield of 25% max HP",
+  "activeEffect": "A wall of light stands in front of the wearer: it takes far less damage and its wounds close. wearer: GUARD (50%, 4s), wearer: REGEN (4%, 4s).",
+  "cooldown": 25,
+  "sprite": "g-core-plate.png"
+ },
+ {
+  "id": "mane-of-the-beast",
+  "name": "Mane of the Beast",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "Elemental Rush",
+  "set": "Puck",
+  "stats": [
+   "HP",
+   "Defense",
+   "Dodge",
+   "ATK"
+  ],
+  "passive": "Eternal Frost",
+  "ability": "White World",
+  "rolls": [
+   "704–1114",
+   "9.8–16.3%",
+   "8.6–14.3%",
+   "20–32"
+  ],
+  "effect": "Takes 8% less damage. 50% chance: attackers get SLOW (40%, 3s). Immune to FREEZE, SLOW",
+  "activeEffect": "Snow closes around the team: the wearer most of all takes far less damage. wearer: GUARD (50%, 4s), team: GUARD (20%, 4s).",
+  "cooldown": 25,
+  "sprite": "g-mane-of-the-beast.png"
+ },
+ {
+  "id": "witch-s-hat",
+  "name": "Witch's Hat",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "World 2",
+  "set": "Sky Dungeon",
+  "stats": [
+   "HP",
+   "Defense",
+   "Healing",
+   "Dodge"
+  ],
+  "passive": "Thread of Fate",
+  "ability": "Red Thread",
+  "sprite": "g-witch-s-hat.png",
+  "rolls": [
+   "676–1,070",
+   "9.4–15.7%",
+   "22–32.9%",
+   "7–11.8%"
+  ],
+  "effect": "Wave start: a shield of 30% max HP. Wave start: shields the whole team for 10% max HP",
+  "activeEffect": "A red thread ties the team together: it takes less damage and heals. team: GUARD (30%, 5s), team: REGEN (3%, 5s).",
+  "cooldown": 25
+ },
+ {
+  "id": "thousand-hands-mantle",
+  "name": "Thousand Hands Mantle",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "HP",
+   "ATK",
+   "Defense",
+   "Lifesteal"
+  ],
+  "passive": "Hand Demon's Grudge",
+  "ability": "Thousand Hands",
+  "rolls": [
+   "622–989",
+   "23–37",
+   "7.6–12.7%",
+   "2.1–3.8%"
+  ],
+  "effect": "Once per wave, survives a lethal hit with 1 HP and heals 30%",
+  "activeEffect": "Demon hands burst out of the ground under every enemy. 140% ATK to EVERY enemy, STUN (1s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-thousand-hands-mantle.png"
+ },
+ {
+  "id": "ulquiorra-horn-helm",
+  "name": "Ulquiorra Horn Helm",
+  "rarity": "Legendary",
+  "use": "Tank",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK"
+  ],
+  "passive": "High-Speed Regeneration",
+  "ability": "",
+  "rolls": [
+   "415–658",
+   "7.2–12%",
+   "12–19"
+  ],
+  "effect": "Once per wave, survives a lethal hit with 1 HP and heals 25%. Regenerates 1.5% max HP every second",
+  "sprite": "g-ulquiorra-horn-helm.png"
+ },
+ {
+  "id": "crown-of-the-void",
+  "name": "Crown of the Void",
+  "rarity": "Limited",
+  "use": "Support",
+  "source": "Limited",
+  "set": "Void",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "ATK",
+   "HP"
+  ],
+  "passive": "Will of Causality",
+  "ability": "Causality's Decree — AoE + Silence",
+  "sprite": "g-crown-of-the-void.png"
+ },
+ {
+  "id": "gun-devil-heart",
+  "name": "Gun Devil Heart",
+  "rarity": "Mythic",
+  "use": "Support",
+  "source": "Raid Boss",
+  "set": "Gun Devil (Raid Boss)",
+  "stats": [
+   "HP",
+   "ATK",
+   "Special Dmg",
+   "Energy"
+  ],
+  "passive": "Heart of the Devil",
+  "ability": "Devil's Wrath",
+  "rolls": [
+   "688–1089",
+   "26–42",
+   "22.4–36.3%",
+   "14.4–23.9%"
+  ],
+  "effect": "Below 40% HP: +40% ATK. Once per wave, revives the first ally who falls with 50% HP",
+  "activeEffect": "The devil's heart beats: bullets rip through every enemy and the team is filled with rage. 160% ATK to EVERY enemy, BLEED (8% ATK/s, 5s), team: MIGHT (35%, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-gun-devil-heart.png"
+ },
+ {
+  "id": "high-shaman-crown",
+  "name": "High Shaman Crown",
+  "rarity": "Mythic",
+  "use": "Support",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "HP",
+   "Special Dmg",
+   "Energy",
+   "Healing"
+  ],
+  "passive": "Shaman's Rebirth",
+  "ability": "Bloodlust Hex",
+  "rolls": [
+   "629–998",
+   "23.4–38%",
+   "15.3–25.6%",
+   "17.5–26.3%"
+  ],
+  "effect": "Once per wave, revives the first ally who falls with 50% HP",
+  "activeEffect": "A war chant that drives the team into a frenzy and saps the enemies. team: MIGHT (30%, 5s), team: REGEN (3%, 5s), enemies: WEAKEN (25%, 5s).",
+  "cooldown": 25,
+  "sprite": "g-high-shaman-crown.png"
+ },
+ {
+  "id": "frostfire-bow",
+  "name": "Frostfire Bow",
+  "rarity": "Limited",
+  "use": "DPS",
+  "source": "Raid Boss",
+  "set": "Twin Devils",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Frostfire",
+  "ability": "Frostfire Arrow",
+  "sprite": "g-frostfire-bow.png",
+  "rolls": [
+   "35–56",
+   "13.6–23.9%",
+   "29.9–53.8%",
+   "10.2–17.9%"
+  ],
+  "effect": "+20% damage to enemies with BURN. +20% damage to enemies with FREEZE",
+  "activeEffect": "One arrow of ice and fire goes through a single enemy and freezes it where it stands. 550% ATK to ONE enemy, FREEZE (2s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "crimson-behelit",
+  "name": "Crimson Behelit",
+  "rarity": "Limited",
+  "use": "DPS",
+  "source": "Limited",
+  "set": "Void",
+  "stats": [
+   "ATK",
+   "HP",
+   "Crit Dmg",
+   "Crit"
+  ],
+  "passive": "Blood Offering",
+  "ability": "Blood Sacrifice — Marks all enemies and grants a team damage buff",
+  "sprite": "g-crimson-behelit.png"
+ },
+ {
+  "id": "magician-s-aces",
+  "name": "Magician's Aces",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "World 2",
+  "set": "Ant Nest",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Sleight of Hand",
+  "ability": "Card Storm",
+  "sprite": "g-magician-s-aces.png",
+  "rolls": [
+   "32–52",
+   "12.6–22%",
+   "27.4–49.4%",
+   "9.4–16.5%"
+  ],
+  "effect": "30% chance on hit: BLEED (8% ATK/s, 4s). +25% damage to enemies with BLEED",
+  "activeEffect": "A whole deck is thrown at once: the cards cut every enemy and leave them bleeding. 260% ATK to EVERY enemy, BLEED (8% ATK/s, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "reversal-blade",
+  "name": "Reversal Blade",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "World 2",
+  "set": "Cursed Station",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Technique Breaker",
+  "ability": "Heavenly Strike",
+  "sprite": "g-reversal-blade.png",
+  "rolls": [
+   "32–52",
+   "12.6–22%",
+   "27.4–49.4%",
+   "9.4–16.5%"
+  ],
+  "effect": "30% chance on hit: ARMOR BREAK (20%, 5s). +30% damage to enemies with SEAL",
+  "activeEffect": "The blade is driven through one enemy and breaks its guard; the shock reaches the others. 550% ATK to ONE enemy, 50% to the others, ARMOR BREAK (30%, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "frostbite-katana",
+  "name": "Frostbite Katana",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Raid Boss",
+  "set": "Siege Golem",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Absolute Cold",
+  "ability": "Glacier Cut",
+  "sprite": "g-frostbite-katana.png",
+  "rolls": [
+   "33–52",
+   "12.7–22.4%",
+   "28–50.3%",
+   "9.5–16.8%"
+  ],
+  "effect": "15% chance on hit: FREEZE (1s). +25% damage to enemies with FREEZE",
+  "activeEffect": "One cut so cold the air cracks: a single enemy is cut deep and frozen where it stands. 550% ATK to ONE enemy, FREEZE (2s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "gun-devil-rifle",
+  "name": "Gun Devil Rifle",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Raid Boss",
+  "set": "Gun Devil (Raid Boss)",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Contract of Guns",
+  "ability": "Bullet Storm",
+  "rolls": [
+   "33–52",
+   "12.7–22.4%",
+   "28–50.3%",
+   "9.5–16.8%"
+  ],
+  "effect": "25% chance on hit: BLEED (8% ATK/s, 4s). +30% damage to bosses and elites",
+  "activeEffect": "Every gun in the rifle fires at once into every enemy. 200% ATK to EVERY enemy, ARMOR BREAK (25%, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-gun-devil-rifle.png"
+ },
+ {
+  "id": "hellmouth-revolver",
+  "name": "Hellmouth Revolver",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "World Boss",
+  "set": "Abyssal Devil",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Devil Hunter",
+  "ability": "Hellfire Volley",
+  "sprite": "g-hellmouth-revolver.png",
+  "rolls": [
+   "34–54",
+   "13.1–22.9%",
+   "28.6–51.5%",
+   "9.8–17.2%"
+  ],
+  "effect": "+30% damage to bosses and elites",
+  "activeEffect": "Every chamber fires at once: a volley tears through every enemy and leaves them bleeding. 300% ATK to EVERY enemy, BLEED (8% ATK/s, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "sun-palm-gauntlet",
+  "name": "Sun Palm Gauntlet",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg"
+  ],
+  "passive": "Sun Palm",
+  "ability": "Golden Palm Strike",
+  "rolls": [
+   "34–54",
+   "32.7–58.8%",
+   "11.4–20%",
+   "19.6–31.8%"
+  ],
+  "effect": "Every 3rd hit deals +180% ATK and inflicts STUN (0.6s)",
+  "activeEffect": "A giant golden palm crashes down on the front enemy; the shockwave hits the rest. 320% ATK to ONE enemy, 50% to the others, STUN (1.2s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-sun-palm-gauntlet.png"
+ },
+ {
+  "id": "adolla-insect-core",
+  "name": "Adolla Insect Core",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "ATK",
+   "Special Dmg",
+   "Crit",
+   "Crit Dmg"
+  ],
+  "passive": "Adolla Flames",
+  "ability": "Adolla Burst",
+  "rolls": [
+   "30–50",
+   "24.1–39.1%",
+   "10.6–18.4%",
+   "22.5–40.6%"
+  ],
+  "effect": "Every hit inflict BURN (5% ATK/s, 5s). +25% damage to enemies with BURN",
+  "activeEffect": "Pillars of Adolla flame erupt under every enemy. 200% ATK to EVERY enemy, BURN (8% ATK/s, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-adolla-insect-core.png"
+ },
+ {
+  "id": "kishin-madness-wrap",
+  "name": "Kishin Madness Wrap",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "ATK",
+   "HP",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Madness Wavelength",
+  "ability": "Madness Wave",
+  "rolls": [
+   "32–51",
+   "532–844",
+   "27–48.6%",
+   "9.3–16.2%"
+  ],
+  "effect": "Below 50% HP: +30% ATK. Every hit: +4% ATK (up to +40%, resets each wave)",
+  "activeEffect": "A wave of madness: every enemy is hit, weakened and can't use specials. 180% ATK to EVERY enemy, WEAKEN (30%, 5s), enemies: SEAL (4s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-kishin-madness-wrap.png"
+ },
+ {
+  "id": "twin-devil-mantle",
+  "name": "Twin Devil Mantle",
+  "rarity": "Limited",
+  "use": "Tank",
+  "source": "Raid Boss",
+  "set": "Twin Devils",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Dodge"
+  ],
+  "passive": "Fused Hide",
+  "ability": "Frozen Sun",
+  "rolls": [
+   "736–1165",
+   "10.2–17.1%",
+   "25–40",
+   "7.7–12.8%"
+  ],
+  "effect": "50% chance: attackers get BURN (5% ATK/s, 4s). Immune to BURN, FREEZE",
+  "activeEffect": "The mantle's wings open: a storm of ice sweeps the field and every enemy freezes. 80% ATK to EVERY enemy, FREEZE (2s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-twin-devil-mantle.png"
+ },
+ {
+  "id": "twin-soul-pendant",
+  "name": "Twin Soul Pendant",
+  "rarity": "Limited",
+  "use": "Tank",
+  "source": "Raid Boss",
+  "set": "Twin Devils",
+  "stats": [
+   "HP",
+   "Defense",
+   "Healing"
+  ],
+  "passive": "Two Hearts",
+  "ability": "Twin Heartbeat",
+  "rolls": [
+   "736–1165",
+   "10.2–17.1%",
+   "23.9–35.9%"
+  ],
+  "effect": "50% chance: attackers get BURN (5% ATK/s, 4s)",
+  "activeEffect": "The two hearts beat as one: the whole team is guarded and healed, and every enemy catches fire. team: GUARD (35%, 5s), team: REGEN (4%, 5s), enemies: BURN (5% ATK/s, 4s).",
+  "cooldown": 25,
+  "sprite": "g-twin-soul-pendant.png"
+ },
+ {
+  "id": "flame-lord-s-helm",
+  "name": "Flame Lord's Helm",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "Elemental Rush",
+  "set": "Ifrit",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Healing"
+  ],
+  "passive": "Living Flame",
+  "ability": "Scorching Aura",
+  "rolls": [
+   "704–1114",
+   "9.8–16.3%",
+   "23–38",
+   "19.6–29.4%"
+  ],
+  "effect": "Every hit: +2% ATK (up to +30%, resets each wave). 50% chance: attackers get BURN (5% ATK/s, 4s). Immune to BURN",
+  "activeEffect": "The helm's flames flare: the wearer hits harder and turns damage back on its attackers. wearer: REFLECT (40%, 5s), wearer: MIGHT (30%, 5s).",
+  "cooldown": 25,
+  "sprite": "g-flame-lord-s-helm.png"
+ },
+ {
+  "id": "hero-s-mask",
+  "name": "Hero's Mask",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "World 2",
+  "set": "Monster Village",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Healing"
+  ],
+  "passive": "Magic Ward",
+  "ability": "Sealed Flame",
+  "sprite": "g-hero-s-mask.png",
+  "rolls": [
+   "676–1,070",
+   "9.4–15.7%",
+   "22–36",
+   "18.8–28.3%"
+  ],
+  "effect": "Immune to BURN, WEAKEN. Wave start: a shield of 25% max HP",
+  "activeEffect": "The flame the mask holds back gets out: fire rises under every enemy. 200% ATK to EVERY enemy, BURN (5% ATK/s, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "cosmos-shroud",
+  "name": "Cosmos Shroud",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "Guild Boss",
+  "set": "Spiral Nemesis",
+  "stats": [
+   "HP",
+   "Dodge",
+   "Defense",
+   "ATK"
+  ],
+  "passive": "Starless Night",
+  "ability": "Fold Space",
+  "rolls": [
+   "683–1089",
+   "9.5–16%",
+   "8.3–13.9%",
+   "20–32"
+  ],
+  "effect": "Dodging counter-attacks for 100% ATK",
+  "activeEffect": "The wearer steps out of space: for 3 seconds nothing can bring them down. wearer: UNDYING (3s), wearer: GUARD (60%, 3s).",
+  "cooldown": 25,
+  "sprite": "g-cosmos-shroud.png"
+ },
+ {
+  "id": "shukaku-sand-mantle",
+  "name": "Shukaku Sand Mantle",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Healing"
+  ],
+  "passive": "One-Tail's Armor",
+  "ability": "Sand Burial",
+  "rolls": [
+   "635–1007",
+   "8.8–14.8%",
+   "20–34",
+   "17.7–26.5%"
+  ],
+  "effect": "Wave start: a shield of 30% max HP. Wave start: shields the whole team for 10% max HP",
+  "activeEffect": "Sand swallows every enemy and crushes them. 160% ATK to EVERY enemy, SLOW (40%, 4s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-shukaku-sand-mantle.png"
+ },
+ {
+  "id": "hunter-s-book",
+  "name": "Hunter's Book",
+  "rarity": "Mythic",
+  "use": "Support",
+  "source": "World 2",
+  "set": "Ant Nest",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "ATK",
+   "HP"
+  ],
+  "passive": "Open Book",
+  "ability": "Spell Card",
+  "sprite": "g-hunter-s-book.png",
+  "rolls": [
+   "31.4–51%",
+   "18.8–31.4%",
+   "22–36",
+   "405–642"
+  ],
+  "effect": "Starts each wave with 40 energy. Wave start: the whole team gets +10 energy",
+  "activeEffect": "A card is read out of the book: the whole team hits harder and heals. team: MIGHT (30%, 5s), team: REGEN (3%, 5s).",
+  "cooldown": 25
+ },
+ {
+  "id": "golden-prayer-beads",
+  "name": "Golden Prayer Beads",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "Healing"
+  ],
+  "passive": "Prayer of Plenty",
+  "ability": "",
+  "rolls": [
+   "27.6–44.8%",
+   "16.6–27.6%",
+   "16.6–24.8%"
+  ],
+  "effect": "Wave start: the whole team gets +25 energy. After a special: whole team gets REGEN (3%, 5s)",
+  "sprite": "g-golden-prayer-beads.png"
+ },
+ {
+  "id": "arachne-spider-brooch",
+  "name": "Arachne Spider Brooch",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "HP"
+  ],
+  "passive": "Spider Web",
+  "ability": "",
+  "rolls": [
+   "24.8–40.4%",
+   "14.9–24.8%",
+   "281–445"
+  ],
+  "effect": "25% chance on hit: POISON (1% max HP/s, 6s). Wave start: every enemy gets SLOW (40%, 6s)",
+  "sprite": "g-arachne-spider-brooch.png"
+ },
+ {
+  "id": "control-chain",
+  "name": "Control Chain",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "HP",
+   "Special Dmg",
+   "Energy"
+  ],
+  "passive": "Control",
+  "ability": "",
+  "sprite": "g-control-chain.png",
+  "rolls": [
+   "256–405",
+   "16.9–27.5%",
+   "9.5–15.9%"
+  ],
+  "effect": "Wave start: every enemy gets WEAKEN (25%, 6s). Specials give the team +10 energy"
+ },
+ {
+  "id": "kargalgan-staff",
+  "name": "Kargalgan Staff",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "Healing"
+  ],
+  "passive": "Bloodlust Chant",
+  "ability": "",
+  "rolls": [
+   "19.3–31.4%",
+   "11.6–19.3%",
+   "11.6–17.4%"
+  ],
+  "effect": "Wave start: whole team gets MIGHT (20%, 6s) + HASTE (20%, 6s)",
+  "sprite": "g-kargalgan-staff.png"
+ },
+ {
+  "id": "twin-devil-claws",
+  "name": "Twin Devil Claws",
+  "rarity": "Limited",
+  "use": "DPS",
+  "source": "Raid Boss",
+  "set": "Twin Devils",
+  "stats": [
+   "ATK",
+   "Crit",
+   "ATK Speed"
+  ],
+  "passive": "Ice and Fire",
+  "ability": "Ice and Fire Fangs",
+  "sprite": "g-twin-devil-claws.png",
+  "rolls": [
+   "35–56",
+   "13.6–23.9%",
+   "12–20.9%"
+  ],
+  "effect": "25% chance on hit: BURN (5% ATK/s, 5s). 10% chance on hit: FREEZE (1s)",
+  "activeEffect": "Both claws rake across every enemy, leaving fire in the wounds. 340% ATK to EVERY enemy, BURN (5% ATK/s, 4s) (SPECIAL DMG boosts it).",
+  "cooldown": 25
+ },
+ {
+  "id": "thousand-hand-halo",
+  "name": "Thousand Hand Halo",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "ATK",
+   "Special Dmg",
+   "Energy",
+   "HP"
+  ],
+  "passive": "Hundred-Hand Blessing",
+  "ability": "Thousand Palm Barrage",
+  "rolls": [
+   "34–54",
+   "26.1–42.4%",
+   "17.2–28.6%",
+   "422–669"
+  ],
+  "effect": "Wave start: whole team gets MIGHT (20%, 6s). Wave start: the whole team gets +15 energy",
+  "activeEffect": "A thousand golden hands rain down on every enemy. 260% ATK to EVERY enemy, WEAKEN (30%, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-thousand-hand-halo.png"
+ },
+ {
+  "id": "labyrinth-cube",
+  "name": "Labyrinth Cube",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Guild Boss",
+  "set": "Spiral Nemesis",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg"
+  ],
+  "passive": "Endless Maze",
+  "ability": "Labyrinth",
+  "rolls": [
+   "33–52",
+   "31.9–57.4%",
+   "11.2–19.5%",
+   "19.2–31.1%"
+  ],
+  "effect": "+30% damage to enemies with STUN",
+  "activeEffect": "Every enemy is shut inside a maze with no way out. 60% ATK to EVERY enemy, STUN (2.5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-labyrinth-cube.png"
+ },
+ {
+  "id": "darkquake-ring",
+  "name": "Darkquake Ring",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "ATK",
+   "HP",
+   "Crit Dmg",
+   "Special Dmg"
+  ],
+  "passive": "Black Hole",
+  "ability": "Seaquake",
+  "rolls": [
+   "31–49",
+   "523–828",
+   "26.6–47.8%",
+   "18.2–29.6%"
+  ],
+  "effect": "+25% damage to bosses and elites. On kill: heals 10%",
+  "activeEffect": "Cracks the air itself: a quake shatters every enemy. 240% ATK to EVERY enemy, ARMOR BREAK (25%, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-darkquake-ring.png"
+ },
+ {
+  "id": "emperor-nova-core",
+  "name": "Emperor Nova Core",
+  "rarity": "Mythic",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "ATK",
+   "Special Dmg",
+   "Energy",
+   "Crit Dmg"
+  ],
+  "passive": "Emperor's Will",
+  "ability": "Supernova",
+  "rolls": [
+   "32–51",
+   "25–40.5%",
+   "16.4–27.3%",
+   "23.4–42.1%"
+  ],
+  "effect": "Starts each wave with 50 energy",
+  "activeEffect": "A supernova crashes into every enemy and sets them on fire. 300% ATK to EVERY enemy, BURN (8% ATK/s, 5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-emperor-nova-core.png"
+ },
+ {
+  "id": "ribcage-arm-cannon",
+  "name": "Ribcage Arm Cannon",
+  "rarity": "Legendary",
+  "use": "DPS",
+  "source": "Raid Boss",
+  "set": "Gun Devil (Raid Boss)",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Special Dmg"
+  ],
+  "passive": "Bone Cannon",
+  "ability": "",
+  "sprite": "g-ribcage-arm-cannon.png",
+  "rolls": [
+   "27–44",
+   "26.7–48%",
+   "16–26%"
+  ],
+  "effect": "Every 4th hit deals +220% ATK and inflicts ARMOR BREAK (25%, 4s)",
+  "example": {
+   "label": "+10 · S grade · 96%",
+   "values": [
+    "+86",
+    "+94.6%",
+    "+51.6%"
+   ],
+   "ranges": [
+    "54–88",
+    "53.4–96%",
+    "32–52%"
+   ]
+  }
+ },
+ {
+  "id": "crossbow-armguard",
+  "name": "Crossbow Armguard",
+  "rarity": "Legendary",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg"
+  ],
+  "passive": "Harpoon",
+  "ability": "",
+  "rolls": [
+   "12–20",
+   "8.5–14.8%",
+   "15.9–28.6%"
+  ],
+  "effect": "Every 3rd hit cuts for 5% of the target's max HP (max 2.5x ATK)",
+  "sprite": "g-crossbow-armguard.png"
+ },
+ {
+  "id": "frieza-bio-bracer",
+  "name": "Frieza Bio Bracer",
+  "rarity": "Legendary",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg"
+  ],
+  "passive": "Death Beam",
+  "ability": "",
+  "rolls": [
+   "25–40",
+   "10.3–18%",
+   "19.3–34.8%"
+  ],
+  "effect": "Every 3rd hit cuts for 6% of the target's max HP (max 2.5x ATK). +25% damage to bosses and elites",
+  "sprite": "g-frieza-bio-bracer.png"
+ },
+ {
+  "id": "kusanagi-sword",
+  "name": "Kusanagi Sword",
+  "rarity": "Legendary",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "ATK",
+   "Crit",
+   "ATK Speed"
+  ],
+  "passive": "Grass-Cutter",
+  "ability": "",
+  "rolls": [
+   "10–15",
+   "8.1–14.2%",
+   "6.1–10.6%"
+  ],
+  "effect": "20% chance on hit: POISON (1% max HP/s, 6s). +30% damage to enemies below 40% HP",
+  "sprite": "g-kusanagi-sword.png"
+ },
+ {
+  "id": "mifune-sword-bundle",
+  "name": "Mifune Sword Bundle",
+  "rarity": "Legendary",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "ATK",
+   "Crit",
+   "ATK Speed"
+  ],
+  "passive": "Infinite One Sword Style",
+  "ability": "",
+  "rolls": [
+   "22–36",
+   "9.9–17.4%",
+   "7.5–13%"
+  ],
+  "effect": "Attacks also hit another enemy for 50%. Every hit echoes for +25% a moment later",
+  "sprite": "g-mifune-sword-bundle.png"
+ },
+ {
+  "id": "pantera-claw-gauntlet",
+  "name": "Pantera Claw Gauntlet",
+  "rarity": "Legendary",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Desgarron",
+  "ability": "",
+  "rolls": [
+   "20–32",
+   "23.9–43.1%",
+   "7.2–12.6%"
+  ],
+  "effect": "Every 5th hit deals +100% ATK to every enemy and inflicts BLEED (8% ATK/s, 4s)",
+  "sprite": "g-pantera-claw-gauntlet.png"
+ },
+ {
+  "id": "yoru",
+  "name": "Yoru",
+  "rarity": "Legendary",
+  "use": "DPS",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit"
+  ],
+  "passive": "Supreme Slash",
+  "ability": "",
+  "rolls": [
+   "17–28",
+   "23–41.4%",
+   "6.9–12.1%"
+  ],
+  "effect": "Every 4th hit deals +120% ATK to every enemy. +15% damage to bosses and elites",
+  "sprite": "g-yoru.png"
+ },
+ {
+  "id": "skeleton-knight-shroud",
+  "name": "Skeleton Knight Shroud",
+  "rarity": "Limited",
+  "use": "Tank",
+  "source": "Limited",
+  "set": "Skeleton Knight",
+  "stats": [
+   "HP",
+   "Dodge",
+   "ATK",
+   "Lifesteal"
+  ],
+  "passive": "Apostle Hunter",
+  "ability": "Apostle Hunt — Boosts the wearer's Attack Speed and damage",
+  "sprite": "g-skeleton-knight-shroud.png"
+ },
+ {
+  "id": "hundred-hand-gauntlet",
+  "name": "Hundred-Hand Gauntlet",
+  "rarity": "Mythic",
+  "use": "Tank",
+  "source": "Elemental Rush",
+  "set": "Guanyin",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Crit"
+  ],
+  "passive": "Speed of Prayer",
+  "ability": "Wood Palm",
+  "rolls": [
+   "704–1114",
+   "9.8–16.3%",
+   "23–38",
+   "9.8–17.2%"
+  ],
+  "effect": "25% chance to counter-attack for 100% ATK when hit. Immune to STUN",
+  "activeEffect": "A great wooden palm comes down on one enemy; the others are shaken. 300% ATK to ONE enemy, 60% to the others, STUN (1.2s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-hundred-hand-gauntlet.png"
+ },
+ {
+  "id": "jade-lotus",
+  "name": "Jade Lotus",
+  "rarity": "Legendary",
+  "use": "Tank",
+  "source": "Elemental Rush",
+  "set": "Guanyin",
+  "stats": [
+   "HP",
+   "Healing",
+   "Defense"
+  ],
+  "passive": "Blooming",
+  "ability": "",
+  "rolls": [
+   "628–994",
+   "22.1–33.1%",
+   "6.2–10.4%"
+  ],
+  "effect": "Regenerates 1.2% max HP every second",
+  "sprite": "g-jade-lotus.png"
+ },
+ {
+  "id": "primordial-elixir",
+  "name": "Primordial Elixir",
+  "rarity": "Legendary",
+  "use": "Tank",
+  "source": "Elemental Rush",
+  "set": "Adam",
+  "stats": [
+   "HP",
+   "Healing",
+   "Defense"
+  ],
+  "passive": "Sea of Life",
+  "ability": "",
+  "rolls": [
+   "628–994",
+   "22.1–33.1%",
+   "6.2–10.4%"
+  ],
+  "effect": "Below 40% HP: regenerates 3% max HP/s",
+  "sprite": "g-primordial-elixir.png"
+ },
+ {
+  "id": "smiling-mask",
+  "name": "Smiling Mask",
+  "rarity": "Legendary",
+  "use": "Tank",
+  "source": "Elemental Rush",
+  "set": "Statue of God",
+  "stats": [
+   "HP",
+   "Defense",
+   "Healing"
+  ],
+  "passive": "It Smiles",
+  "ability": "",
+  "rolls": [
+   "628–994",
+   "8.3–13.8%",
+   "16.6–24.8%"
+  ],
+  "effect": "Sends 20% of damage taken back at the attacker",
+  "sprite": "g-smiling-mask.png"
+ },
+ {
+  "id": "spirit-globe",
+  "name": "Spirit Globe",
+  "rarity": "Legendary",
+  "use": "Tank",
+  "source": "Elemental Rush",
+  "set": "Puck",
+  "stats": [
+   "HP",
+   "Healing",
+   "Defense"
+  ],
+  "passive": "Great Spirit's Ward",
+  "ability": "",
+  "rolls": [
+   "628–994",
+   "22.1–33.1%",
+   "6.2–10.4%"
+  ],
+  "effect": "Wave start: shields the whole team for 12% max HP",
+  "sprite": "g-spirit-globe.png"
+ },
+ {
+  "id": "ribcage-plate",
+  "name": "Ribcage Plate",
+  "rarity": "Legendary",
+  "use": "Tank",
+  "source": "Raid Boss",
+  "set": "Gun Devil (Raid Boss)",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK"
+  ],
+  "passive": "Bone Armor",
+  "ability": "",
+  "sprite": "g-ribcage-plate.png",
+  "rolls": [
+   "575–910",
+   "8–13.3%",
+   "16–26"
+  ],
+  "effect": "Sends 25% of damage taken back at the attacker. Wave start: a shield of 25% max HP"
+ },
+ {
+  "id": "frozen-hour",
+  "name": "Frozen Hour",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Elemental Rush",
+  "set": "Puck",
+  "stats": [
+   "Energy",
+   "Special Dmg",
+   "ATK Speed"
+  ],
+  "passive": "Stopped Clock",
+  "ability": "",
+  "rolls": [
+   "20.7–34.5%",
+   "22.1–35.9%",
+   "8.3–14.5%"
+  ],
+  "effect": "Starts each wave with 25 energy",
+  "sprite": "g-frozen-hour.png"
+ },
+ {
+  "id": "offering-hands",
+  "name": "Offering Hands",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Elemental Rush",
+  "set": "Statue of God",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "HP"
+  ],
+  "passive": "Offering",
+  "ability": "",
+  "rolls": [
+   "27.6–44.8%",
+   "16.6–27.6%",
+   "377–597"
+  ],
+  "effect": "Starts each wave with 25 energy",
+  "sprite": "g-offering-hands.png"
+ },
+ {
+  "id": "praying-hands",
+  "name": "Praying Hands",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Elemental Rush",
+  "set": "Guanyin",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "Healing"
+  ],
+  "passive": "Gratitude",
+  "ability": "",
+  "rolls": [
+   "27.6–44.8%",
+   "16.6–27.6%",
+   "16.6–24.8%"
+  ],
+  "effect": "Starts each wave with 25 energy",
+  "sprite": "g-praying-hands.png"
+ },
+ {
+  "id": "tome-of-the-dead",
+  "name": "Tome of the Dead",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Raid Boss",
+  "set": "Siege Golem",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "ATK"
+  ],
+  "passive": "Forbidden Pages",
+  "ability": "",
+  "sprite": "g-tome-of-the-dead.png",
+  "rolls": [
+   "26.7–43.4%",
+   "16–26.7%",
+   "16–26"
+  ],
+  "effect": "Starts each wave with 20 energy"
+ },
+ {
+  "id": "tome-of-causality",
+  "name": "Tome of Causality",
+  "rarity": "Legendary",
+  "use": "Support",
+  "source": "Guild Boss",
+  "set": "Spiral Nemesis",
+  "stats": [
+   "Special Dmg",
+   "ATK",
+   "Energy"
+  ],
+  "passive": "Foreseen",
+  "ability": "",
+  "rolls": [
+   "26.7–43.4%",
+   "22–35",
+   "12–20%"
+  ],
+  "effect": "Starts each wave with 30 energy",
+  "sprite": "g-tome-of-causality.png"
+ },
+ {
+  "id": "ginyu-horn-helmet",
+  "name": "Ginyu Horn Helmet",
+  "rarity": "Legendary",
+  "use": "Tank",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "HP",
+   "ATK",
+   "Energy"
+  ],
+  "passive": "Ginyu Force Pose",
+  "ability": "",
+  "sprite": "g-ginyu-horn-helmet.png",
+  "rolls": [
+   "522–826",
+   "20–32",
+   "11.6–19.3%"
+  ],
+  "effect": "Wave start: whole team gets MIGHT (15%, 5s). Wave start: the whole team gets +20 energy"
+ },
+ {
+  "id": "hand-demon-bracer",
+  "name": "Hand Demon Bracer",
+  "rarity": "Legendary",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "ATK",
+   "HP",
+   "ATK Speed"
+  ],
+  "rolls": [
+   "5–7",
+   "77–122",
+   "5.5–9.7%"
+  ],
+  "passive": "Grasping Hands",
+  "effect": "Every 4th hit deals +80% ATK and inflicts STUN (0.8s)",
+  "sprite": "g-hand-demon-bracer.png",
+  "use": "DPS"
+ },
+ {
+  "id": "brute-horn-helm",
+  "name": "Brute Horn Helm",
+  "rarity": "Legendary",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK"
+  ],
+  "sprite": "g-brute-horn-helm.png",
+  "rolls": [
+   "97–153",
+   "5.5–9.2%",
+   "3–4"
+  ],
+  "passive": "Demon Hide",
+  "effect": "Below 40% HP: +30% ATK. Sends 20% of damage taken back at the attacker",
+  "use": "Tank"
+ },
+ {
+  "id": "longclaw-gauntlet",
+  "name": "Longclaw Gauntlet",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg"
+  ],
+  "rolls": [
+   "3–5",
+   "4.5–7.8%",
+   "8–14.4%"
+  ],
+  "passive": "Rending Claws",
+  "effect": "25% chance on hit: BLEED (8% ATK/s, 4s)",
+  "sprite": "g-longclaw-gauntlet.png",
+  "use": "DPS"
+ },
+ {
+  "id": "wisteria-ward",
+  "name": "Wisteria Ward",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "HP",
+   "Defense",
+   "Healing"
+  ],
+  "sprite": "g-wisteria-ward.png",
+  "rolls": [
+   "67–106",
+   "3.4–5.6%",
+   "6.4–9.6%"
+  ],
+  "passive": "Wisteria Scent",
+  "effect": "35% chance: attackers get WEAKEN (25%, 4s). Immune to POISON",
+  "use": "Tank"
+ },
+ {
+  "id": "horn-charm",
+  "name": "Horn Charm",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "ATK",
+   "Crit"
+  ],
+  "sprite": "g-horn-charm.png",
+  "rolls": [
+   "2–3",
+   "2.4–4.2%"
+  ],
+  "use": "DPS"
+ },
+ {
+  "id": "fang-necklace",
+  "name": "Fang Necklace",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "ATK",
+   "Lifesteal"
+  ],
+  "rolls": [
+   "2–3",
+   "0.6–1.1%"
+  ],
+  "sprite": "g-fang-necklace.png",
+  "use": "DPS"
+ },
+ {
+  "id": "captive-cloth-wrap",
+  "name": "Captive Cloth Wrap",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "HP",
+   "Dodge"
+  ],
+  "rolls": [
+   "42–67",
+   "1.8–3%"
+  ],
+  "sprite": "g-captive-cloth-wrap.png",
+  "use": "Tank"
+ },
+ {
+  "id": "clawed-wristguard",
+  "name": "Clawed Wristguard",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Wisteria Shrine",
+  "stats": [
+   "ATK",
+   "ATK Speed"
+  ],
+  "rolls": [
+   "2–3",
+   "2.4–4.2%"
+  ],
+  "sprite": "g-clawed-wristguard.png",
+  "use": "DPS"
+ },
+ {
+  "id": "commander-greatsword",
+  "name": "Commander Greatsword",
+  "rarity": "Legendary",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "HP"
+  ],
+  "rolls": [
+   "7–11",
+   "19.3–34.8%",
+   "90–142"
+  ],
+  "passive": "Warlord's Rage",
+  "effect": "+20% damage to bosses and elites. On kill: gets MIGHT (25%, 4s). On kill: +15 energy",
+  "sprite": "g-commander-greatsword.png",
+  "use": "DPS"
+ },
+ {
+  "id": "royal-orc-axe",
+  "name": "Royal Orc Axe",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "HP"
+  ],
+  "rolls": [
+   "5–8",
+   "11.8–21.2%",
+   "52–82"
+  ],
+  "passive": "Orc Cleave",
+  "effect": "Attacks also hit another enemy for 35%",
+  "sprite": "g-royal-orc-axe.png",
+  "use": "DPS"
+ },
+ {
+  "id": "royal-orc-spear",
+  "name": "Royal Orc Spear",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "ATK",
+   "ATK Speed",
+   "Crit"
+  ],
+  "rolls": [
+   "5–8",
+   "4.7–8.2%",
+   "3.4–5.9%"
+  ],
+  "passive": "Piercing Thrust",
+  "effect": "30% chance on hit: ARMOR BREAK (20%, 4s)",
+  "sprite": "g-royal-orc-spear.png",
+  "use": "DPS"
+ },
+ {
+  "id": "goblin-shortbow",
+  "name": "Goblin Shortbow",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "ATK",
+   "ATK Speed"
+  ],
+  "sprite": "g-goblin-shortbow.png",
+  "rolls": [
+   "3–5",
+   "2.5–4.4%"
+  ],
+  "use": "DPS"
+ },
+ {
+  "id": "goblin-buckler",
+  "name": "Goblin Buckler",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "HP",
+   "Defense"
+  ],
+  "rolls": [
+   "65–103",
+   "1.9–3.2%"
+  ],
+  "sprite": "g-goblin-buckler.png",
+  "use": "Tank"
+ },
+ {
+  "id": "goblin-club",
+  "name": "Goblin Club",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "ATK",
+   "HP"
+  ],
+  "rolls": [
+   "3–5",
+   "39–62"
+  ],
+  "sprite": "g-goblin-club.png",
+  "use": "DPS"
+ },
+ {
+  "id": "goblin-knife",
+  "name": "Goblin Knife",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Dungeon Gate",
+  "stats": [
+   "ATK",
+   "Crit"
+  ],
+  "rolls": [
+   "3–5",
+   "2.5–4.4%"
+  ],
+  "sprite": "g-goblin-knife.png",
+  "use": "DPS"
+ },
+ {
+  "id": "gaara-sand-gourd",
+  "name": "Gaara Sand Gourd",
+  "rarity": "Legendary",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK"
+  ],
+  "rolls": [
+   "203–321",
+   "6.1–10.1%",
+   "6–9"
+  ],
+  "passive": "Absolute Defense",
+  "effect": "30% chance: attackers get SLOW (40%, 4s). Wave start: a shield of 25% max HP",
+  "sprite": "g-gaara-sand-gourd.png",
+  "use": "Tank"
+ },
+ {
+  "id": "kidomaru-bow",
+  "name": "Kidomaru Bow",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg"
+  ],
+  "rolls": [
+   "7–11",
+   "4.9–8.6%",
+   "8.8–15.8%"
+  ],
+  "passive": "Fierce Rip",
+  "effect": "Every 5th hit deals +150% ATK",
+  "sprite": "g-kidomaru-bow.png",
+  "use": "DPS"
+ },
+ {
+  "id": "tayuya-flute",
+  "name": "Tayuya Flute",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "Special Dmg",
+   "Energy",
+   "HP"
+  ],
+  "rolls": [
+   "14.1–22.9%",
+   "7.4–12.3%",
+   "71–112"
+  ],
+  "passive": "Demon Flute",
+  "effect": "25% chance on hit: SLOW (40%, 4s). Specials inflict WEAKEN (25%, 5s)",
+  "sprite": "g-tayuya-flute.png",
+  "use": "Support"
+ },
+ {
+  "id": "sand-shin-guards",
+  "name": "Sand Shin Guards",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "HP",
+   "Dodge"
+  ],
+  "rolls": [
+   "88–140",
+   "2–3.3%"
+  ],
+  "sprite": "g-sand-shin-guards.png",
+  "use": "Tank"
+ },
+ {
+  "id": "sound-headband",
+  "name": "Sound Headband",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "HP",
+   "Energy"
+  ],
+  "rolls": [
+   "88–140",
+   "4–6.6%"
+  ],
+  "sprite": "g-sound-headband.png",
+  "use": "Support"
+ },
+ {
+  "id": "kunai",
+  "name": "Kunai",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "ATK",
+   "Crit"
+  ],
+  "rolls": [
+   "4–7",
+   "2.6–4.6%"
+  ],
+  "sprite": "g-kunai.png",
+  "use": "DPS"
+ },
+ {
+  "id": "shuriken",
+  "name": "Shuriken",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Leaf Village",
+  "stats": [
+   "ATK",
+   "ATK Speed"
+  ],
+  "rolls": [
+   "4–7",
+   "2.6–4.6%"
+  ],
+  "sprite": "g-shuriken.png",
+  "use": "DPS"
+ },
+ {
+  "id": "darkness-pact-mantle",
+  "name": "Darkness Pact Mantle",
+  "rarity": "Mythic",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "ATK",
+   "HP",
+   "Crit Dmg",
+   "Lifesteal"
+  ],
+  "rolls": [
+   "31–49",
+   "514–813",
+   "26.1–46.9%",
+   "2.2–3.9%"
+  ],
+  "passive": "Primal Fear",
+  "effect": "Specials inflict BLIND (50%, 4s). +30% damage to bosses and elites",
+  "ability": "Darkness Arms",
+  "activeEffect": "Arms of darkness impale every enemy. 220% ATK to EVERY enemy, BLIND (50%, 4s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-darkness-pact-mantle.png",
+  "use": "DPS"
+ },
+ {
+  "id": "bomb-pin-choker",
+  "name": "Bomb Pin Choker",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "ATK",
+   "Special Dmg",
+   "HP"
+  ],
+  "rolls": [
+   "8–14",
+   "10.3–16.7%",
+   "89–141"
+  ],
+  "passive": "Bomb Devil",
+  "effect": "25% chance on hit: BURN (5% ATK/s, 5s). When defeated, explodes on every enemy for 200% ATK + BURN (5% ATK/s, 5s)",
+  "sprite": "g-bomb-pin-choker.png",
+  "use": "DPS"
+ },
+ {
+  "id": "katana-hybrid-blade",
+  "name": "Katana Hybrid Blade",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "ATK",
+   "ATK Speed",
+   "Crit Dmg"
+  ],
+  "rolls": [
+   "8–14",
+   "5.2–9%",
+   "9.2–16.6%"
+  ],
+  "passive": "Quick Draw",
+  "effect": "25% chance on hit: BLEED (8% ATK/s, 4s). The first attack each wave deals +150%",
+  "sprite": "g-katana-hybrid-blade.png",
+  "use": "DPS"
+ },
+ {
+  "id": "doll-joint-charm",
+  "name": "Doll Joint Charm",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "HP",
+   "Dodge"
+  ],
+  "rolls": [
+   "111–176",
+   "2.1–3.4%"
+  ],
+  "sprite": "g-doll-joint-charm.png",
+  "use": "Tank"
+ },
+ {
+  "id": "street-knife",
+  "name": "Street Knife",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "ATK",
+   "Lifesteal"
+  ],
+  "rolls": [
+   "5–8",
+   "0.7–1.2%"
+  ],
+  "sprite": "g-street-knife.png",
+  "use": "DPS"
+ },
+ {
+  "id": "yakuza-pistol",
+  "name": "Yakuza Pistol",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "ATK",
+   "Crit"
+  ],
+  "rolls": [
+   "5–8",
+   "2.8–4.8%"
+  ],
+  "sprite": "g-yakuza-pistol.png",
+  "use": "DPS"
+ },
+ {
+  "id": "black-tie",
+  "name": "Black Tie",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Devil City",
+  "stats": [
+   "HP",
+   "Energy"
+  ],
+  "rolls": [
+   "111–176",
+   "4.1–6.9%"
+  ],
+  "sprite": "g-black-tie.png",
+  "use": "Support"
+ },
+ {
+  "id": "charon-counter-gauntlets",
+  "name": "Charon Counter Gauntlets",
+  "rarity": "Legendary",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK"
+  ],
+  "rolls": [
+   "309–489",
+   "6.6–11%",
+   "9–14"
+  ],
+  "passive": "Kinetic Counter",
+  "effect": "30% chance to counter-attack for 150% ATK when hit. +6 energy whenever hit",
+  "sprite": "g-charon-counter-gauntlets.png",
+  "use": "Tank"
+ },
+ {
+  "id": "sho-katana",
+  "name": "Sho Katana",
+  "rarity": "Legendary",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "ATK",
+   "Crit",
+   "ATK Speed"
+  ],
+  "rolls": [
+   "15–24",
+   "8.8–15.5%",
+   "6.6–11.6%"
+  ],
+  "passive": "Universe Time",
+  "effect": "15% chance on hit: STUN (1s). The first attack each wave deals +100%",
+  "sprite": "g-sho-katana.png",
+  "use": "DPS"
+ },
+ {
+  "id": "arrow-flame-bow",
+  "name": "Arrow Flame Bow",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "ATK",
+   "Crit",
+   "ATK Speed"
+  ],
+  "rolls": [
+   "10–16",
+   "5.4–9.4%",
+   "3.8–6.7%"
+  ],
+  "passive": "Flame Arrows",
+  "effect": "30% chance on hit: BURN (5% ATK/s, 5s). +15% damage to enemies with BURN",
+  "sprite": "g-arrow-flame-bow.png",
+  "use": "DPS"
+ },
+ {
+  "id": "assault-bullet-bracer",
+  "name": "Assault Bullet Bracer",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "ATK",
+   "ATK Speed",
+   "Crit Dmg"
+  ],
+  "rolls": [
+   "10–16",
+   "5.4–9.4%",
+   "9.6–17.3%"
+  ],
+  "passive": "Bullet Barrage",
+  "effect": "Every 4th hit deals +60% ATK to every enemy",
+  "sprite": "g-assault-bullet-bracer.png",
+  "use": "DPS"
+ },
+ {
+  "id": "ash-boots",
+  "name": "Ash Boots",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "ATK Speed",
+   "Dodge"
+  ],
+  "rolls": [
+   "4.8–8.4%",
+   "2.2–3.6%"
+  ],
+  "sprite": "g-ash-boots.png",
+  "use": "DPS"
+ },
+ {
+  "id": "company-3-helmet",
+  "name": "Company 3 Helmet",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "HP",
+   "Defense"
+  ],
+  "rolls": [
+   "134–213",
+   "2.2–3.6%"
+  ],
+  "sprite": "g-company-3-helmet.png",
+  "use": "Tank"
+ },
+ {
+  "id": "white-clad-hood",
+  "name": "White Clad Hood",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "HP",
+   "Dodge"
+  ],
+  "rolls": [
+   "134–213",
+   "2.2–3.6%"
+  ],
+  "sprite": "g-white-clad-hood.png",
+  "use": "Tank"
+ },
+ {
+  "id": "crusader-saber",
+  "name": "Crusader Saber",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Sol Cathedral",
+  "stats": [
+   "ATK",
+   "Crit"
+  ],
+  "rolls": [
+   "6–10",
+   "2.9–5%"
+  ],
+  "sprite": "g-crusader-saber.png",
+  "use": "DPS"
+ },
+ {
+  "id": "admiral-magma-gauntlet",
+  "name": "Admiral Magma Gauntlet",
+  "rarity": "Legendary",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "ATK",
+   "HP",
+   "Special Dmg"
+  ],
+  "rolls": [
+   "17–28",
+   "290–459",
+   "13.8–22.4%"
+  ],
+  "passive": "Great Eruption",
+  "effect": "50% chance on hit: BURN (6% ATK/s, 5s). Attackers get BURN (5% ATK/s, 5s)",
+  "sprite": "g-admiral-magma-gauntlet.png",
+  "use": "DPS"
+ },
+ {
+  "id": "doflamingo-glasses",
+  "name": "Doflamingo Glasses",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "Crit",
+   "Crit Dmg",
+   "ATK"
+  ],
+  "rolls": [
+   "8–14%",
+   "14–25.2%",
+   "6–10"
+  ],
+  "passive": "Parasite String",
+  "effect": "Critical hits inflict STUN (0.8s)",
+  "sprite": "g-doflamingo-glasses.png",
+  "use": "DPS"
+ },
+ {
+  "id": "crocodile-hook",
+  "name": "Crocodile Hook",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "ATK",
+   "Lifesteal",
+   "HP"
+  ],
+  "rolls": [
+   "12–19",
+   "1.4–2.5%",
+   "126–200"
+  ],
+  "passive": "Desert Hook",
+  "effect": "30% chance on hit: POISON (1% max HP/s, 6s). Below 50% HP: 5% lifesteal",
+  "sprite": "g-crocodile-hook.png",
+  "use": "DPS"
+ },
+ {
+  "id": "marine-cap",
+  "name": "Marine Cap",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "HP",
+   "Energy"
+  ],
+  "rolls": [
+   "158–249",
+   "4.5–7.5%"
+  ],
+  "sprite": "g-marine-cap.png",
+  "use": "Support"
+ },
+ {
+  "id": "marine-rifle",
+  "name": "Marine Rifle",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "ATK",
+   "Crit Dmg"
+  ],
+  "rolls": [
+   "8–12",
+   "7.5–13.5%"
+  ],
+  "sprite": "g-marine-rifle.png",
+  "use": "DPS"
+ },
+ {
+  "id": "marine-saber",
+  "name": "Marine Saber",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "ATK",
+   "Crit"
+  ],
+  "rolls": [
+   "8–12",
+   "3–5.3%"
+  ],
+  "sprite": "g-marine-saber.png",
+  "use": "DPS"
+ },
+ {
+  "id": "marine-shield",
+  "name": "Marine Shield",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Marine Fortress",
+  "stats": [
+   "HP",
+   "Defense"
+  ],
+  "rolls": [
+   "158–249",
+   "2.3–3.8%"
+  ],
+  "sprite": "g-marine-shield.png",
+  "use": "Tank"
+ },
+ {
+  "id": "dordoni-wind-boots",
+  "name": "Dordoni Wind Boots",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "ATK Speed",
+   "Dodge",
+   "ATK"
+  ],
+  "rolls": [
+   "8.3–14.6%",
+   "4.4–7.3%",
+   "7–11"
+  ],
+  "passive": "Sonido",
+  "effect": "20% chance on hit: SLOW (40%, 4s). The first attack each wave deals +120%",
+  "sprite": "g-dordoni-wind-boots.png",
+  "use": "DPS"
+ },
+ {
+  "id": "cirucci-wing-charm",
+  "name": "Cirucci Wing Charm",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "Dodge",
+   "ATK Speed",
+   "ATK"
+  ],
+  "rolls": [
+   "6.2–10.4%",
+   "5.8–10.2%",
+   "7–11"
+  ],
+  "passive": "Golondrina",
+  "effect": "Dodging counter-attacks for 80% ATK",
+  "sprite": "g-cirucci-wing-charm.png",
+  "use": "DPS"
+ },
+ {
+  "id": "hollow-fang",
+  "name": "Hollow Fang",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "ATK",
+   "Lifesteal"
+  ],
+  "rolls": [
+   "9–14",
+   "0.8–1.4%"
+  ],
+  "sprite": "g-hollow-fang.png",
+  "use": "DPS"
+ },
+ {
+  "id": "bone-mask",
+  "name": "Bone Mask",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "HP",
+   "Defense"
+  ],
+  "rolls": [
+   "181–286",
+   "2.3–3.9%"
+  ],
+  "sprite": "g-bone-mask.png",
+  "use": "Tank"
+ },
+ {
+  "id": "arrancar-sash",
+  "name": "Arrancar Sash",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "HP",
+   "ATK Speed"
+  ],
+  "rolls": [
+   "181–286",
+   "3.1–5.5%"
+  ],
+  "sprite": "g-arrancar-sash.png",
+  "use": "Tank"
+ },
+ {
+  "id": "exequias-sword",
+  "name": "Exequias Sword",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Hollow Desert",
+  "stats": [
+   "ATK",
+   "Crit"
+  ],
+  "rolls": [
+   "9–14",
+   "3.1–5.5%"
+  ],
+  "sprite": "g-exequias-sword.png",
+  "use": "DPS"
+ },
+ {
+  "id": "mosquito-cane",
+  "name": "Mosquito Cane",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "ATK",
+   "Lifesteal",
+   "HP"
+  ],
+  "rolls": [
+   "16–25",
+   "1.5–2.6%",
+   "163–258"
+  ],
+  "passive": "Blood Drain",
+  "effect": "25% chance on hit: BLEED (8% ATK/s, 4s). Below 50% HP: 7.5% lifesteal",
+  "sprite": "g-mosquito-cane.png",
+  "use": "DPS"
+ },
+ {
+  "id": "giriko-chainblade",
+  "name": "Giriko Chainblade",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "ATK",
+   "ATK Speed",
+   "Crit Dmg"
+  ],
+  "rolls": [
+   "16–25",
+   "6–10.6%",
+   "10.8–19.4%"
+  ],
+  "passive": "Chainsaw Rampage",
+  "effect": "Every hit: +3% ATK (up to +30%, resets each wave)",
+  "sprite": "g-giriko-chainblade.png",
+  "use": "DPS"
+ },
+ {
+  "id": "spider-cloak",
+  "name": "Spider Cloak",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "HP",
+   "Dodge"
+  ],
+  "rolls": [
+   "204–323",
+   "2.4–4.1%"
+  ],
+  "sprite": "g-spider-cloak.png",
+  "use": "Tank"
+ },
+ {
+  "id": "guard-dagger",
+  "name": "Guard Dagger",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "ATK",
+   "ATK Speed"
+  ],
+  "rolls": [
+   "10–16",
+   "3.2–5.7%"
+  ],
+  "sprite": "g-guard-dagger.png",
+  "use": "DPS"
+ },
+ {
+  "id": "web-shield",
+  "name": "Web Shield",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "HP",
+   "Defense"
+  ],
+  "rolls": [
+   "204–323",
+   "2.4–4.1%"
+  ],
+  "sprite": "g-web-shield.png",
+  "use": "Tank"
+ },
+ {
+  "id": "castle-spear",
+  "name": "Castle Spear",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Death City",
+  "stats": [
+   "ATK",
+   "Crit"
+  ],
+  "rolls": [
+   "10–16",
+   "3.2–5.7%"
+  ],
+  "sprite": "g-castle-spear.png",
+  "use": "DPS"
+ },
+ {
+  "id": "zarbon-earrings",
+  "name": "Zarbon Earrings",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "HP",
+   "ATK",
+   "Special Dmg"
+  ],
+  "rolls": [
+   "363–575",
+   "12–19",
+   "9–14.6%"
+  ],
+  "passive": "Monster Form",
+  "effect": "Below 40% HP: +40% ATK, +20% attack speed",
+  "sprite": "g-zarbon-earrings.png",
+  "use": "Support"
+ },
+ {
+  "id": "jeice-scouter",
+  "name": "Jeice Scouter",
+  "rarity": "Epic",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "Crit",
+   "Crit Dmg",
+   "Energy"
+  ],
+  "rolls": [
+   "9–15.7%",
+   "15.7–28.2%",
+   "6.7–11.2%"
+  ],
+  "passive": "Crusher Ball",
+  "effect": "Every 5th hit deals +200% ATK",
+  "sprite": "g-jeice-scouter.png",
+  "use": "DPS"
+ },
+ {
+  "id": "force-armor",
+  "name": "Force Armor",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "HP",
+   "Defense"
+  ],
+  "rolls": [
+   "227–359",
+   "2.5–4.2%"
+  ],
+  "sprite": "g-force-armor.png",
+  "use": "Tank"
+ },
+ {
+  "id": "battle-boots",
+  "name": "Battle Boots",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "ATK Speed",
+   "Dodge"
+  ],
+  "rolls": [
+   "5.6–9.8%",
+   "2.5–4.2%"
+  ],
+  "sprite": "g-battle-boots.png",
+  "use": "DPS"
+ },
+ {
+  "id": "battle-gloves",
+  "name": "Battle Gloves",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "ATK",
+   "ATK Speed"
+  ],
+  "rolls": [
+   "11–17",
+   "3.4–5.9%"
+  ],
+  "sprite": "g-battle-gloves.png",
+  "use": "DPS"
+ },
+ {
+  "id": "scout-scouter",
+  "name": "Scout Scouter",
+  "rarity": "Common",
+  "source": "Story Chapter",
+  "set": "Green Planet",
+  "stats": [
+   "Crit",
+   "ATK"
+  ],
+  "rolls": [
+   "5.6–9.8%",
+   "6–10"
+  ],
+  "sprite": "g-scout-scouter.png",
+  "use": "DPS"
+ },
+ {
+  "id": "black-headband",
+  "name": "Black Headband",
+  "rarity": "Mythic",
+  "source": "World 2",
+  "set": "Sky Dungeon",
+  "stats": [
+   "ATK",
+   "HP",
+   "Crit Dmg",
+   "ATK Speed"
+  ],
+  "partial": true,
+  "sprite": "g-black-headband.png",
+  "rolls": [
+   "32–52",
+   "541–856",
+   "27.4–49.4%",
+   "9.4–16.5%"
+  ],
+  "passive": "Not Yet",
+  "effect": "Below 50% HP: +30% ATK. Once per wave, survives a lethal hit with 1 HP and heals 30%",
+  "ability": "Limit Break",
+  "activeEffect": "The wearer goes past its limit: for 5 seconds it hits far harder. wearer: MIGHT (40%, 5s).",
+  "cooldown": 25,
+  "use": "DPS"
+ },
+ {
+  "id": "sealing-cube",
+  "name": "Sealing Cube",
+  "rarity": "Mythic",
+  "source": "World 2",
+  "set": "Cursed Station",
+  "stats": [
+   "ATK",
+   "Special Dmg",
+   "Energy",
+   "HP"
+  ],
+  "partial": true,
+  "sprite": "g-sealing-cube.png",
+  "rolls": [
+   "32–52",
+   "25.1–40.8%",
+   "16.5–27.4%",
+   "405–642"
+  ],
+  "passive": "Open Gate",
+  "effect": "20% chance on hit: SEAL (4s)",
+  "ability": "Sealed Realm",
+  "activeEffect": "The cube opens its eyes on one enemy and shuts it inside. 300% ATK to ONE enemy, STUN (2.5s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "use": "DPS"
+ },
+ {
+  "id": "bullet-belt",
+  "name": "Bullet Belt",
+  "rarity": "Epic",
+  "source": "Raid Boss",
+  "set": "Raid Boss",
+  "stats": [
+   "ATK",
+   "ATK Speed",
+   "Crit"
+  ],
+  "sprite": "g-bullet-belt.png",
+  "rolls": [
+   "19–30",
+   "6.5–11.4%",
+   "4.6–8.1%"
+  ],
+  "passive": "Full Auto",
+  "effect": "Every attack: +3% ATK (up to +30%, resets each wave)",
+  "use": "DPS"
+ },
+ {
+  "id": "bone-scope-visor",
+  "name": "Bone Scope Visor",
+  "rarity": "Epic",
+  "source": "Raid Boss",
+  "set": "Raid Boss",
+  "stats": [
+   "Crit",
+   "Crit Dmg",
+   "ATK"
+  ],
+  "rolls": [
+   "9.3–16.2%",
+   "16.2–29.2%",
+   "10–15"
+  ],
+  "passive": "Dead Eye",
+  "effect": "Critical hits inflict ARMOR BREAK (20%, 4s). +30% damage to enemies below 50% HP",
+  "sprite": "g-bone-scope-visor.png",
+  "use": "DPS"
+ },
+ {
+  "id": "golden-dragon-cannon",
+  "name": "Golden Dragon Cannon",
+  "rarity": "Divine",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit",
+   "Special Dmg",
+   "ATK Speed",
+   "Energy"
+  ],
+  "rolls": [
+   "60–96",
+   "62.1–111.8%",
+   "22.1–38.6%",
+   "41.4–67.3%",
+   "19.3–33.8%",
+   "26.9–44.8%"
+  ],
+  "passive": "Dragon's Roar",
+  "effect": "Every 3rd hit deals +220% ATK and inflicts BURN (5% ATK/s, 4s). +15% damage to bosses and elites",
+  "ability": "Imperial Dragon Breath",
+  "activeEffect": "The cannon roars: a golden dragon's breath tears through every enemy and breaks their armor. 550% ATK to EVERY enemy, ARMOR BREAK (30%, 6s) (SPECIAL DMG boosts it).",
+  "cooldown": 25,
+  "sprite": "g-golden-dragon-cannon.png",
+  "use": "DPS"
+ },
+ {
+  "id": "heavenly-dragon-mantle",
+  "name": "Heavenly Dragon Mantle",
+  "rarity": "Secret",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "HP",
+   "Defense",
+   "Dodge",
+   "Healing",
+   "ATK"
+  ],
+  "rolls": [
+   "1092–1729",
+   "15.3–25.5%",
+   "13.5–22.5%",
+   "33.6–50.4%",
+   "34–54"
+  ],
+  "passive": "Dragon's Scales",
+  "effect": "Sends 30% of damage taken back at the attacker. Wave start: shields the whole team for 25% max HP",
+  "ability": "Coiling Dragon Guard",
+  "activeEffect": "A golden dragon coils around the whole team: it takes far less damage and sends part of every blow back. team: GUARD (45%, 5s), team: REFLECT (30%, 5s).",
+  "cooldown": 25,
+  "sprite": "g-heavenly-dragon-mantle.png",
+  "use": "Tank"
+ },
+ {
+  "id": "cloud-lotus-throne",
+  "name": "Cloud Lotus Throne",
+  "rarity": "Secret",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "Healing",
+   "HP",
+   "Energy",
+   "Defense",
+   "Special Dmg"
+  ],
+  "rolls": [
+   "48–72%",
+   "928–1470",
+   "27–45%",
+   "12.6–21%",
+   "31.2–50.7%"
+  ],
+  "passive": "Seat of Heaven",
+  "effect": "Wave start: the whole team gets +25 energy. After a special: whole team gets REGEN (4%, 5s)",
+  "ability": "Heaven's Grace",
+  "activeEffect": "The whole team heals. ONCE PER FIGHT: for 10 seconds nobody on the team can drop below 1 HP (3 seconds in PvP). team: REGEN (7%, 5s).",
+  "cooldown": 25,
+  "sprite": "g-cloud-lotus-throne.png",
+  "use": "Support"
+ },
+ {
+  "id": "cloud-walker-sandals",
+  "name": "Cloud Walker Sandals",
+  "rarity": "Legendary",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "ATK Speed",
+   "Dodge",
+   "ATK"
+  ],
+  "rolls": [
+   "13.8–24.2%",
+   "8.3–13.8%",
+   "18–29"
+  ],
+  "passive": "Walk on Clouds",
+  "effect": "The first attack each wave deals +100%. Dodging counter-attacks for 100% ATK",
+  "sprite": "g-cloud-walker-sandals.png",
+  "use": "DPS"
+ },
+ {
+  "id": "dragon-emperor-sash",
+  "name": "Dragon Emperor Sash",
+  "rarity": "Legendary",
+  "source": "Secret Boss",
+  "set": "Secret Boss",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK"
+  ],
+  "rolls": [
+   "628–994",
+   "8.3–13.8%",
+   "18–29"
+  ],
+  "passive": "Dragon's Coil",
+  "effect": "Sends 20% of damage taken back at the attacker. Wave start: shields the whole team for 15% max HP",
+  "sprite": "g-dragon-emperor-sash.png",
+  "use": "Tank"
+ },
+ {
+  "id": "stagnation-shackle",
+  "name": "Stagnation Shackle",
+  "rarity": "Legendary",
+  "source": "Guild Boss",
+  "set": "Spiral Nemesis",
+  "stats": [
+   "ATK",
+   "ATK Speed",
+   "Crit"
+  ],
+  "rolls": [
+   "27–44",
+   "10.7–18.7%",
+   "8–14%"
+  ],
+  "passive": "Stagnation",
+  "effect": "Attacks inflict SLOW (10%, 3s)",
+  "sprite": "g-stagnation-shackle.png",
+  "use": "DPS"
+ },
+ {
+  "id": "crown-of-despair",
+  "name": "Crown of Despair",
+  "rarity": "Legendary",
+  "source": "Guild Boss",
+  "set": "Spiral Nemesis",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK"
+  ],
+  "rolls": [
+   "575–910",
+   "8–13.3%",
+   "16–26"
+  ],
+  "passive": "Despair",
+  "effect": "Attackers get WEAKEN (8%, 3s)",
+  "note": "Sources disagree on Weaken strength (8% or 9%). Both report 3s.",
+  "sprite": "g-crown-of-despair.png",
+  "use": "Tank"
+ },
+ {
+  "id": "beast-s-brand",
+  "name": "Beast's Brand",
+  "rarity": "Legendary",
+  "source": "Elemental Rush",
+  "set": "Ifrit",
+  "stats": [
+   "ATK",
+   "Crit Dmg",
+   "Crit"
+  ],
+  "rolls": [
+   "30–48",
+   "27.6–49.7%",
+   "8.3–14.5%"
+  ],
+  "passive": "Branded",
+  "effect": "30% chance on hit: BURN (5% ATK/s, 5s). +15% damage to enemies with BURN",
+  "sprite": "g-beast-s-brand.png",
+  "use": "DPS"
+ },
+ {
+  "id": "cinder-crane",
+  "name": "Cinder Crane",
+  "rarity": "Legendary",
+  "source": "Elemental Rush",
+  "set": "Ifrit",
+  "stats": [
+   "ATK Speed",
+   "Dodge",
+   "ATK"
+  ],
+  "rolls": [
+   "13.8–24.2%",
+   "8.3–13.8%",
+   "18–29"
+  ],
+  "passive": "Paper Wings",
+  "effect": "Dodging counter-attacks for 100% ATK",
+  "sprite": "g-cinder-crane.png",
+  "use": "DPS"
+ },
+ {
+  "id": "molten-heart",
+  "name": "Molten Heart",
+  "rarity": "Legendary",
+  "source": "Elemental Rush",
+  "set": "Ifrit",
+  "stats": [
+   "HP",
+   "ATK",
+   "Lifesteal"
+  ],
+  "rolls": [
+   "628–994",
+   "24–38",
+   "2.1–3.6%"
+  ],
+  "passive": "Undying Ember",
+  "effect": "Once per wave, survives a lethal hit with 1 HP and heals 30%",
+  "sprite": "g-molten-heart.png",
+  "use": "Tank"
+ },
+ {
+  "id": "frost-ribbon",
+  "name": "Frost Ribbon",
+  "rarity": "Legendary",
+  "source": "Elemental Rush",
+  "set": "Puck",
+  "stats": [
+   "ATK",
+   "ATK Speed",
+   "Crit"
+  ],
+  "rolls": [
+   "30–48",
+   "11–19.3%",
+   "8.3–14.5%"
+  ],
+  "passive": "Frostbite",
+  "effect": "40% chance on hit: SLOW (40%, 4s)",
+  "sprite": "g-frost-ribbon.png",
+  "use": "DPS"
+ },
+ {
+  "id": "first-seed",
+  "name": "First Seed",
+  "rarity": "Legendary",
+  "source": "Elemental Rush",
+  "set": "Adam",
+  "stats": [
+   "HP",
+   "Healing",
+   "Energy"
+  ],
+  "rolls": [
+   "628–994",
+   "22.1–33.1%",
+   "12.4–20.7%"
+  ],
+  "passive": "Seed of Life",
+  "effect": "Regenerates 1% max HP every second",
+  "sprite": "g-first-seed.png",
+  "use": "Support"
+ },
+ {
+  "id": "impact-shard",
+  "name": "Impact Shard",
+  "rarity": "Legendary",
+  "source": "Elemental Rush",
+  "set": "Adam",
+  "stats": [
+   "ATK",
+   "Special Dmg",
+   "Crit"
+  ],
+  "rolls": [
+   "30–48",
+   "22.1–35.9%",
+   "8.3–14.5%"
+  ],
+  "passive": "Aftershock",
+  "effect": "25% chance on hit: WEAKEN (25%, 5s). +25% damage to enemies with WEAKEN",
+  "sprite": "g-impact-shard.png",
+  "use": "DPS"
+ },
+ {
+  "id": "iron-fist-bonsai",
+  "name": "Iron Fist Bonsai",
+  "rarity": "Legendary",
+  "source": "Elemental Rush",
+  "set": "Guanyin",
+  "stats": [
+   "ATK",
+   "HP",
+   "Crit Dmg"
+  ],
+  "rolls": [
+   "30–48",
+   "502–795",
+   "20.7–37.3%"
+  ],
+  "passive": "Rooted Fist",
+  "effect": "12% chance on hit: STUN (0.8s)",
+  "sprite": "g-iron-fist-bonsai.png",
+  "use": "DPS"
+ },
+ {
+  "id": "idol-s-crown",
+  "name": "Idol's Crown",
+  "rarity": "Mythic",
+  "source": "Elemental Rush",
+  "set": "Statue of God",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK",
+   "Healing"
+  ],
+  "rolls": [
+   "704–1114",
+   "9.8–16.3%",
+   "23–38",
+   "19.6–29.4%"
+  ],
+  "passive": "Stone Skin",
+  "effect": "Takes 8% less damage. Immune to BLIND, SEAL",
+  "ability": "Stone Skin",
+  "activeEffect": "The wearer turns to stone: it takes far less damage and turns part of it back on its attackers. wearer: GUARD (50%, 5s), wearer: REFLECT (30%, 5s).",
+  "cooldown": 25,
+  "sprite": "g-idol-s-crown.png",
+  "use": "Tank"
+ },
+ {
+  "id": "idol-s-eye",
+  "name": "Idol's Eye",
+  "rarity": "Legendary",
+  "source": "Elemental Rush",
+  "set": "Statue of God",
+  "stats": [
+   "ATK",
+   "Crit",
+   "Crit Dmg"
+  ],
+  "rolls": [
+   "30–48",
+   "11–19.3%",
+   "20.7–37.3%"
+  ],
+  "passive": "Gaze of God",
+  "effect": "30% chance on hit: BURN (5% ATK/s, 5s). +15% damage to enemies with BURN",
+  "sprite": "g-idol-s-eye.png",
+  "use": "DPS"
+ },
+ {
+  "id": "abyssal-crown",
+  "name": "Abyssal Crown",
+  "rarity": "Legendary",
+  "source": "Raid Boss",
+  "set": "Abyssal Devil",
+  "stats": [
+   "HP",
+   "Defense",
+   "ATK"
+  ],
+  "partial": true,
+  "sprite": "g-abyssal-crown.png",
+  "rolls": [
+   "628–994",
+   "8.3–13.8%",
+   "18–29"
+  ],
+  "passive": "Crown of Horns",
+  "effect": "50% chance: attackers get BLEED (8% ATK/s, 4s)",
+  "use": "Tank"
+ },
+ {
+  "id": "devil-s-pendant",
+  "name": "Devil's Pendant",
+  "rarity": "Legendary",
+  "source": "Raid Boss",
+  "set": "Abyssal Devil",
+  "stats": [
+   "HP",
+   "ATK",
+   "Lifesteal"
+  ],
+  "partial": true,
+  "sprite": "g-devil-s-pendant.png",
+  "rolls": [
+   "628–994",
+   "24–38",
+   "2.1–3.6%"
+  ],
+  "passive": "Blood Oath",
+  "effect": "30% chance on hit: BLEED (8% ATK/s, 4s). +15% damage to enemies with BLEED",
+  "use": "Tank"
+ },
+ {
+  "id": "crimson-core",
+  "name": "Crimson Core",
+  "rarity": "Legendary",
+  "source": "Raid Boss",
+  "set": "Siege Golem",
+  "stats": [
+   "HP",
+   "ATK",
+   "Lifesteal"
+  ],
+  "rolls": [
+   "575–910",
+   "22–35",
+   "2–3.5%"
+  ],
+  "passive": "Blood Pact",
+  "effect": "30% chance on hit: BLEED (8% ATK/s, 4s)",
+  "sprite": "g-crimson-core.png",
+  "use": "Tank"
+ },
+ {
+  "id": "shroud-of-the-supreme",
+  "name": "Shroud of the Supreme",
+  "rarity": "Legendary",
+  "source": "Raid Boss",
+  "set": "Siege Golem",
+  "stats": [
+   "HP",
+   "Defense",
+   "Dodge"
+  ],
+  "sprite": "g-shroud-of-the-supreme.png",
+  "rolls": [
+   "575–910",
+   "8–13.3%",
+   "6–10%"
+  ],
+  "passive": "Shadow Step",
+  "effect": "Dodging counter-attacks for 80% ATK",
+  "use": "Tank"
+ }
+]

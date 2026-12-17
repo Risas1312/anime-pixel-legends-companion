@@ -1,0 +1,1718 @@
+{
+ "updated": "17 dic 2026",
+ "maps": [
+  {
+   "id": 1,
+   "name": "Wisteria Shrine",
+   "world": 1,
+   "enemies": "Dark",
+   "weakTo": "Light",
+   "bosses": [
+    "Hand Demon",
+    "Shackled Oni"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Dungeon Gate",
+   "world": 1,
+   "enemies": "Nature",
+   "weakTo": "Fire",
+   "bosses": [
+    "Orc General",
+    "Hexlord"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Leaf Village",
+   "world": 1,
+   "enemies": "Dark",
+   "weakTo": "Light",
+   "bosses": [
+    "Dune Warden",
+    "Serpent Alchemist"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Devil City",
+   "world": 1,
+   "enemies": "Fire",
+   "weakTo": "Water",
+   "bosses": [
+    "Possessed Girl",
+    "Command Regent"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Sol Cathedral",
+   "world": 1,
+   "enemies": "Fire",
+   "weakTo": "Water",
+   "bosses": [
+    "Charon",
+    "Stillhour Knight"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Marine Fortress",
+   "world": 1,
+   "enemies": "Water",
+   "weakTo": "Nature",
+   "bosses": [
+    "Caldera Marshal",
+    "Blackbeard"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Hollow Desert",
+   "world": 1,
+   "enemies": "Dark",
+   "weakTo": "Light",
+   "bosses": [
+    "Azure Ravager",
+    "Pale Revenant"
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Death City",
+   "world": 1,
+   "enemies": "Dark",
+   "weakTo": "Light",
+   "bosses": [
+    "Arachne",
+    "Asura"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Green Planet",
+   "world": 1,
+   "enemies": "Light",
+   "weakTo": "Dark",
+   "bosses": [
+    "Vanguard Captain",
+    "Frost Imperator"
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Sky Dungeon",
+   "world": 2,
+   "enemies": "Nature",
+   "weakTo": "Fire",
+   "bosses": [
+    "Saint of the Light Blade",
+    "The Despairing Beast"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Cursed Station",
+   "world": 2,
+   "enemies": "Dark",
+   "weakTo": "Light",
+   "bosses": [
+    "The Patchwork Curse",
+    "The Sea Curse"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Monster Village",
+   "world": 2,
+   "enemies": "Nature",
+   "weakTo": "Fire",
+   "bosses": [
+    "The Demon Butler"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Ant Nest",
+   "world": 2,
+   "enemies": "Nature",
+   "weakTo": "Fire",
+   "bosses": [
+    "The Hive King"
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "id": "1-1",
+   "name": "Lantern Path",
+   "map": "Wisteria Shrine",
+   "enemyLevel": 10,
+   "teamPower": 3800,
+   "firstClearGems": 200,
+   "boss": false
+  },
+  {
+   "id": "1-2",
+   "name": "Stone Steps",
+   "map": "Wisteria Shrine",
+   "enemyLevel": 10,
+   "teamPower": 3800,
+   "firstClearGems": 200,
+   "boss": false
+  },
+  {
+   "id": "1-3",
+   "name": "Wisteria Gate",
+   "map": "Wisteria Shrine",
+   "enemyLevel": 10,
+   "teamPower": 3800,
+   "firstClearGems": 200,
+   "boss": false
+  },
+  {
+   "id": "1-4",
+   "name": "Hall of Pillars",
+   "map": "Wisteria Shrine",
+   "enemyLevel": 10,
+   "teamPower": 3800,
+   "firstClearGems": 200,
+   "boss": false
+  },
+  {
+   "id": "1-5",
+   "name": "Demon at Dusk (boss)",
+   "map": "Wisteria Shrine",
+   "enemyLevel": 10,
+   "teamPower": 3800,
+   "firstClearGems": 450,
+   "boss": true
+  },
+  {
+   "id": "2-1",
+   "name": "Gate Mouth",
+   "map": "Dungeon Gate",
+   "enemyLevel": 20,
+   "teamPower": 6100,
+   "firstClearGems": 250,
+   "boss": false
+  },
+  {
+   "id": "2-2",
+   "name": "Torch Hall",
+   "map": "Dungeon Gate",
+   "enemyLevel": 20,
+   "teamPower": 6100,
+   "firstClearGems": 275,
+   "boss": false
+  },
+  {
+   "id": "2-3",
+   "name": "Orc Barracks",
+   "map": "Dungeon Gate",
+   "enemyLevel": 20,
+   "teamPower": 6100,
+   "firstClearGems": 300,
+   "boss": false
+  },
+  {
+   "id": "2-4",
+   "name": "War Camp",
+   "map": "Dungeon Gate",
+   "enemyLevel": 20,
+   "teamPower": 6100,
+   "firstClearGems": 325,
+   "boss": false
+  },
+  {
+   "id": "2-5",
+   "name": "The Boss Room (boss)",
+   "map": "Dungeon Gate",
+   "enemyLevel": 20,
+   "teamPower": 6100,
+   "firstClearGems": 700,
+   "boss": true
+  },
+  {
+   "id": "3-1",
+   "name": "Village Gate",
+   "map": "Leaf Village",
+   "enemyLevel": 30,
+   "teamPower": 8900,
+   "firstClearGems": 375,
+   "boss": false
+  },
+  {
+   "id": "3-2",
+   "name": "Training Field",
+   "map": "Leaf Village",
+   "enemyLevel": 30,
+   "teamPower": 8900,
+   "firstClearGems": 400,
+   "boss": false
+  },
+  {
+   "id": "3-3",
+   "name": "Rooftop Chase",
+   "map": "Leaf Village",
+   "enemyLevel": 30,
+   "teamPower": 8900,
+   "firstClearGems": 425,
+   "boss": false
+  },
+  {
+   "id": "3-4",
+   "name": "Stone Faces",
+   "map": "Leaf Village",
+   "enemyLevel": 30,
+   "teamPower": 8900,
+   "firstClearGems": 450,
+   "boss": false
+  },
+  {
+   "id": "3-5",
+   "name": "The Invasion (boss)",
+   "map": "Leaf Village",
+   "enemyLevel": 30,
+   "teamPower": 8900,
+   "firstClearGems": 950,
+   "boss": true
+  },
+  {
+   "id": "4-1",
+   "name": "Back Alleys",
+   "map": "Devil City",
+   "enemyLevel": 40,
+   "teamPower": 12000,
+   "firstClearGems": 500,
+   "boss": false
+  },
+  {
+   "id": "4-2",
+   "name": "Zombie Street",
+   "map": "Devil City",
+   "enemyLevel": 40,
+   "teamPower": 12000,
+   "firstClearGems": 525,
+   "boss": false
+  },
+  {
+   "id": "4-3",
+   "name": "Under the Highway",
+   "map": "Devil City",
+   "enemyLevel": 40,
+   "teamPower": 12000,
+   "firstClearGems": 550,
+   "boss": false
+  },
+  {
+   "id": "4-4",
+   "name": "Public Safety",
+   "map": "Devil City",
+   "enemyLevel": 40,
+   "teamPower": 12000,
+   "firstClearGems": 575,
+   "boss": false
+  },
+  {
+   "id": "4-5",
+   "name": "The Control Devil (boss)",
+   "map": "Devil City",
+   "enemyLevel": 40,
+   "teamPower": 12000,
+   "firstClearGems": 1200,
+   "boss": true
+  },
+  {
+   "id": "5-1",
+   "name": "Factory Road",
+   "map": "Sol Cathedral",
+   "enemyLevel": 50,
+   "teamPower": 16000,
+   "firstClearGems": 625,
+   "boss": false
+  },
+  {
+   "id": "5-2",
+   "name": "The Bell Tower",
+   "map": "Sol Cathedral",
+   "enemyLevel": 50,
+   "teamPower": 16000,
+   "firstClearGems": 650,
+   "boss": false
+  },
+  {
+   "id": "5-3",
+   "name": "The Nave",
+   "map": "Sol Cathedral",
+   "enemyLevel": 50,
+   "teamPower": 16000,
+   "firstClearGems": 675,
+   "boss": false
+  },
+  {
+   "id": "5-4",
+   "name": "The Altar",
+   "map": "Sol Cathedral",
+   "enemyLevel": 50,
+   "teamPower": 16000,
+   "firstClearGems": 700,
+   "boss": false
+  },
+  {
+   "id": "5-5",
+   "name": "Pillar of Flame (boss)",
+   "map": "Sol Cathedral",
+   "enemyLevel": 50,
+   "teamPower": 16000,
+   "firstClearGems": 1450,
+   "boss": true
+  },
+  {
+   "id": "6-1",
+   "name": "Harbor Landing",
+   "map": "Marine Fortress",
+   "enemyLevel": 60,
+   "teamPower": 20000,
+   "firstClearGems": 750,
+   "boss": false
+  },
+  {
+   "id": "6-2",
+   "name": "Cannon Walls",
+   "map": "Marine Fortress",
+   "enemyLevel": 60,
+   "teamPower": 20000,
+   "firstClearGems": 775,
+   "boss": false
+  },
+  {
+   "id": "6-3",
+   "name": "Execution Plaza",
+   "map": "Marine Fortress",
+   "enemyLevel": 60,
+   "teamPower": 20000,
+   "firstClearGems": 800,
+   "boss": false
+  },
+  {
+   "id": "6-4",
+   "name": "Admiral's Line",
+   "map": "Marine Fortress",
+   "enemyLevel": 60,
+   "teamPower": 20000,
+   "firstClearGems": 825,
+   "boss": false
+  },
+  {
+   "id": "6-5",
+   "name": "End of the War (boss)",
+   "map": "Marine Fortress",
+   "enemyLevel": 60,
+   "teamPower": 20000,
+   "firstClearGems": 1700,
+   "boss": true
+  },
+  {
+   "id": "7-1",
+   "name": "Sands of White",
+   "map": "Hollow Desert",
+   "enemyLevel": 70,
+   "teamPower": 30000,
+   "firstClearGems": 875,
+   "boss": false
+  },
+  {
+   "id": "7-2",
+   "name": "Broken Pillars",
+   "map": "Hollow Desert",
+   "enemyLevel": 70,
+   "teamPower": 30000,
+   "firstClearGems": 900,
+   "boss": false
+  },
+  {
+   "id": "7-3",
+   "name": "Moonlit Dunes",
+   "map": "Hollow Desert",
+   "enemyLevel": 70,
+   "teamPower": 30000,
+   "firstClearGems": 925,
+   "boss": false
+  },
+  {
+   "id": "7-4",
+   "name": "Palace Gates",
+   "map": "Hollow Desert",
+   "enemyLevel": 70,
+   "teamPower": 30000,
+   "firstClearGems": 950,
+   "boss": false
+  },
+  {
+   "id": "7-5",
+   "name": "Throne of the Hollow (boss)",
+   "map": "Hollow Desert",
+   "enemyLevel": 70,
+   "teamPower": 30000,
+   "firstClearGems": 1950,
+   "boss": true
+  },
+  {
+   "id": "8-1",
+   "name": "Skull Gates",
+   "map": "Death City",
+   "enemyLevel": 80,
+   "teamPower": 36000,
+   "firstClearGems": 1000,
+   "boss": false
+  },
+  {
+   "id": "8-2",
+   "name": "Crescent Streets",
+   "map": "Death City",
+   "enemyLevel": 80,
+   "teamPower": 36000,
+   "firstClearGems": 1025,
+   "boss": false
+  },
+  {
+   "id": "8-3",
+   "name": "The Stairway",
+   "map": "Death City",
+   "enemyLevel": 80,
+   "teamPower": 36000,
+   "firstClearGems": 1050,
+   "boss": false
+  },
+  {
+   "id": "8-4",
+   "name": "The Academy",
+   "map": "Death City",
+   "enemyLevel": 80,
+   "teamPower": 36000,
+   "firstClearGems": 1075,
+   "boss": false
+  },
+  {
+   "id": "8-5",
+   "name": "Madness (boss)",
+   "map": "Death City",
+   "enemyLevel": 80,
+   "teamPower": 36000,
+   "firstClearGems": 2200,
+   "boss": true
+  },
+  {
+   "id": "9-1",
+   "name": "Blue Forest",
+   "map": "Green Planet",
+   "enemyLevel": 90,
+   "teamPower": 59000,
+   "firstClearGems": 1125,
+   "boss": false
+  },
+  {
+   "id": "9-2",
+   "name": "Dome Village",
+   "map": "Green Planet",
+   "enemyLevel": 90,
+   "teamPower": 59000,
+   "firstClearGems": 1150,
+   "boss": false
+  },
+  {
+   "id": "9-3",
+   "name": "Lake of Wishes",
+   "map": "Green Planet",
+   "enemyLevel": 90,
+   "teamPower": 59000,
+   "firstClearGems": 1175,
+   "boss": false
+  },
+  {
+   "id": "9-4",
+   "name": "Cliffs of Power",
+   "map": "Green Planet",
+   "enemyLevel": 90,
+   "teamPower": 59000,
+   "firstClearGems": 1200,
+   "boss": false
+  },
+  {
+   "id": "9-5",
+   "name": "Pride of An Emperor (boss)",
+   "map": "Green Planet",
+   "enemyLevel": 90,
+   "teamPower": 59000,
+   "firstClearGems": 2450,
+   "boss": true
+  },
+  {
+   "id": "10-1",
+   "name": "The Landing",
+   "map": "Sky Dungeon",
+   "enemyLevel": 129,
+   "teamPower": 310000,
+   "firstClearGems": 1250,
+   "boss": false
+  },
+  {
+   "id": "10-2",
+   "name": "Hall of the Risen",
+   "map": "Sky Dungeon",
+   "enemyLevel": 129,
+   "teamPower": 310000,
+   "firstClearGems": 1275,
+   "boss": false
+  },
+  {
+   "id": "10-3",
+   "name": "The Trap Rooms",
+   "map": "Sky Dungeon",
+   "enemyLevel": 129,
+   "teamPower": 310000,
+   "firstClearGems": 1300,
+   "boss": false
+  },
+  {
+   "id": "10-4",
+   "name": "Treasure Hall Doors",
+   "map": "Sky Dungeon",
+   "enemyLevel": 129,
+   "teamPower": 310000,
+   "firstClearGems": 1325,
+   "boss": false
+  },
+  {
+   "id": "10-5",
+   "name": "The Treasure Hall (boss)",
+   "map": "Sky Dungeon",
+   "enemyLevel": 129,
+   "teamPower": 310000,
+   "firstClearGems": 2700,
+   "boss": true
+  },
+  {
+   "id": "11-1",
+   "name": "Ticket Gates",
+   "map": "Cursed Station",
+   "enemyLevel": 132,
+   "teamPower": 360000,
+   "firstClearGems": 1375,
+   "boss": false
+  },
+  {
+   "id": "11-2",
+   "name": "The Concourse",
+   "map": "Cursed Station",
+   "enemyLevel": 132,
+   "teamPower": 360000,
+   "firstClearGems": 1400,
+   "boss": false
+  },
+  {
+   "id": "11-3",
+   "name": "Platform B4",
+   "map": "Cursed Station",
+   "enemyLevel": 132,
+   "teamPower": 360000,
+   "firstClearGems": 1425,
+   "boss": false
+  },
+  {
+   "id": "11-4",
+   "name": "Platform B5",
+   "map": "Cursed Station",
+   "enemyLevel": 132,
+   "teamPower": 360000,
+   "firstClearGems": 1450,
+   "boss": false
+  },
+  {
+   "id": "11-5",
+   "name": "The Deepest Platform (boss)",
+   "map": "Cursed Station",
+   "enemyLevel": 132,
+   "teamPower": 360000,
+   "firstClearGems": 2950,
+   "boss": true
+  },
+  {
+   "id": "12-1",
+   "name": "The Forest Road",
+   "map": "Monster Village",
+   "enemyLevel": 135,
+   "teamPower": 410000,
+   "firstClearGems": 1500,
+   "boss": false
+  },
+  {
+   "id": "12-2",
+   "name": "The Palisade",
+   "map": "Monster Village",
+   "enemyLevel": 135,
+   "teamPower": 410000,
+   "firstClearGems": 1525,
+   "boss": false
+  },
+  {
+   "id": "12-3",
+   "name": "The Bridge",
+   "map": "Monster Village",
+   "enemyLevel": 135,
+   "teamPower": 410000,
+   "firstClearGems": 1550,
+   "boss": false
+  },
+  {
+   "id": "12-4",
+   "name": "The Great Hall",
+   "map": "Monster Village",
+   "enemyLevel": 135,
+   "teamPower": 410000,
+   "firstClearGems": 1575,
+   "boss": false
+  },
+  {
+   "id": "12-5",
+   "name": "The Demon Butler (boss)",
+   "map": "Monster Village",
+   "enemyLevel": 135,
+   "teamPower": 410000,
+   "firstClearGems": 3200,
+   "boss": true
+  },
+  {
+   "id": "13-1",
+   "name": "The Jungle Floor",
+   "map": "Ant Nest",
+   "enemyLevel": 138,
+   "teamPower": 480000,
+   "firstClearGems": 1625,
+   "boss": false
+  },
+  {
+   "id": "13-2",
+   "name": "The Tunnels",
+   "map": "Ant Nest",
+   "enemyLevel": 138,
+   "teamPower": 480000,
+   "firstClearGems": 1650,
+   "boss": false
+  },
+  {
+   "id": "13-3",
+   "name": "The Larder",
+   "map": "Ant Nest",
+   "enemyLevel": 138,
+   "teamPower": 480000,
+   "firstClearGems": 1675,
+   "boss": false
+  },
+  {
+   "id": "13-4",
+   "name": "The Royal Guard",
+   "map": "Ant Nest",
+   "enemyLevel": 138,
+   "teamPower": 480000,
+   "firstClearGems": 1700,
+   "boss": false
+  },
+  {
+   "id": "13-5",
+   "name": "The Throne (boss)",
+   "map": "Ant Nest",
+   "enemyLevel": 138,
+   "teamPower": 480000,
+   "firstClearGems": 3450,
+   "boss": true
+  }
+ ],
+ "summoning": {
+  "costs": [
+   [
+    "1 summon",
+    "100 gems",
+    ""
+   ],
+   [
+    "10 summons",
+    "1,000 gems",
+    ""
+   ],
+   [
+    "50 summons",
+    "5,000 gems",
+    "Added on 19 November 2026."
+   ],
+   [
+    "Gold Summon",
+    "1,500 gems",
+    "Better luck. Counts as 15 pity."
+   ],
+   [
+    "Diamond Summon",
+    "7,500 gems",
+    "Better luck. Counts as 75 pity."
+   ]
+  ],
+  "odds": [
+   [
+    "Divine",
+    "0.0001%",
+    "0.0002%",
+    "0.0005%"
+   ],
+   [
+    "Secret",
+    "0.002%",
+    "0.015%",
+    "0.05%"
+   ],
+   [
+    "Mythic",
+    "0.02%",
+    "0.15%",
+    "0.5%"
+   ],
+   [
+    "Legendary",
+    "5%",
+    "9.85%",
+    "19.5%"
+   ],
+   [
+    "Epic",
+    "15%",
+    "30%",
+    "35%"
+   ],
+   [
+    "Rare",
+    "79.98%",
+    "59.98%",
+    "44.95%"
+   ],
+   [
+    "Pity added",
+    "+1",
+    "+15",
+    "+75"
+   ]
+  ],
+  "standardMythics": [
+   "Shadow Hunter",
+   "Phantom Knight",
+   "Lion of Pride",
+   "Hero Hunter",
+   "Sorcerer King",
+   "Pure-White Devil",
+   "Devil's Footprints",
+   "Ashen Knight Commander",
+   "Thorn Mage",
+   "Masked Flame Swordswoman",
+   "Tempest Slime"
+  ],
+  "limitedBanners": [
+   [
+    "The Queen's Hounds",
+    "Sawtooth Hound, Crimson Hound",
+    "Started 15 December 2026 and runs for 15 days, until about 30 December. 0.01% each a pull. Also features the new Secret hero Contract Queen."
+   ],
+   [
+    "Clover Rivals",
+    "Anti-Magic Swordsman, Wind Spirit Mage",
+    "Was due to end around 12 December 2026. 0.01% each a pull. Neither is in the standard pool."
+   ],
+   [
+    "The Golden Age",
+    "White Hawk, Black Swordsman",
+    "Ended on 27 November 2026. They can't be crafted with Mythic Tokens.",
+    "}"
+   ]
+  ],
+  "rules": [
+   "Cada tirada decide primero la rareza; dentro de una rareza, todos los héroes son igual de probables.",
+   "La lástima (pity) Mítica es compartida entre banners: 5.000 tiradas aseguran un Mítico. No cuenta para Secret ni Divine.",
+   "Los héroes Secret y Divine van en una tirada aparte en cada banner.",
+   "El banner estándar rota su Mítico destacado cada 20 minutos; los banners limitados duran unos días."
+  ]
+ },
+ "raids": {
+  "list": [
+   [
+    "Arsenal Horror (called Gun Devil until December 2026)",
+    "Launch",
+    "Arsenal Horror's Maw Secret",
+    "Normal needs level 20."
+   ],
+   [
+    "Siege Golem",
+    "Update 2 (18 November 2026)",
+    "3 Legendaries, a Mythic katana and a Secret staff",
+    "Got its own drops in Update 3."
+   ],
+   [
+    "Twin Devils",
+    "Update 3 (27 November 2026)",
+    "Fused Devil Scythe Secret and Limited gear",
+    "Every drop is Limited, plus the Secret scythe. Drop one devil below 30% HP and the two fuse into one."
+   ]
+  ],
+  "difficulties": [
+   [
+    "Boss level",
+    "60",
+    "93",
+    "107"
+   ],
+   [
+    "Recommended team power",
+    "20,000",
+    "69,000",
+    "135,000"
+   ],
+   [
+    "Gems a clear",
+    "200",
+    "600",
+    "1,500",
+    "}"
+   ]
+  ],
+  "dropRates": [
+   [
+    "Secret gear",
+    "0.01%",
+    "0.02%",
+    "0.03%"
+   ],
+   [
+    "Mythic and Limited gear",
+    "0.1%",
+    "0.2%",
+    "0.3%"
+   ],
+   [
+    "Legendary gear",
+    "24.9%",
+    "74.8%",
+    "99.7%"
+   ],
+   [
+    "Epic gear",
+    "75%",
+    "25%",
+    "0%"
+   ]
+  ],
+  "sets": [
+   "Arsenal Horror: Arsenal Horror's Maw Secret, Arsenal Horror Rifle Mythic, Arsenal Horror Heart Mythic, Ribcage Arm Cannon Legendary, Ribcage Plate Legendary, Bullet Belt Epic, Bone Scope Visor Epic",
+   "Siege Golem: Staff of Seven Jewels Secret, Frostbite Katana Mythic, Crimson Core Legendary, Shroud of the Supreme Legendary, Tome of the Dead Legendary",
+   "Twin Devils: Fused Devil Scythe Secret, Frostfire Bow Limited, Twin Devil Claws Limited, Twin Devil Mantle Limited, Twin Soul Pendant Limited"
+  ]
+ },
+ "awakening": {
+  "rows": [
+   [
+    "Anti-Magic Swordsman",
+    "Mythic",
+    "Devil Union",
+    "Medal from the Twin Devils raid"
+   ],
+   [
+    "Arch-Devil",
+    "Legendary",
+    "Demon Emperor",
+    "10,000 gems"
+   ],
+   [
+    "Ashen Knight Commander",
+    "Mythic",
+    "Knight of the Severed Universe",
+    "Medal (650 ore)"
+   ],
+   [
+    "Azure Archer",
+    "Epic",
+    "Seraph Archer",
+    "5,000 gems"
+   ],
+   [
+    "Bald Hero",
+    "Legendary",
+    "Serious Hero",
+    "10,000 gems"
+   ],
+   [
+    "Bamboo Demon Girl",
+    "Rare",
+    "Blood Blossom Demon",
+    "3,000 gems"
+   ],
+   [
+    "Black Leg Cook",
+    "Rare",
+    "Ifrit Leg Cook",
+    "3,000 gems"
+   ],
+   [
+    "Black Swordsman",
+    "Mythic",
+    "Beast of Darkness",
+    "Medal (650 ore)"
+   ],
+   [
+    "Blindfold Sorcerer",
+    "Legendary",
+    "Limitless Sorcerer",
+    "10,000 gems"
+   ],
+   [
+    "Boar Swordsman",
+    "Rare",
+    "Beast King",
+    "3,000 gems"
+   ],
+   [
+    "Braided Captain",
+    "Legendary",
+    "Unbound Captain",
+    "10,000 gems"
+   ],
+   [
+    "Butterfly Swordswoman",
+    "Rare",
+    "Venom Butterfly",
+    "3,000 gems"
+   ],
+   [
+    "Checker Gunner",
+    "Rare",
+    "Bullet Squad Gunner",
+    "3,000 gems"
+   ],
+   [
+    "Checkered Swordsman",
+    "Rare",
+    "Sun Dance Swordsman",
+    "3,000 gems"
+   ],
+   [
+    "Cherry Blossom Medic",
+    "Epic",
+    "Hundred Healings Medic",
+    "5,000 gems"
+   ],
+   [
+    "Clay Bomber",
+    "Epic",
+    "Clay Dragon Bomber",
+    "5,000 gems"
+   ],
+   [
+    "Cleaver Doctor",
+    "Epic",
+    "No-Death Doctor",
+    "5,000 gems"
+   ],
+   [
+    "Crimson Hound",
+    "Mythic",
+    "Crimson Warhound",
+    "Medal from the Arsenal Horror raid"
+   ],
+   [
+    "Crimson Witch",
+    "Legendary",
+    "Archmage of Ruin",
+    "10,000 gems"
+   ],
+   [
+    "Crow Ninja",
+    "Epic",
+    "Crimson Eye Ninja",
+    "5,000 gems"
+   ],
+   [
+    "Crusader Knight",
+    "Epic",
+    "Unbreakable Crusader",
+    "5,000 gems"
+   ],
+   [
+    "Cursed King",
+    "Legendary",
+    "King of Curses",
+    "10,000 gems"
+   ],
+   [
+    "Devil's Footprints",
+    "Mythic",
+    "All-Creation Devil",
+    "Medal (650 ore)"
+   ],
+   [
+    "Diamond Pompadour",
+    "Epic",
+    "Crazy Diamond",
+    "5,000 gems"
+   ],
+   [
+    "Dragon Saint",
+    "Legendary",
+    "Libra Gold Saint",
+    "10,000 gems"
+   ],
+   [
+    "Flame Pillar",
+    "Epic",
+    "Purgatory Flame",
+    "5,000 gems"
+   ],
+   [
+    "Flame Pirate",
+    "Epic",
+    "Flame Emperor Pirate",
+    "5,000 gems"
+   ],
+   [
+    "Flower Mage",
+    "Rare",
+    "Flower Princess Mage",
+    "3,000 gems"
+   ],
+   [
+    "Frost Maiden",
+    "Epic",
+    "Crystal Queen",
+    "5,000 gems"
+   ],
+   [
+    "Gem Hunter Master",
+    "Epic",
+    "True Form Master",
+    "5,000 gems"
+   ],
+   [
+    "Ghost Warlord",
+    "Legendary",
+    "Six Paths Warlord",
+    "10,000 gems"
+   ],
+   [
+    "Gilded Vampire",
+    "Legendary",
+    "Gilded Tyrant",
+    "10,000 gems"
+   ],
+   [
+    "Goblin Hunter",
+    "Epic",
+    "Merciless Goblin Hunter",
+    "5,000 gems"
+   ],
+   [
+    "Goggle Slinger",
+    "Rare",
+    "Vine Dragon Slinger",
+    "3,000 gems"
+   ],
+   [
+    "Golden Gangstar",
+    "Legendary",
+    "Requiem Gangstar",
+    "10,000 gems"
+   ],
+   [
+    "Golden Marksman",
+    "Rare",
+    "Phoenix Marksman",
+    "3,000 gems"
+   ],
+   [
+    "Hairpin Healer",
+    "Legendary",
+    "Rejection Princess",
+    "10,000 gems"
+   ],
+   [
+    "Hero Hunter",
+    "Mythic",
+    "Cosmic Fear Monster",
+    "Medal (650 ore)"
+   ],
+   [
+    "Jungle Boy",
+    "Rare",
+    "Grown-Up Hunter",
+    "3,000 gems"
+   ],
+   [
+    "Light Admiral",
+    "Legendary",
+    "Radiant Admiral",
+    "10,000 gems"
+   ],
+   [
+    "Lightning Avenger",
+    "Legendary",
+    "Eternal Eye Avenger",
+    "10,000 gems"
+   ],
+   [
+    "Lion of Pride",
+    "Mythic",
+    "The One",
+    "Medal (650 ore)"
+   ],
+   [
+    "Masked Flame Swordswoman",
+    "Mythic",
+    "Conqueror of Flames",
+    "Medal (650 ore)"
+   ],
+   [
+    "Masked Ninja",
+    "Epic",
+    "Lightning Blade Ninja",
+    "5,000 gems"
+   ],
+   [
+    "Orange Ninja",
+    "Legendary",
+    "Nine-Tails Sage",
+    "10,000 gems"
+   ],
+   [
+    "Orange Reaper",
+    "Epic",
+    "Hollow Reaper",
+    "5,000 gems"
+   ],
+   [
+    "Phantom Knight",
+    "Mythic",
+    "Thousand Blades Knight",
+    "Medal (650 ore)"
+   ],
+   [
+    "Pink Brawler",
+    "Rare",
+    "Black Flash Brawler",
+    "3,000 gems"
+   ],
+   [
+    "Proud Prince",
+    "Epic",
+    "Golden Prince",
+    "5,000 gems"
+   ],
+   [
+    "Pure-White Devil",
+    "Mythic",
+    "Guardian Overseer",
+    "Medal from the Siege Golem raid"
+   ],
+   [
+    "Red Gunslinger",
+    "Legendary",
+    "Winged Gunslinger",
+    "10,000 gems"
+   ],
+   [
+    "Red-Haired Captain",
+    "Legendary",
+    "Sovereign Emperor",
+    "10,000 gems"
+   ],
+   [
+    "Reindeer Doctor",
+    "Epic",
+    "Monster Point Doctor",
+    "5,000 gems"
+   ],
+   [
+    "Reverse Cursed Doctor",
+    "Rare",
+    "Chief Cursed Doctor",
+    "3,000 gems"
+   ],
+   [
+    "Rocket Punk",
+    "Epic",
+    "Mega Rocket Punk",
+    "5,000 gems"
+   ],
+   [
+    "Rubber Pirate",
+    "Legendary",
+    "Sun God Pirate",
+    "10,000 gems"
+   ],
+   [
+    "Sand Ninja",
+    "Rare",
+    "Sand Spirit Guardian",
+    "3,000 gems"
+   ],
+   [
+    "Sawtooth Hound",
+    "Mythic",
+    "Sawtooth Warhound",
+    "Medal from the Arsenal Horror raid"
+   ],
+   [
+    "Scarlet Sharpshooter",
+    "Rare",
+    "Phoenix Sharpshooter",
+    "3,000 gems"
+   ],
+   [
+    "Scout Captain",
+    "Epic",
+    "Humanity's Blade",
+    "5,000 gems"
+   ],
+   [
+    "Scout Rebel",
+    "Epic",
+    "Rage Titan",
+    "5,000 gems"
+   ],
+   [
+    "Seal Mage",
+    "Epic",
+    "Anti-Bird Seal Mage",
+    "5,000 gems"
+   ],
+   [
+    "Shadow Hunter",
+    "Mythic",
+    "Shadow Monarch",
+    "Medal (650 ore)"
+   ],
+   [
+    "Shield Hero",
+    "Legendary",
+    "Wrath Shield Hero",
+    "10,000 gems"
+   ],
+   [
+    "Silver Assassin",
+    "Epic",
+    "Godspeed Assassin",
+    "5,000 gems"
+   ],
+   [
+    "Silver Princess",
+    "Legendary",
+    "Goddess of Light",
+    "10,000 gems"
+   ],
+   [
+    "Sky Dragon Slayer",
+    "Epic",
+    "Dragon Force Slayer",
+    "5,000 gems"
+   ],
+   [
+    "Sleigh Beggy",
+    "Legendary",
+    "Dragon's Curse",
+    "10,000 gems"
+   ],
+   [
+    "Snap Flame",
+    "Legendary",
+    "Inferno Colonel",
+    "10,000 gems"
+   ],
+   [
+    "Sorcerer King",
+    "Mythic",
+    "Overlord of Death",
+    "Medal from the Siege Golem raid"
+   ],
+   [
+    "Spiky Martial Artist",
+    "Legendary",
+    "Golden Warrior",
+    "10,000 gems"
+   ],
+   [
+    "Spirit Finger",
+    "Epic",
+    "Demon Spirit",
+    "5,000 gems"
+   ],
+   [
+    "Stone World Scientist",
+    "Legendary",
+    "Chief of the Kingdom of Science",
+    "10,000 gems"
+   ],
+   [
+    "Surgeon Pirate",
+    "Epic",
+    "Room Surgeon",
+    "5,000 gems"
+   ],
+   [
+    "Teal Sniper",
+    "Epic",
+    "Golden Valkyrie",
+    "5,000 gems"
+   ],
+   [
+    "Tempest Slime",
+    "Mythic",
+    "Demon Lord of the Tempest",
+    "Medal (650 ore)"
+   ],
+   [
+    "Thorn Mage",
+    "Mythic",
+    "Child of Thorns",
+    "Medal (650 ore)"
+   ],
+   [
+    "Three-Sword Swordsman",
+    "Epic",
+    "Asura Swordsman",
+    "5,000 gems"
+   ],
+   [
+    "Thunder Swordsman",
+    "Rare",
+    "Thunder God",
+    "3,000 gems"
+   ],
+   [
+    "Tide Witch",
+    "Rare",
+    "Dragon Tide Witch",
+    "3,000 gems"
+   ],
+   [
+    "True Vampire",
+    "Legendary",
+    "Bloody Valkyrie",
+    "10,000 gems"
+   ],
+   [
+    "Twilight Nun",
+    "Rare",
+    "Twilight Saint",
+    "3,000 gems"
+   ],
+   [
+    "Verdant Healer",
+    "Rare",
+    "Verdant Warden",
+    "3,000 gems"
+   ],
+   [
+    "Water Goddess",
+    "Legendary",
+    "Goddess of the Sacred Flood",
+    "10,000 gems"
+   ],
+   [
+    "White Hawk",
+    "Mythic",
+    "Wing of Darkness",
+    "Medal (650 ore)"
+   ],
+   [
+    "White Wolf",
+    "Legendary",
+    "Twin Wolf Lord",
+    "10,000 gems"
+   ],
+   [
+    "Wind Spirit Mage",
+    "Mythic",
+    "Spirit Saint",
+    "Medal from the Twin Devils raid",
+    "}"
+   ]
+  ],
+  "rules": [
+   "Despertar requiere nivel 60 y materiales: la mayoría cuesta gemas; los Míticos suelen pedir su propia medalla (650 de mineral) y algunos una medalla de asalto.",
+   "La forma despierta conserva el mismo bonus de team-up que la forma base."
+  ]
+ },
+ "crests": {
+  "odds": [
+   [
+    "Secret",
+    "0.001%",
+    "2",
+    "0.0005%"
+   ],
+   [
+    "Mythic",
+    "0.1%",
+    "3",
+    "0.033%"
+   ],
+   [
+    "Legendary",
+    "1%",
+    "3",
+    "0.33%"
+   ],
+   [
+    "Epic",
+    "10%",
+    "3",
+    "3.33%"
+   ],
+   [
+    "Common",
+    "88.9%",
+    "3",
+    "29.63%"
+   ]
+  ],
+  "tokens": [
+   "Every enemy you defeat has a 20% chance to drop a Crest Token.",
+   "A full clear of the Tailed Beast Rush (Boss Rush) pays 10.",
+   "Each World Boss loot bag holds 20.",
+   "The guild shop sells them for Guild Tokens. See Guilds."
+  ],
+  "rolling": [
+   "A Secret crest is guaranteed at 10,000 rolls. This came in Update 1.",
+   "Auto Crest Roll came on 19 November 2026. Free auto rolling got 1.5 times faster in Update 3.1.",
+   "The Instant Crest Roll game pass rolls hundreds of crests at once and keeps the best."
+  ]
+ },
+ "elementalRush": {
+  "bosses": [
+   {
+    "name": "Puck",
+    "element": "Water",
+    "bring": "Nature",
+    "set": "Beast's End Scythe, Mane of the Beast, Spirit Globe, Frost Ribbon, Frozen Hour"
+   },
+   {
+    "name": "Ifrit",
+    "element": "Fire",
+    "bring": "Water",
+    "set": "Hellfire Fang, Flame Lord's Helm, Beast's Brand, Cinder Crane, Molten Heart"
+   },
+   {
+    "name": "Adam",
+    "element": "Light",
+    "bring": "Dark",
+    "set": "Lance of the First, Core Plate, Primordial Elixir, First Seed, Impact Shard"
+   },
+   {
+    "name": "Guanyin",
+    "element": "Nature",
+    "bring": "Fire",
+    "set": "Thousand-Hand Fan, Hundred-Hand Gauntlet, Iron Fist Bonsai, Jade Lotus, Praying Hands"
+   },
+   {
+    "name": "Statue of God",
+    "element": "Dark",
+    "bring": "Light",
+    "set": "Judgment Flail, Idol's Crown, Idol's Eye, Smiling Mask, Offering Hands"
+   }
+  ],
+  "rules": [
+   "5 jefes; cada uno se puede derrotar 3 veces al día.",
+   "Nivel 121 y unos 350.000 de poder de equipo recomendado.",
+   "Solo se puede llevar héroes del elemento al que el jefe es débil.",
+   "El conjunto del jefe suelta Mythic al 0,5% y Secret al 0,01%.",
+   "Las Llaves Elementales permiten repetir en cualquier momento (0,1% por oleada infinita; también en la tienda de gremio)."
+  ]
+ },
+ "worldBoss": {
+  "rules": [
+   "El World Boss es Abyssal Devil (Oscuro), 35 mil millones de HP compartidos por servidor.",
+   "Aparece 4 veces al día (00:00, 06:00, 12:00 y 18:00 UTC) durante 60 minutos.",
+   "Cada bolsa de botín da 5.000 gemas, 500 de mineral y 20 Crest Tokens, además de una pieza del conjunto Abyssal Devil: 0,01% Secret, 0,2% Mythic, el resto Legendary.",
+   "Umbrales de daño: 500K (1 bolsa), 5M (2), 25M (3), 100M (4), 250M (5). Si el jefe escapa se conserva el 50% de las bolsas."
+  ]
+ },
+ "bossRush": {
+  "rules": [
+   "10 jefes seguidos (Tailed Beast Rush); se puede jugar una vez cada 60 minutos.",
+   "Cada jefe entra en Beast Mode al 50% de HP (+30% daño) y en Fury a los 75 s.",
+   "Cada enemigo derrotado tiene un 20% de soltar un Crest Token.",
+   "Completar los 10 jefes da 7.650 gemas, 10 Crest Tokens, 200 de mineral y un Beast Egg."
+  ],
+  "stages": [
+   [
+    "1",
+    "One-Tailed Sand Tanuki",
+    "72",
+    "Nature",
+    "Desert Grand Tomb (Seal, Slow)",
+    "41,500",
+    "200"
+   ],
+   [
+    "2",
+    "Two-Tailed Flame Cat",
+    "74",
+    "Fire",
+    "Blue Flame Roar (Burn)",
+    "–",
+    "250"
+   ],
+   [
+    "3",
+    "Three-Tailed Coral Turtle",
+    "76",
+    "Water",
+    "Coral Palm (Stun)",
+    "–",
+    "300"
+   ],
+   [
+    "4",
+    "Four-Tailed Lava Ape",
+    "78",
+    "Fire",
+    "Lava Burst: Volcano (Burn)",
+    "47,000",
+    "350"
+   ],
+   [
+    "5",
+    "Five-Tailed Steam Horse",
+    "80",
+    "Water",
+    "Steam Burst (Weaken, Burn)",
+    "49,000",
+    "400"
+   ],
+   [
+    "6",
+    "Six-Tailed Acid Slug",
+    "82",
+    "Water",
+    "Corrosive Bubble Storm (Poison, Armor Break)",
+    "–",
+    "500"
+   ],
+   [
+    "7",
+    "Seven-Tailed Scale Beetle",
+    "84",
+    "Nature",
+    "Scale Powder (Blind)",
+    "59,500",
+    "600"
+   ],
+   [
+    "8",
+    "Eight-Tailed Ink Ox",
+    "86",
+    "Water",
+    "Ink Flood + Beast Bomb (Blind)",
+    "–",
+    "700"
+   ],
+   [
+    "9",
+    "Nine-Tailed Fox",
+    "88",
+    "Fire",
+    "Beast Bomb (Burn)",
+    "–",
+    "850"
+   ],
+   [
+    "10",
+    "Ten-Tails",
+    "92",
+    "Dark",
+    "Endless Moon Dream + Ten-Tail Bomb (Stun)",
+    "–",
+    "1,000",
+    "}"
+   ]
+  ]
+ },
+ "guildBoss": {
+  "rules": [
+   "Spiral Nemesis, 30 millones de HP, con tres niveles: Normal, Difícil y Pesadilla.",
+   "Hasta 3 Guild Loot Bags al día; todos los miembros reciben botín aunque no luchen.",
+   "La tienda de gremio vende Crest Tokens y Llaves Elementales por Guild Tokens."
+  ]
+ },
+ "secretBoss": {
+  "rules": [
+   "El jefe secreto es el Golden Sky Emperor: 0,5% de probabilidad de aparecer al inicio de cualquier oleada de Historia.",
+   "Al vencerlo da 500 gemas y puede soltar su conjunto, que incluye el cañón divino Golden Dragon Cannon."
+  ]
+ },
+ "gearRules": [
+  "El gear se puede intercambiar y vender en la Casa de Subastas; una pieza bloqueada no se puede vender, intercambiar, reciclar ni usar en Limit Break.",
+  "Cada héroe lleva 2 piezas de gear.",
+  "Los objetos Míticos de la cuenta del usuario no se fabrican en el Herrero: solo drop directo o Casa de Subastas.",
+  "El gear Legendary/Mythic/Epic de Historia se consigue en el mapa indicado y se fabrica en el Herrero con el material de ese mapa.",
+  "Los objetos Secret de asalto y los Mythic de asalto solo caen en su asalto (o subasta)."
+ ],
+ "tierNotes": [
+  "Los tiers son los del desarrollador (2 dic 2026) y comparan objetos dentro del mismo rol."
+ ],
+ "elements": {
+  "order": [
+   "Fire",
+   "Nature",
+   "Water",
+   "Light",
+   "Dark"
+  ],
+  "chart": {
+   "Fire": {
+    "Fire": "?",
+    "Nature": "x2",
+    "Water": "x0.5",
+    "Light": "x1",
+    "Dark": "x1"
+   },
+   "Nature": {
+    "Fire": "x0.5",
+    "Nature": "?",
+    "Water": "x2",
+    "Light": "x1",
+    "Dark": "x1"
+   },
+   "Water": {
+    "Fire": "x2",
+    "Nature": "x0.5",
+    "Water": "?",
+    "Light": "x1",
+    "Dark": "x1"
+   },
+   "Light": {
+    "Fire": "x1",
+    "Nature": "x1",
+    "Water": "x1",
+    "Light": "?",
+    "Dark": "x2"
+   },
+   "Dark": {
+    "Fire": "x1",
+    "Nature": "x1",
+    "Water": "x1",
+    "Light": "x2",
+    "Dark": "?"
+   }
+  },
+  "rules": [
+   "Fire beats Nature, Nature beats Water, Water beats Fire: double damage, and half damage back.",
+   "Light and Dark deal double damage to each other.",
+   "Light and Dark deal normal damage to and from Fire, Water and Nature.",
+   "Same element against same element is not written in the game. A question mark indicates an unconfirmed multiplier."
+  ]
+ }
+}

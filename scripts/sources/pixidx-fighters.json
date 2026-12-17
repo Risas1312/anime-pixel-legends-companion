@@ -1,0 +1,10263 @@
+[
+ {
+  "id": "soul-king",
+  "name": "Soul King",
+  "rarity": "Divine",
+  "stars": 9,
+  "role": "Ranged",
+  "element": "Light",
+  "hp": 1628,
+  "atk": 310,
+  "speed": 0.76,
+  "traits": [
+   "Team Time Stop Skill",
+   "+35% vs Boss/Elite"
+  ],
+  "special": "Heavenly Purification",
+  "passive": "The Emperor of Time",
+  "checked": true,
+  "sprite": "soulking",
+  "combat": {
+   "role": "DPS",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 93,
+   "target": "All enemies",
+   "effects": [
+    "+35% ATK, +25% Crit, +60% Crit DMG",
+    "On hit → 20% chance of SLOW (40%, 4s)",
+    "+35% boss & elite damage",
+    "Immunity → FREEZE, SLOW, STUN, TIME STOP",
+    "Wave start → team HASTE (15%, 8s)",
+    "Every 8s → team +15 Energy",
+    "Every 8s → all enemies −15 Energy",
+    "Once per wave → recover full HP instead of dying"
+   ],
+   "bonus": "Time Stop for 3s (1.5s on bosses). Targets cannot act and take 20% more damage. Five feather waves precede a final strike.",
+   "attack": "Soul Touch",
+   "onHit": "Light attack that can apply Weaken.",
+   "levels": [
+    [
+     1,
+     1628,
+     230,
+     157
+    ],
+    [
+     40,
+     6707,
+     947,
+     647
+    ],
+    [
+     80,
+     11916,
+     1682,
+     1150
+    ]
+   ],
+   "stats": {
+    "hp": 1628,
+    "attack": 310,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 30,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   },
+   "note": "Game.Guide reports 8s for Haste and the Energy interval. APL Heroes lists 5s for both. The screenshot does not show these timers."
+  },
+  "example": {
+   "level": 80,
+   "bond": "Max",
+   "grade": 0,
+   "hp": 15316,
+   "attack": 3212,
+   "speed": 0.76,
+   "crit": 60,
+   "energy": 33,
+   "special": 192,
+   "defense": 0,
+   "lifesteal": 0,
+   "dodge": 0,
+   "attackDamage": 2992,
+   "specialDamage": 5738,
+   "gear": [
+    "Ribcage Arm Cannon +10",
+    "Frost Lord Bio Bracer +10"
+   ]
+  }
+ },
+ {
+  "id": "crimson-lioness",
+  "name": "Crimson Lioness",
+  "rarity": "Secret",
+  "stars": 8,
+  "role": "Fighter",
+  "element": "Fire",
+  "hp": 1453,
+  "atk": 267,
+  "speed": 0.8,
+  "traits": [
+   "AoE Burn Skill",
+   "+30% vs Boss"
+  ],
+  "special": "Hellfire Barrage",
+  "passive": "Lioness Unleashed",
+  "checked": true,
+  "sprite": "crimsonlioness",
+  "combat": {
+   "role": "DPS",
+   "ratio": 89,
+   "interval": "1.33",
+   "hits": 2,
+   "power": 133,
+   "target": "All enemies",
+   "effects": [
+    "+30% ATK, +20% Crit, +50% Crit DMG",
+    "+30% boss & elite damage",
+    "+15% damage against BURN",
+    "When struck → +5% ATK (cap +30%, per wave)",
+    "Immunity → BURN, FREEZE, STUN"
+   ],
+   "bonus": "Burn",
+   "attack": "Flame Fist",
+   "onHit": "Chance of BURN",
+   "levels": [
+    [
+     1,
+     1454,
+     205,
+     140
+    ],
+    [
+     40,
+     5988,
+     845,
+     578
+    ],
+    [
+     80,
+     10640,
+     1502,
+     1026
+    ]
+   ],
+   "stats": {
+    "hp": 1453,
+    "attack": 267,
+    "speed": 0.75,
+    "speedCap": 1.2,
+    "crit": 25,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "number-one-hero",
+  "name": "Number One Hero",
+  "rarity": "Secret",
+  "stars": 8,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 1453,
+  "atk": 267,
+  "speed": 0.8,
+  "traits": [
+   "AoE Stun Skill",
+   "Double first hit each wave"
+  ],
+  "special": "One Snap",
+  "passive": "Beyond the Ranking",
+  "checked": true,
+  "sprite": "numberonehero.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 89,
+   "interval": "1.33",
+   "hits": 1,
+   "power": 113,
+   "target": "All enemies",
+   "effects": [
+    "+30% ATK, +20% Crit, +50% Crit DMG, Dodge +20%",
+    "On hit → 15% chance of STUN (0.6s)",
+    "+30% boss & elite damage",
+    "+15% damage against FLATTENED",
+    "Opening hit each wave → +100% damage",
+    "Immunity → FLATTENED, FREEZE, SEAL, SLOW, STUN"
+   ],
+   "bonus": "Stun, then Flattened",
+   "onHit": "Chance of Flattened",
+   "levels": [
+    [
+     1,
+     1454,
+     205,
+     140
+    ],
+    [
+     40,
+     5988,
+     845,
+     578
+    ],
+    [
+     80,
+     10640,
+     1502,
+     1026
+    ]
+   ],
+   "stats": {
+    "hp": 1453,
+    "attack": 267,
+    "speed": 0.75,
+    "speedCap": 1.2,
+    "crit": 25,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 20,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "final-moon-fang",
+  "name": "Final Moon Fang",
+  "rarity": "Secret",
+  "stars": 8,
+  "role": "Fighter",
+  "element": "Dark",
+  "hp": 1710,
+  "atk": 222,
+  "speed": 0.84,
+  "traits": [
+   "Blocks enemy healing",
+   "Splash basic hits"
+  ],
+  "special": "Moonless Sky",
+  "passive": "The Moon Fang Itself",
+  "checked": true,
+  "sprite": "finalmoonfang.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 85,
+   "interval": "1.27",
+   "hits": 1,
+   "power": 127,
+   "target": "All enemies",
+   "effects": [
+    "+30% ATK, +20% Crit, +50% Crit DMG",
+    "Second target → 60% damage",
+    "+30% boss & elite damage",
+    "+15% damage against MOONLESS",
+    "Opening hit each wave → +100% damage",
+    "Immunity → FREEZE, MOONLESS, SLOW, STUN"
+   ],
+   "bonus": "Moonless blocks healing.",
+   "attack": "Black Fang",
+   "onHit": "Chance of Moonless",
+   "levels": [
+    [
+     1,
+     1710,
+     171,
+     117
+    ],
+    [
+     40,
+     7045,
+     705,
+     481
+    ],
+    [
+     80,
+     12517,
+     1252,
+     855
+    ]
+   ],
+   "stats": {
+    "hp": 1710,
+    "attack": 222,
+    "speed": 0.79,
+    "speedCap": 1.26,
+    "crit": 25,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "absolute-despair",
+  "name": "Absolute Despair",
+  "rarity": "Secret",
+  "stars": 8,
+  "role": "Ranged",
+  "element": "Light",
+  "hp": 1453,
+  "atk": 205,
+  "speed": 0.84,
+  "traits": [
+   "Wave start Despair: enemies -20% damage, no energy",
+   "30% dodge with counters"
+  ],
+  "special": "Event Horizon",
+  "passive": "Absolute Despair",
+  "checked": true,
+  "sprite": "absolutedespair",
+  "combat": {
+   "role": "DPS",
+   "ratio": 85,
+   "interval": "1.27",
+   "hits": 3,
+   "power": 119,
+   "target": "All enemies",
+   "effects": [
+    "+30% Crit DMG, Dodge +30%",
+    "Second target → 50% damage",
+    "On dodge → counter for 120% ATK",
+    "Immunity → DESPAIR, FREEZE, SEAL, STUN",
+    "Wave start → all enemies DESPAIR (20%, 8s)"
+   ],
+   "bonus": "Despair",
+   "attack": "Laser Barrage",
+   "onHit": "Cannot miss · Splash damage · Chance of Despair",
+   "levels": [
+    [
+     1,
+     1454,
+     205,
+     140
+    ],
+    [
+     40,
+     5988,
+     845,
+     578
+    ],
+    [
+     80,
+     10640,
+     1502,
+     1026
+    ]
+   ],
+   "stats": {
+    "hp": 1453,
+    "attack": 205,
+    "speed": 0.79,
+    "speedCap": 1.26,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 30,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "contract-queen",
+  "name": "Contract Queen",
+  "rarity": "Secret",
+  "stars": 8,
+  "role": "Support",
+  "element": "Water",
+  "hp": 1881,
+  "atk": 137,
+  "speed": 0.7,
+  "traits": [
+   "Seal",
+   "Barrier",
+   "Heal"
+  ],
+  "sprite": "contractqueen",
+  "special": "Signed and Sealed",
+  "passive": "Binding Terms",
+  "combat": {
+   "role": "Support",
+   "attack": "Fine Print",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 54,
+   "target": "All enemies",
+   "bonus": "Seals the front enemy for 4s, blocking energy gain and specials. Heals the team for 15%.",
+   "effects": [
+    "Team ATK +15% and energy gain +20%",
+    "Immune to Freeze, Seal and Stun",
+    "Wave start → team Might (+20%, 999s)",
+    "After special → each ally gains 20 energy and a barrier worth 10% of max HP"
+   ],
+   "levels": [
+    [
+     1,
+     1881,
+     137,
+     93
+    ],
+    [
+     40,
+     7750,
+     564,
+     385
+    ],
+    [
+     80,
+     13769,
+     1001,
+     684
+    ]
+   ]
+  },
+  "banner": "The Queen’s Hounds"
+ },
+ {
+  "id": "sawtooth-hound",
+  "name": "Sawtooth Hound",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Tank",
+  "element": "Water",
+  "hp": 1140,
+  "atk": 53,
+  "speed": 0.64,
+  "traits": [
+   "Bleed",
+   "Lifesteal",
+   "Taunt",
+   "Two Strays"
+  ],
+  "sprite": "sawtoothhound",
+  "special": "Junkyard Frenzy",
+  "passive": "Junkyard Guard",
+  "combat": {
+   "role": "Tank",
+   "attack": "Rip Saw",
+   "ratio": 110,
+   "interval": "1.65",
+   "hits": 1,
+   "power": 95,
+   "target": "All enemies",
+   "bonus": "Applies Bleed to all enemies, then hits the front enemy three more times.",
+   "effects": [
+    "Enemies target this fighter first",
+    "+6% lifesteal",
+    "+20% damage against bleeding enemies"
+   ],
+   "levels": [
+    [
+     1,
+     1140,
+     53,
+     36
+    ],
+    [
+     60,
+     6521,
+     304,
+     208
+    ]
+   ]
+  },
+  "banner": "The Queen’s Hounds",
+  "awakening": {
+   "name": "Sawtooth Warhound",
+   "stars": 7,
+   "cost": "1 Medal (Arsenal Horror raid)",
+   "sprite": "sawtoothwarhound",
+   "special": "Junkyard Frenzy",
+   "passive": "Last Stand",
+   "combat": {
+    "role": "Tank",
+    "attack": "Rip Saw",
+    "ratio": 106,
+    "interval": "1.59",
+    "hits": 1,
+    "power": 97,
+    "target": "All enemies",
+    "bonus": "Applies Bleed to all enemies, then hits the front enemy three more times.",
+    "effects": [
+     "Enemies target this fighter first",
+     "+20% max HP, +8% lifesteal, −35% damage taken",
+     "+35% damage against bleeding enemies",
+     "Once per wave → survive at 1 HP and recover 30% HP",
+     "After special → shield each ally for 15% of max HP"
+    ],
+    "levels": [
+     [
+      60,
+      7825,
+      365,
+      250
+     ],
+     [
+      80,
+      10014,
+      467,
+      319
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "crimson-hound",
+  "name": "Crimson Hound",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Ranged",
+  "element": "Water",
+  "hp": 646,
+  "atk": 91,
+  "speed": 0.7,
+  "traits": [
+   "Bleed",
+   "Two Strays"
+  ],
+  "sprite": "crimsonhound",
+  "special": "Crimson Storm",
+  "passive": "Crimson Edge",
+  "combat": {
+   "role": "DPS",
+   "attack": "Red Javelin",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 91,
+   "target": "All enemies",
+   "bonus": "Five waves of spikes apply Bleed to all enemies. A final spike hits the front enemy.",
+   "effects": [
+    "On hit → 30% chance to inflict Bleed (8% ATK per second for 4s)"
+   ],
+   "levels": [
+    [
+     1,
+     646,
+     91,
+     62
+    ],
+    [
+     60,
+     3695,
+     522,
+     356
+    ]
+   ]
+  },
+  "banner": "The Queen’s Hounds",
+  "awakening": {
+   "name": "Crimson Warhound",
+   "stars": 7,
+   "cost": "1 Medal (Arsenal Horror raid)",
+   "sprite": "crimsonwarhound",
+   "special": "Crimson Storm",
+   "passive": "Crimson Edge",
+   "combat": {
+    "role": "DPS",
+    "attack": "Red Javelin",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 1,
+    "power": 110,
+    "target": "All enemies",
+    "bonus": "Five waves of spikes apply Bleed to all enemies. A final spike hits the front enemy.",
+    "effects": [
+     "+10% crit chance",
+     "On hit → 50% chance to inflict Bleed (8% ATK per second for 4s)"
+    ],
+    "levels": [
+     [
+      60,
+      4434,
+      626,
+      428
+     ],
+     [
+      80,
+      5674,
+      801,
+      547
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "ashen-knight-commander",
+  "name": "Ashen Knight Commander",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 646,
+  "atk": 91,
+  "speed": 0.84,
+  "traits": [
+   "Single-target Stun Skill for Boss",
+   "20% crit & dodge"
+  ],
+  "awakening": {
+   "name": "Knight of the Severed Universe",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "knightofthesevereduniverse.png",
+   "passive": "Grace of the Other World",
+   "special": "Severed Universe: Absolute Stop",
+   "combat": {
+    "role": "DPS",
+    "ratio": 80,
+    "interval": "1.21",
+    "hits": 3,
+    "power": 86,
+    "target": "All enemies",
+    "effects": [
+     "+10% ATK, +20% Crit, +40% Crit DMG, Dodge +30%",
+     "+20% boss & elite damage",
+     "Opening hit each wave → +100% damage",
+     "Immunity → FREEZE, SLOW, STUN"
+    ],
+    "bonus": "Freeze",
+    "levels": [
+     [
+      60,
+      4434,
+      626,
+      428
+     ],
+     [
+      80,
+      5674,
+      801,
+      547
+     ]
+    ],
+    "stats": {
+     "hp": 775,
+     "attack": 120,
+     "speed": 0.83,
+     "speedCap": 1.33,
+     "crit": 25,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 30,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Severed Universe",
+  "passive": "Stopped Time",
+  "checked": true,
+  "sprite": "ashenknightcommander",
+  "combat": {
+   "role": "DPS",
+   "ratio": 85,
+   "interval": "1.27",
+   "hits": 2,
+   "power": 144,
+   "target": "One enemy",
+   "effects": [
+    "+15% Crit, +20% Crit DMG, Dodge +20%",
+    "+10% boss & elite damage",
+    "Opening hit each wave → +100% damage"
+   ],
+   "bonus": "Stun",
+   "levels": [
+    [
+     1,
+     646,
+     91,
+     62
+    ],
+    [
+     60,
+     3695,
+     522,
+     356
+    ]
+   ],
+   "stats": {
+    "hp": 646,
+    "attack": 91,
+    "speed": 0.79,
+    "speedCap": 1.26,
+    "crit": 20,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 20,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "devil-s-footprints",
+  "name": "Devil's Footprints",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Fire",
+  "hp": 646,
+  "atk": 91,
+  "speed": 1.02,
+  "traits": [
+   "Fast 1.02 speed",
+   "Spreads Burn"
+  ],
+  "awakening": {
+   "name": "All-Creation Devil",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "allcreationdevil",
+   "special": "Flames of All Creation",
+   "passive": "Origin Flame",
+   "combat": {
+    "role": "DPS",
+    "ratio": 72,
+    "interval": "1.08",
+    "hits": 3,
+    "power": 90,
+    "target": "All enemies",
+    "effects": [
+     "+15% ATK, +15% ATK speed, +15% Crit, +30% Crit DMG",
+     "On hit → 50% chance of BURN (6% ATK/s, 5s)",
+     "+25% damage against BURN",
+     "Below 50% HP: +30% ATK",
+     "Immunity → BURN, SLOW"
+    ],
+    "bonus": "Burn and Armor Break",
+    "onHit": "Chance of BURN",
+    "levels": [
+     [
+      60,
+      4434,
+      626,
+      428
+     ],
+     [
+      80,
+      5674,
+      801,
+      547
+     ]
+    ],
+    "stats": {
+     "hp": 775,
+     "attack": 126,
+     "speed": 1.06,
+     "speedCap": 1.48,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "devilsfootprints",
+  "passive": "Devil's Grin",
+  "special": "Rapid: Sign of the Devil",
+  "combat": {
+   "role": "DPS",
+   "ratio": 76,
+   "interval": "1.14",
+   "hits": 2,
+   "power": 67,
+   "target": "All enemies",
+   "effects": [
+    "+10% ATK speed, +10% Crit",
+    "On hit → 30% chance of BURN (5% ATK/s, 5s)",
+    "+15% damage against BURN",
+    "Below 50% HP: +20% ATK"
+   ],
+   "bonus": "Burn",
+   "onHit": "Chance of BURN",
+   "levels": [
+    [
+     1,
+     646,
+     91,
+     62
+    ],
+    [
+     60,
+     3695,
+     522,
+     356
+    ]
+   ],
+   "stats": {
+    "hp": 646,
+    "attack": 91,
+    "speed": 0.96,
+    "speedCap": 1.4,
+    "crit": 15,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "tempest-slime",
+  "name": "Tempest Slime",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Water",
+  "hp": 646,
+  "atk": 91,
+  "speed": 0.8,
+  "traits": [
+   "AoE Slow Skill",
+   "Lifesteal"
+  ],
+  "awakening": {
+   "name": "Demon Lord of the Tempest",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "demonlordofthetempest",
+   "special": "Beelzebub",
+   "passive": "Lord of Gluttony",
+   "combat": {
+    "role": "DPS",
+    "ratio": 85,
+    "interval": "1.27",
+    "hits": 3,
+    "power": 106,
+    "target": "All enemies",
+    "effects": [
+     "+15% ATK, +15% Crit, +30% Crit DMG, +8% lifesteal, Damage received −10%",
+     "+20% boss & elite damage",
+     "Immunity → BLEED, POISON, WEAKEN",
+     "After special → gets REGEN (5%, 3s)"
+    ],
+    "bonus": "Weaken and 15% self-heal over 3s",
+    "levels": [
+     [
+      60,
+      4434,
+      626,
+      428
+     ],
+     [
+      80,
+      5674,
+      801,
+      547
+     ]
+    ],
+    "stats": {
+     "hp": 775,
+     "attack": 126,
+     "speed": 0.79,
+     "speedCap": 1.26,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 8,
+     "lifestealCap": 15,
+     "defense": 10,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "tempestslime.png",
+  "passive": "Predator",
+  "special": "Black Lightning",
+  "combat": {
+   "role": "DPS",
+   "ratio": 89,
+   "interval": "1.33",
+   "hits": 2,
+   "power": 78,
+   "target": "All enemies",
+   "effects": [
+    "+10% Crit, +6% lifesteal",
+    "+10% boss & elite damage",
+    "Immunity → BLEED, POISON"
+   ],
+   "bonus": "Slow",
+   "levels": [
+    [
+     1,
+     646,
+     91,
+     62
+    ],
+    [
+     60,
+     3695,
+     522,
+     356
+    ]
+   ],
+   "stats": {
+    "hp": 646,
+    "attack": 91,
+    "speed": 0.75,
+    "speedCap": 1.2,
+    "crit": 15,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 6,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "wind-spirit-mage",
+  "name": "Wind Spirit Mage",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Ranged",
+  "element": "Nature",
+  "hp": 646,
+  "atk": 91,
+  "speed": 0.67,
+  "traits": [
+   "Team +30% ATK SPD at wave start",
+   "AoE Slow"
+  ],
+  "awakening": {
+   "name": "Spirit Saint",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "spiritsaint",
+   "special": "Saint Spirit of Zephyr",
+   "passive": "Spirit Saint",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 1,
+    "power": 103,
+    "target": "All enemies",
+    "effects": [
+     "+15% ATK, +15% Crit, +30% Crit DMG, Dodge +20%",
+     "Wave start → team HASTE (40%, 8s)",
+     "After special → team MIGHT (20%, 6s)"
+    ],
+    "bonus": "Armor Break",
+    "levels": [
+     [
+      60,
+      4434,
+      626,
+      428
+     ],
+     [
+      80,
+      5674,
+      801,
+      547
+     ]
+    ],
+    "stats": {
+     "hp": 775,
+     "attack": 126,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 20,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "windspiritmage.png",
+  "passive": "Wind Spirit",
+  "special": "Towering Tornado",
+  "combat": {
+   "role": "DPS",
+   "ratio": 106,
+   "interval": "1.59",
+   "hits": 2,
+   "power": 106,
+   "target": "All enemies",
+   "effects": [
+    "Dodge +15%",
+    "Wave start → team HASTE (30%, 6s)"
+   ],
+   "bonus": "Slow",
+   "levels": [
+    [
+     1,
+     646,
+     91,
+     62
+    ],
+    [
+     60,
+     3695,
+     522,
+     356
+    ]
+   ],
+   "stats": {
+    "hp": 646,
+    "attack": 91,
+    "speed": 0.63,
+    "speedCap": 1.01,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 15,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "white-hawk",
+  "name": "White Hawk",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Support",
+  "element": "Dark",
+  "hp": 836,
+  "atk": 61,
+  "speed": 0.88,
+  "traits": [
+   "Team +10% ATK",
+   "Skill gives 30% Haste & 25% Might"
+  ],
+  "awakening": {
+   "name": "Wing of Darkness",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "wingofdarkness.png",
+   "passive": "Fifth Hand of God",
+   "special": "Black Eclipse",
+   "combat": {
+    "role": "Support",
+    "ratio": 89,
+    "interval": "1.33",
+    "hits": 1,
+    "power": 80,
+    "target": "All enemies",
+    "effects": [
+     "+15% Crit, Damage received −25%, Dodge +30%",
+     "Team → +10% ATK",
+     "Immunity → FREEZE, STUN",
+     "Wave start → all enemies WEAKEN (25%, 6s)",
+     "After special → team MIGHT (30%, 6s)"
+    ],
+    "bonus": "Armor Break and Stun",
+    "levels": [
+     [
+      60,
+      5738,
+      417,
+      285
+     ],
+     [
+      80,
+      7343,
+      534,
+      365
+     ]
+    ],
+    "stats": {
+     "hp": 1003,
+     "attack": 73,
+     "speed": 0.75,
+     "speedCap": 1.2,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 25,
+     "defenseCap": 75,
+     "dodge": 30,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "White Hawks, Charge!",
+  "passive": "The White Hawk",
+  "checked": true,
+  "sprite": "whitehawk.jpg",
+  "combat": {
+   "role": "Support",
+   "ratio": 80,
+   "interval": "1.21",
+   "hits": 3,
+   "power": 62,
+   "target": "All enemies",
+   "effects": [
+    "+15% Crit, Dodge +20%",
+    "Team → +10% ATK",
+    "After special → team HASTE (30%, 6s) + MIGHT (25%, 6s)"
+   ],
+   "bonus": "Team Haste and Might",
+   "levels": [
+    [
+     1,
+     836,
+     61,
+     42
+    ],
+    [
+     60,
+     4782,
+     348,
+     238
+    ]
+   ],
+   "stats": {
+    "hp": 636,
+    "attack": 61,
+    "speed": 0.63,
+    "speedCap": 1,
+    "crit": 20,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 20,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "phantom-knight",
+  "name": "Phantom Knight",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Tank",
+  "element": "Light",
+  "hp": 1311,
+  "atk": 53,
+  "speed": 0.73,
+  "traits": [
+   "Draws aggro",
+   "30% DMG Reduct"
+  ],
+  "awakening": {
+   "name": "Thousand Blades Knight",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "thousandbladesknight",
+   "special": "Thousand Blades",
+   "passive": "Thousand Blades",
+   "combat": {
+    "role": "Tank",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 1,
+    "power": 91,
+    "target": "All enemies",
+    "effects": [
+     "+20% max HP, Damage received −35%",
+     "Second target → 50% damage",
+     "Always targeted first",
+     "When struck → 35% chance to counter for 140% ATK",
+     "Immunity → FREEZE, STUN",
+     "After special → all enemies ARMOR BREAK (25%, 6s)",
+     "After special → team shield 20% max HP"
+    ],
+    "bonus": "Armor Break",
+    "levels": [
+     [
+      60,
+      7825,
+      365,
+      250
+     ],
+     [
+      80,
+      10014,
+      467,
+      319
+     ]
+    ],
+    "stats": {
+     "hp": 1642,
+     "attack": 64,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 35,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "alternateHp": 1140,
+  "checked": true,
+  "sprite": "phantomknight",
+  "passive": "Phantom Armor",
+  "special": "Phantom Draw",
+  "combat": {
+   "role": "Tank",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 2,
+   "power": 83,
+   "target": "All enemies",
+   "effects": [
+    "+15% max HP, Damage received −30%",
+    "Always targeted first",
+    "When struck → 25% chance to counter for 100% ATK",
+    "After special → team shield 15% max HP"
+   ],
+   "bonus": "Slow",
+   "levels": [
+    [
+     1,
+     1140,
+     53,
+     36
+    ],
+    [
+     60,
+     6521,
+     304,
+     208
+    ]
+   ],
+   "stats": {
+    "hp": 1311,
+    "attack": 53,
+    "speed": 0.68,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 30,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "pure-white-devil",
+  "name": "Pure-White Devil",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Tank",
+  "element": "Dark",
+  "hp": 1311,
+  "atk": 53,
+  "speed": 0.64,
+  "traits": [
+   "30% HP self-shield",
+   "15% HP barrier for allies"
+  ],
+  "awakening": {
+   "name": "Guardian Overseer",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "guardianoverseer.png",
+   "special": "Ginnungagap",
+   "passive": "Guardian Overseer",
+   "combat": {
+    "role": "Tank",
+    "ratio": 110,
+    "interval": "1.65",
+    "hits": 1,
+    "power": 101,
+    "target": "All enemies",
+    "effects": [
+     "+20% max HP, Damage received −35%",
+     "Always targeted first",
+     "When struck → 25% chance to counter for 120% ATK",
+     "Immunity → FREEZE, STUN",
+     "Wave start → shield 40% max HP",
+     "After special → team shield 20% max HP"
+    ],
+    "bonus": "Armor Break",
+    "levels": [
+     [
+      60,
+      7825,
+      365,
+      250
+     ],
+     [
+      80,
+      10014,
+      467,
+      319
+     ]
+    ],
+    "stats": {
+     "hp": 1642,
+     "attack": 64,
+     "speed": 0.61,
+     "speedCap": 0.97,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 35,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "alternateHp": 1140,
+  "checked": true,
+  "sprite": "purewhitedevil",
+  "passive": "Hermes Trismegistus",
+  "special": "Walls of Jericho",
+  "combat": {
+   "role": "Tank",
+   "ratio": 110,
+   "interval": "1.65",
+   "hits": 2,
+   "power": 94,
+   "target": "All enemies",
+   "effects": [
+    "+15% max HP, Damage received −30%",
+    "Always targeted first",
+    "Wave start → shield 30% max HP",
+    "After special → team shield 15% max HP"
+   ],
+   "bonus": "Shields the team.",
+   "levels": [
+    [
+     1,
+     1140,
+     53,
+     36
+    ],
+    [
+     60,
+     6521,
+     304,
+     208
+    ]
+   ],
+   "stats": {
+    "hp": 1311,
+    "attack": 53,
+    "speed": 0.61,
+    "speedCap": 0.97,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 30,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "lion-of-pride",
+  "name": "Lion of Pride",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Ranged",
+  "element": "Fire",
+  "hp": 646,
+  "atk": 91,
+  "speed": 0.67,
+  "traits": [
+   "AoE Burn",
+   "ATK ramps up to +40% per wave"
+  ],
+  "awakening": {
+   "name": "The One",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "theone",
+   "special": "Lion's Flare",
+   "passive": "The One",
+   "combat": {
+    "role": "DPS",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 1,
+    "power": 127,
+    "target": "All enemies",
+    "effects": [
+     "+15% ATK, +15% Crit, +30% Crit DMG",
+     "On hit → 50% chance of BURN (6% ATK/s, 5s)",
+     "+20% damage against BURN",
+     "On attack → +6% ATK (cap +60%, per wave)",
+     "Immunity → BURN"
+    ],
+    "bonus": "Burn",
+    "levels": [
+     [
+      60,
+      4434,
+      626,
+      428
+     ],
+     [
+      80,
+      5674,
+      801,
+      547
+     ]
+    ],
+    "stats": {
+     "hp": 775,
+     "attack": 126,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "lionofpride",
+  "passive": "Sunshine",
+  "special": "Merciless Sun",
+  "combat": {
+   "role": "DPS",
+   "ratio": 106,
+   "interval": "1.59",
+   "hits": 1,
+   "power": 106,
+   "target": "All enemies",
+   "effects": [
+    "+10% Crit",
+    "On hit → 30% chance of BURN (5% ATK/s, 5s)",
+    "On attack → +4% ATK (cap +40%, per wave)"
+   ],
+   "bonus": "Burn",
+   "levels": [
+    [
+     1,
+     646,
+     91,
+     62
+    ],
+    [
+     60,
+     3695,
+     522,
+     356
+    ]
+   ],
+   "stats": {
+    "hp": 646,
+    "attack": 91,
+    "speed": 0.63,
+    "speedCap": 1.01,
+    "crit": 15,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "masked-flame-swordswoman",
+  "name": "Masked Flame Swordswoman",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Fire",
+  "hp": 646,
+  "atk": 91,
+  "speed": 0.84,
+  "traits": [
+   "AoE Burn",
+   "+15% vs Burning"
+  ],
+  "awakening": {
+   "name": "Conqueror of Flames",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "conquerorofflames.png",
+   "special": "Flame Spirit: Explosion",
+   "passive": "Conqueror of Flames",
+   "combat": {
+    "role": "DPS",
+    "ratio": 80,
+    "interval": "1.21",
+    "hits": 3,
+    "power": 101,
+    "target": "All enemies",
+    "effects": [
+     "+15% ATK, +15% Crit, +30% Crit DMG, Dodge +10%",
+     "On hit → 50% chance of BURN (6% ATK/s, 5s)",
+     "+25% damage against BURN",
+     "Immunity → BURN, FREEZE"
+    ],
+    "bonus": "Burn and Armor Break",
+    "onHit": "Chance of BURN",
+    "levels": [
+     [
+      60,
+      4434,
+      626,
+      428
+     ],
+     [
+      80,
+      5674,
+      801,
+      547
+     ]
+    ],
+    "stats": {
+     "hp": 775,
+     "attack": 126,
+     "speed": 0.83,
+     "speedCap": 1.33,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "maskedflameswordswoman.png",
+  "passive": "Master of Flame",
+  "special": "Heat Wave",
+  "combat": {
+   "role": "DPS",
+   "ratio": 85,
+   "interval": "1.27",
+   "hits": 2,
+   "power": 74,
+   "target": "All enemies",
+   "effects": [
+    "+10% Crit, Dodge +10%",
+    "On hit → 30% chance of BURN (5% ATK/s, 5s)",
+    "+15% damage against BURN",
+    "Immunity → BURN"
+   ],
+   "bonus": "Burn",
+   "onHit": "Chance of BURN",
+   "levels": [
+    [
+     1,
+     646,
+     91,
+     62
+    ],
+    [
+     60,
+     3695,
+     522,
+     356
+    ]
+   ],
+   "stats": {
+    "hp": 646,
+    "attack": 91,
+    "speed": 0.79,
+    "speedCap": 1.26,
+    "crit": 15,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 10,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "sorcerer-king",
+  "name": "Sorcerer King",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Ranged",
+  "element": "Dark",
+  "hp": 646,
+  "atk": 91,
+  "speed": 0.67,
+  "traits": [
+   "Wave start Weaken",
+   "Stuns front enemy"
+  ],
+  "awakening": {
+   "name": "Overlord of Death",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "overlordofdeath",
+   "passive": "Overlord of Death",
+   "special": "The Goal of All Life Is Death",
+   "combat": {
+    "role": "DPS",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 1,
+    "power": 127,
+    "target": "All enemies",
+    "effects": [
+     "+10% Crit, +20% energy gain, +35% special damage",
+     "Immunity → BLEED, FREEZE, POISON, STUN",
+     "Wave start → all enemies WEAKEN (25%, 8s) + SLOW (30%, 6s)"
+    ],
+    "bonus": "Executes weakened non-boss enemies.",
+    "attack": "Reality Slash",
+    "levels": [
+     [
+      60,
+      4434,
+      626,
+      428
+     ],
+     [
+      80,
+      5674,
+      801,
+      547
+     ]
+    ],
+    "stats": {
+     "hp": 775,
+     "attack": 109,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 15,
+     "critCap": 60,
+     "energy": 30,
+     "energyCap": 40,
+     "specialMultiplier": 1.35,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Grasp Heart",
+  "passive": "Despair Aura",
+  "checked": true,
+  "sprite": "sorcererking",
+  "combat": {
+   "role": "DPS",
+   "ratio": 106,
+   "interval": "1.59",
+   "hits": 1,
+   "power": 71,
+   "target": "All enemies",
+   "effects": [
+    "+15% energy gain, +25% special damage",
+    "Immunity → BLEED, POISON",
+    "Wave start → all enemies WEAKEN (15%, 6s)"
+   ],
+   "bonus": "Stun",
+   "levels": [
+    [
+     1,
+     646,
+     91,
+     62
+    ],
+    [
+     60,
+     3695,
+     522,
+     356
+    ]
+   ],
+   "stats": {
+    "hp": 646,
+    "attack": 91,
+    "speed": 0.63,
+    "speedCap": 1.01,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 29,
+    "energyCap": 40,
+    "specialMultiplier": 1.25,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "anti-magic-swordsman",
+  "name": "Anti-Magic Swordsman",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Dark",
+  "hp": 760,
+  "atk": 76,
+  "speed": 0.67,
+  "traits": [
+   "AoE Skill that Seals the front enemy"
+  ],
+  "awakening": {
+   "name": "Devil Union",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "devilunion",
+   "special": "Devil Union: Black Divider",
+   "passive": "Devil Union",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 3,
+    "power": 86,
+    "target": "All enemies",
+    "effects": [
+     "+15% ATK, +15% Crit, +30% Crit DMG",
+     "+15% boss & elite damage",
+     "+35% damage against SEAL",
+     "Immunity → FREEZE, SEAL, STUN, WEAKEN"
+    ],
+    "bonus": "Seal",
+    "levels": [
+     [
+      60,
+      5217,
+      522,
+      356
+     ],
+     [
+      80,
+      6676,
+      668,
+      456
+     ]
+    ],
+    "stats": {
+     "hp": 912,
+     "attack": 105,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "antimagicswordsman",
+  "passive": "Anti-Magic",
+  "special": "Black Divider",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 106,
+   "interval": "1.59",
+   "hits": 1,
+   "power": 71,
+   "target": "All enemies",
+   "effects": [
+    "+20% damage against SEAL",
+    "Immunity → SEAL, WEAKEN"
+   ],
+   "bonus": "Seal",
+   "levels": [
+    [
+     1,
+     760,
+     76,
+     52
+    ],
+    [
+     60,
+     4347,
+     435,
+     297
+    ]
+   ],
+   "stats": {
+    "hp": 760,
+    "attack": 76,
+    "speed": 0.63,
+    "speedCap": 1.01,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "black-swordsman",
+  "name": "Black Swordsman",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Dark",
+  "hp": 760,
+  "atk": 76,
+  "speed": 0.67,
+  "traits": [
+   "AoE Bleed",
+   "+40% ATK below half HP"
+  ],
+  "awakening": {
+   "name": "Beast of Darkness",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "beastofdarkness",
+   "passive": "Berserker Armor",
+   "special": "Beast Armor Frenzy",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 3,
+    "power": 101,
+    "target": "All enemies",
+    "effects": [
+     "+7.5% lifesteal, Damage received −10%",
+     "Second target → 60% damage",
+     "When struck → +5% ATK (cap +30%, per wave)",
+     "First lethal hit each wave → stay at 1 HP, recover 35%, then gain MIGHT (40%, 8s)"
+    ],
+    "bonus": "Bleed and a final front-line hit",
+    "levels": [
+     [
+      60,
+      5217,
+      522,
+      356
+     ],
+     [
+      80,
+      6676,
+      668,
+      456
+     ]
+    ],
+    "stats": {
+     "hp": 912,
+     "attack": 91,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 8,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 10,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Hundred Foe Slayer",
+  "passive": "The Struggler",
+  "checked": true,
+  "sprite": "blackswordsman.jpg",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 106,
+   "interval": "1.59",
+   "hits": 1,
+   "power": 88,
+   "target": "All enemies",
+   "effects": [
+    "Second target → 50% damage",
+    "Below 50% HP: +40% ATK, 5% lifesteal"
+   ],
+   "bonus": "Bleed",
+   "levels": [
+    [
+     1,
+     760,
+     76,
+     52
+    ],
+    [
+     60,
+     4347,
+     435,
+     297
+    ]
+   ],
+   "stats": {
+    "hp": 760,
+    "attack": 76,
+    "speed": 0.63,
+    "speedCap": 1.01,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "hero-hunter",
+  "name": "Hero Hunter",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 760,
+  "atk": 76,
+  "speed": 0.88,
+  "traits": [
+   "ATK ramps +3% per hit up to 30%"
+  ],
+  "awakening": {
+   "name": "Cosmic Fear Monster",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "special": "Dying Star Ray",
+   "passive": "Cosmic Fear",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 80,
+    "interval": "1.21",
+    "hits": 2,
+    "power": 101,
+    "target": "All enemies",
+    "effects": [
+     "+20% Crit, +30% Crit DMG, Dodge +30%",
+     "On hit → +5% ATK (cap +50%, per wave)",
+     "On dodge → counter for 160% ATK",
+     "Immunity → FREEZE, SLOW, STUN",
+     "Wave start → all enemies WEAKEN (20%, 6s)"
+    ],
+    "bonus": "Weaken",
+    "levels": [
+     [
+      60,
+      5217,
+      522,
+      356
+     ],
+     [
+      80,
+      6676,
+      668,
+      456
+     ]
+    ],
+    "stats": {
+     "hp": 912,
+     "attack": 91,
+     "speed": 0.83,
+     "speedCap": 1.33,
+     "crit": 25,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 30,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "herohunter.png",
+  "passive": "Monster's Instinct",
+  "special": "Flowing Stone-Breaker Palm",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 80,
+   "interval": "1.21",
+   "hits": 3,
+   "power": 71,
+   "target": "All enemies",
+   "effects": [
+    "+10% Crit, Dodge +20%",
+    "On hit → +3% ATK (cap +30%, per wave)",
+    "On dodge → counter for 100% ATK"
+   ],
+   "levels": [
+    [
+     1,
+     760,
+     76,
+     52
+    ],
+    [
+     60,
+     4347,
+     435,
+     297
+    ]
+   ],
+   "stats": {
+    "hp": 760,
+    "attack": 76,
+    "speed": 0.63,
+    "speedCap": 1.33,
+    "crit": 15,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "thorn-mage",
+  "name": "Thorn Mage",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Nature",
+  "hp": 760,
+  "atk": 76,
+  "speed": 0.73,
+  "traits": [
+   "AoE Bleed",
+   "Reflects 20% damage taken"
+  ],
+  "awakening": {
+   "name": "Child of Thorns",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "sprite": "childofthorns",
+   "passive": "Child of Thorns",
+   "special": "The Beast",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 89,
+    "interval": "1.33",
+    "hits": 3,
+    "power": 97,
+    "target": "All enemies",
+    "effects": [
+     "+7.5% lifesteal",
+     "+20% damage against BLEED",
+     "Reflect 20% incoming damage",
+     "Immunity → STUN",
+     "After special → gets REGEN (5%, 3s)"
+    ],
+    "bonus": "Bleed and 15% self-heal over 3s",
+    "levels": [
+     [
+      60,
+      5217,
+      522,
+      356
+     ],
+     [
+      80,
+      6676,
+      668,
+      456
+     ]
+    ],
+    "stats": {
+     "hp": 912,
+     "attack": 91,
+     "speed": 0.75,
+     "speedCap": 1.2,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 8,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Wall of Thorns",
+  "passive": "Thorn Mage",
+  "checked": true,
+  "sprite": "thornmage",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 1,
+   "power": 84,
+   "target": "All enemies",
+   "effects": [
+    "+20% damage against BLEED",
+    "Reflect 20% incoming damage"
+   ],
+   "bonus": "Bleed",
+   "onHit": "Chance of BLEED",
+   "levels": [
+    [
+     1,
+     760,
+     76,
+     52
+    ],
+    [
+     60,
+     4347,
+     435,
+     297
+    ]
+   ],
+   "stats": {
+    "hp": 760,
+    "attack": 76,
+    "speed": 0.63,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "shadow-hunter",
+  "name": "Shadow Hunter",
+  "rarity": "Mythic",
+  "stars": 6,
+  "role": "Fighter",
+  "element": "Dark",
+  "hp": 760,
+  "atk": 76,
+  "speed": 0.76,
+  "traits": [
+   "First kill each wave fights for you"
+  ],
+  "awakening": {
+   "name": "Shadow Monarch",
+   "stars": 7,
+   "cost": "1 Medal (650 Ore or boss drop)",
+   "special": "Monarch's Hunt",
+   "passive": "Shadow Monarch",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "First kill each wave → allied shadow at 150% power until wave ends"
+    ],
+    "bonus": "Bleed",
+    "attack": "Monarch's Grip",
+    "levels": [
+     [
+      60,
+      5217,
+      522,
+      356
+     ],
+     [
+      80,
+      6676,
+      668,
+      456
+     ]
+    ],
+    "stats": {
+     "hp": 912,
+     "attack": 91,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "shadowhunter.png",
+  "passive": "Shadow Extraction",
+  "special": "Twin Fang Flurry",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "First kill each wave → allied shadow for 5s"
+   ],
+   "levels": [
+    [
+     1,
+     760,
+     76,
+     52
+    ],
+    [
+     60,
+     4347,
+     435,
+     297
+    ]
+   ],
+   "stats": {
+    "hp": 760,
+    "attack": 76,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "stone-world-scientist",
+  "name": "Stone World Scientist",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Support",
+  "element": "Nature",
+  "hp": 726,
+  "atk": 53,
+  "speed": 0.7,
+  "traits": [
+   "AoE 20% Armor Break + team 20% Might"
+  ],
+  "awakening": {
+   "name": "Chief of the Kingdom of Science",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "chiefofthekingdomofscience",
+   "special": "Kingdom of Science",
+   "passive": "Kingdom of Science",
+   "combat": {
+    "role": "Support",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 2,
+    "power": 103,
+    "target": "All enemies",
+    "effects": [
+     "+25% energy gain",
+     "Immunity → POISON",
+     "Wave start → team MIGHT (15%, 10s) + HASTE (10%, 10s)",
+     "Wave start → all enemies ARMOR BREAK (15%, 8s)"
+    ],
+    "bonus": "25% Weaken, 25% Armor Break and Stun. Team gains 30% Might and 20% Haste.",
+    "onHit": "Chance of SLOW · MIGHT 10%, HASTE 10%",
+    "levels": [
+     [
+      60,
+      4983,
+      362,
+      248
+     ],
+     [
+      80,
+      6377,
+      464,
+      317
+     ]
+    ],
+    "stats": {
+     "hp": 871,
+     "attack": 63,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 31,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "stoneworldscientist.png",
+  "passive": "Ten Billion Percent",
+  "special": "Black Powder",
+  "combat": {
+   "role": "Support",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 102,
+   "target": "All enemies",
+   "effects": [
+    "+15% energy gain",
+    "Wave start → team MIGHT (10%, 8s)"
+   ],
+   "bonus": "20% Armor Break. Team gains 20% Might.",
+   "onHit": "Chance of ARMOR BREAK · MIGHT 8%",
+   "levels": [
+    [
+     1,
+     726,
+     53,
+     36
+    ],
+    [
+     60,
+     4153,
+     302,
+     206
+    ]
+   ],
+   "stats": {
+    "hp": 726,
+    "attack": 53,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 29,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "golden-gangstar",
+  "name": "Golden Gangstar",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Healer",
+  "element": "Nature",
+  "hp": 594,
+  "atk": 50,
+  "speed": 0.7,
+  "traits": [
+   "Revives first fallen ally each wave"
+  ],
+  "awakening": {
+   "name": "Requiem Gangstar",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "requiemgangstar",
+   "special": "Requiem: Back to Nothing",
+   "passive": "Requiem: Return to Zero",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 127,
+    "target": "One enemy",
+    "effects": [
+     "First ally lost each wave → revive at 50% HP",
+     "Save first ally from death each wave → 1 HP and a 40% heal"
+    ],
+    "bonus": "Team heal 28%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      4077,
+      340,
+      232
+     ],
+     [
+      80,
+      5218,
+      435,
+      297
+     ]
+    ],
+    "stats": {
+     "hp": 713,
+     "attack": 59,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "goldengangstar",
+  "passive": "Life Giver",
+  "special": "FUTILE FUTILE FUTILE!",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 102,
+   "target": "One enemy",
+   "effects": [
+    "First ally lost each wave → revive at 30% HP"
+   ],
+   "bonus": "Team heal 18%",
+   "onHit": "Heal 3%",
+   "levels": [
+    [
+     1,
+     594,
+     50,
+     34
+    ],
+    [
+     60,
+     3398,
+     283,
+     193
+    ]
+   ],
+   "stats": {
+    "hp": 594,
+    "attack": 50,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "silver-princess",
+  "name": "Silver Princess",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Healer",
+  "element": "Light",
+  "hp": 594,
+  "atk": 50,
+  "speed": 0.7,
+  "traits": [
+   "Heals cleanse debuffs",
+   "+15% healing"
+  ],
+  "awakening": {
+   "name": "Goddess of Light",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "special": "Holy Light: Purge",
+   "passive": "Ark of the Goddess",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "+25% healing",
+     "Healing cleanses debuffs",
+     "First ally lost each wave → revive at 50% HP"
+    ],
+    "bonus": "Team heal 30%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      4077,
+      340,
+      232
+     ],
+     [
+      80,
+      5218,
+      435,
+      297
+     ]
+    ],
+    "stats": {
+     "hp": 713,
+     "attack": 59,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "silverprincess",
+  "passive": "Goddess Light",
+  "special": "Goddess Healing",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 51,
+   "target": "All enemies",
+   "effects": [
+    "+15% healing",
+    "Healing cleanses debuffs"
+   ],
+   "bonus": "Team heal 22%",
+   "attack": "Ark",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     594,
+     50,
+     34
+    ],
+    [
+     60,
+     3398,
+     283,
+     193
+    ]
+   ],
+   "stats": {
+    "hp": 594,
+    "attack": 50,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "snap-flame",
+  "name": "Snap Flame",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Fire",
+  "hp": 561,
+  "atk": 79,
+  "speed": 0.67,
+  "traits": [
+   "40% on-hit Burn",
+   "AoE Skill"
+  ],
+  "corrected": true,
+  "awakening": {
+   "name": "Inferno Colonel",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "special": "Inferno Vortex",
+   "passive": "Inferno Colonel",
+   "combat": {
+    "role": "DPS",
+    "ratio": 114,
+    "interval": "1.72",
+    "hits": 2,
+    "power": 143,
+    "target": "All enemies",
+    "effects": [
+     "On attack → BURN (7% ATK/s, 5s)",
+     "+25% damage against BURN"
+    ],
+    "levels": [
+     [
+      60,
+      3851,
+      544,
+      371
+     ],
+     [
+      80,
+      4928,
+      696,
+      475
+     ]
+    ],
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 0.58,
+     "speedCap": 0.93,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1.25,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "snapflame.png",
+  "passive": "Flame Alchemy",
+  "special": "Spark Snap Pillars",
+  "combat": {
+   "role": "DPS",
+   "ratio": 114,
+   "interval": "1.72",
+   "hits": 1,
+   "power": 114,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 40% chance of BURN (5% ATK/s, 5s)",
+    "+10% damage against BURN"
+   ],
+   "levels": [
+    [
+     1,
+     561,
+     79,
+     54
+    ],
+    [
+     60,
+     3209,
+     453,
+     310
+    ]
+   ],
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 0.58,
+    "speedCap": 0.93,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "dragon-saint",
+  "name": "Dragon Saint",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Tank",
+  "element": "Water",
+  "hp": 990,
+  "atk": 46,
+  "speed": 0.64,
+  "traits": [
+   "AoE Stun Skill",
+   "25% DMG Reduct"
+  ],
+  "corrected": true,
+  "awakening": {
+   "name": "Libra Gold Saint",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "libragoldsaint",
+   "passive": "Libra Cloth",
+   "special": "Mountain Hundred Dragons",
+   "combat": {
+    "role": "Tank",
+    "ratio": 110,
+    "interval": "1.65",
+    "hits": 1,
+    "power": 138,
+    "target": "All enemies",
+    "effects": [
+     "Damage received −30%",
+     "Team → +10% ATK",
+     "When struck → 30% chance to counter for 120% ATK"
+    ],
+    "levels": [
+     [
+      60,
+      6795,
+      317,
+      217
+     ],
+     [
+      80,
+      8696,
+      406,
+      277
+     ]
+    ],
+    "stats": {
+     "hp": 1133,
+     "attack": 55,
+     "speed": 0.61,
+     "speedCap": 0.97,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 30,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Mountain Rising Dragon",
+  "passive": "Dragon Shield",
+  "checked": true,
+  "sprite": "dragonsaint.png",
+  "combat": {
+   "role": "Tank",
+   "ratio": 110,
+   "interval": "1.65",
+   "hits": 1,
+   "power": 94,
+   "target": "All enemies",
+   "effects": [
+    "Damage received −25%",
+    "When struck → 20% chance to counter for 80% ATK"
+   ],
+   "bonus": "Stun",
+   "levels": [
+    [
+     1,
+     990,
+     46,
+     32
+    ],
+    [
+     60,
+     5663,
+     264,
+     181
+    ]
+   ],
+   "stats": {
+    "hp": 990,
+    "attack": 46,
+    "speed": 0.61,
+    "speedCap": 0.97,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "arch-devil",
+  "name": "Arch-Devil",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Fire",
+  "hp": 561,
+  "atk": 79,
+  "speed": 0.73,
+  "traits": [
+   "AoE Burn",
+   "On-hit Burn or Stun chance"
+  ],
+  "awakening": {
+   "name": "Demon Emperor",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "special": "Meteor Fall",
+   "passive": "Demon Emperor",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 1,
+    "power": 103,
+    "target": "All enemies",
+    "effects": [
+     "On hit → 18% chance of STUN (0.8s)",
+     "On hit → 40% chance of BURN (5% ATK/s, 5s)",
+     "+20% damage against BURN",
+     "Immunity → BURN"
+    ],
+    "bonus": "Burn and Stun",
+    "levels": [
+     [
+      60,
+      3851,
+      544,
+      371
+     ],
+     [
+      80,
+      4928,
+      696,
+      475
+     ]
+    ],
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "archdevil.png",
+  "passive": "Incantation of Influence",
+  "special": "Hellfire Wall",
+  "combat": {
+   "role": "DPS",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 1,
+   "power": 97,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 12% chance of STUN (0.6s)",
+    "On hit → 25% chance of BURN (5% ATK/s, 5s)"
+   ],
+   "bonus": "Burn",
+   "levels": [
+    [
+     1,
+     561,
+     79,
+     54
+    ],
+    [
+     60,
+     3209,
+     453,
+     310
+    ]
+   ],
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 0.68,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "crimson-witch",
+  "name": "Crimson Witch",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Fire",
+  "hp": 561,
+  "atk": 79,
+  "speed": 0.6,
+  "traits": [
+   "+25% Skill damage AoE Burn nuke"
+  ],
+  "awakening": {
+   "name": "Archmage of Ruin",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "special": "Grand Crimson Blast!",
+   "passive": "Grand Explosion Devotee",
+   "combat": {
+    "role": "DPS",
+    "ratio": 119,
+    "interval": "1.78",
+    "hits": 2,
+    "power": 148,
+    "target": "All enemies",
+    "effects": [
+     "+50% special damage",
+     "On special → BURN (8% ATK/s, 5s)",
+     "Starts each wave with 40 Energy"
+    ],
+    "levels": [
+     [
+      60,
+      3851,
+      544,
+      371
+     ],
+     [
+      80,
+      4928,
+      696,
+      475
+     ]
+    ],
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 0.56,
+     "speedCap": 0.9,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1.5,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "crimsonwitch.png",
+  "passive": "Explosion Devotee",
+  "special": "CRIMSON BLAST!",
+  "combat": {
+   "role": "DPS",
+   "ratio": 119,
+   "interval": "1.78",
+   "hits": 1,
+   "power": 119,
+   "target": "All enemies",
+   "effects": [
+    "+25% special damage",
+    "On special → BURN (5% ATK/s, 5s)"
+   ],
+   "levels": [
+    [
+     1,
+     561,
+     79,
+     54
+    ],
+    [
+     60,
+     3209,
+     453,
+     310
+    ]
+   ],
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 0.56,
+    "speedCap": 0.9,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1.25,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "cursed-king",
+  "name": "Cursed King",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Dark",
+  "hp": 561,
+  "atk": 79,
+  "speed": 0.73,
+  "traits": [
+   "Every 5th hit deals 3% max HP (boss damage)"
+  ],
+  "awakening": {
+   "name": "King of Curses",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "kingofcurses.png",
+   "special": "World Splitter",
+   "passive": "King of Curses",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 2,
+    "power": 122,
+    "target": "All enemies",
+    "effects": [
+     "Every 5th hit → 6% enemy max HP (max 5x ATK)"
+    ],
+    "levels": [
+     [
+      60,
+      3851,
+      544,
+      371
+     ],
+     [
+      80,
+      4928,
+      696,
+      475
+     ]
+    ],
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "cursedking",
+  "passive": "Dismantle",
+  "special": "Sever",
+  "combat": {
+   "role": "DPS",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 1,
+   "power": 195,
+   "target": "One enemy",
+   "effects": [
+    "Every 5th hit → 3% enemy max HP (max 5x ATK)"
+   ],
+   "attack": "Dismantle",
+   "levels": [
+    [
+     1,
+     561,
+     79,
+     54
+    ],
+    [
+     60,
+     3209,
+     453,
+     310
+    ]
+   ],
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 0.68,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "gilded-vampire",
+  "name": "Gilded Vampire",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Dark",
+  "hp": 561,
+  "atk": 79,
+  "speed": 0.76,
+  "traits": [
+   "AoE Freeze Skill",
+   "Lifesteal"
+  ],
+  "awakening": {
+   "name": "Gilded Tyrant",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "passive": "Ruler Of Stopped Time",
+   "special": "The Stopped World",
+   "combat": {
+    "effects": [
+     "+15% Crit, +20% Crit DMG, +9% lifesteal",
+     "On hit → 30% chance of BLEED (8% ATK/s, 4s)",
+     "+20% damage against FREEZE"
+    ],
+    "role": "DPS",
+    "damage": 85,
+    "specialDamage": 78,
+    "target": "All enemies",
+    "bonus": "Freeze",
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 0.75,
+     "speedCap": 1.2,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 9,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "The Stopped World",
+  "passive": "Vampire's Thirst",
+  "checked": true,
+  "sprite": "gildedvampire.png",
+  "combat": {
+   "effects": [
+    "+10% Crit, +6% lifesteal",
+    "On hit → 20% chance of BLEED (8% ATK/s, 4s)"
+   ],
+   "role": "DPS",
+   "damage": 74,
+   "specialDamage": 54,
+   "target": "All enemies",
+   "bonus": "Freeze",
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 15,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 6,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "light-admiral",
+  "name": "Light Admiral",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Light",
+  "hp": 561,
+  "atk": 79,
+  "speed": 1.06,
+  "traits": [
+   "Very fast 1.06 ATK SPD",
+   "AoE Skill"
+  ],
+  "awakening": {
+   "name": "Radiant Admiral",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "radiantadmiral",
+   "passive": "Light-Speed Kick",
+   "special": "Radiant Judgment",
+   "combat": {
+    "role": "DPS",
+    "ratio": 76,
+    "interval": "1.14",
+    "hits": 1,
+    "power": 83,
+    "target": "All enemies",
+    "effects": [
+     "+25% ATK speed, Dodge +15%",
+     "Delayed repeat hit → +30%"
+    ],
+    "levels": [
+     [
+      60,
+      3851,
+      544,
+      371
+     ],
+     [
+      80,
+      4928,
+      696,
+      475
+     ]
+    ],
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 1.09,
+     "speedCap": 1.4,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 15,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Sacred Jewel Rain",
+  "passive": "Speed of Light",
+  "checked": true,
+  "sprite": "lightadmiral.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 76,
+   "interval": "1.14",
+   "hits": 1,
+   "power": 51,
+   "target": "All enemies",
+   "effects": [
+    "+15% ATK speed, Dodge +10%"
+   ],
+   "levels": [
+    [
+     1,
+     561,
+     79,
+     54
+    ],
+    [
+     60,
+     3209,
+     453,
+     310
+    ]
+   ],
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 1.01,
+    "speedCap": 1.4,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 10,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "red-gunslinger",
+  "name": "Red Gunslinger",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Light",
+  "hp": 561,
+  "atk": 79,
+  "speed": 0.84,
+  "traits": [
+   "On-hit Weaken",
+   "AoE barrage"
+  ],
+  "awakening": {
+   "name": "Winged Gunslinger",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "passive": "Angel Arm Plant",
+   "special": "Seraph Cannon",
+   "combat": {
+    "role": "DPS",
+    "ratio": 85,
+    "interval": "1.27",
+    "hits": 3,
+    "power": 106,
+    "target": "All enemies",
+    "effects": [
+     "+10% Crit, Dodge +25%",
+     "On hit → 35% chance of WEAKEN (25%, 5s)"
+    ],
+    "levels": [
+     [
+      60,
+      3851,
+      544,
+      371
+     ],
+     [
+      80,
+      4928,
+      696,
+      475
+     ]
+    ],
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 0.79,
+     "speedCap": 1.26,
+     "crit": 15,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 25,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Stampede Barrage",
+  "passive": "Humanoid Typhoon",
+  "checked": true,
+  "sprite": "redgunslinger.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 85,
+   "interval": "1.27",
+   "hits": 2,
+   "power": 56,
+   "target": "All enemies",
+   "effects": [
+    "Dodge +15%",
+    "On hit → 20% chance of WEAKEN (25%, 4s)"
+   ],
+   "levels": [
+    [
+     1,
+     561,
+     79,
+     54
+    ],
+    [
+     60,
+     3209,
+     453,
+     310
+    ]
+   ],
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 0.79,
+    "speedCap": 1.26,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 15,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "white-wolf",
+  "name": "White Wolf",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Dark",
+  "hp": 561,
+  "atk": 79,
+  "speed": 0.67,
+  "traits": [
+   "Every 5th hit hits all enemies"
+  ],
+  "awakening": {
+   "name": "Twin Wolf Lord",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "twinwolflord.png",
+   "passive": "Wolf Pack Cero",
+   "special": "Hollow Blast Volley",
+   "combat": {
+    "role": "DPS",
+    "ratio": 106,
+    "interval": "1.59",
+    "hits": 2,
+    "power": 106,
+    "target": "All enemies",
+    "effects": [
+     "+10% Crit",
+     "Every 4th hit → +90% ATK to every enemy"
+    ],
+    "levels": [
+     [
+      60,
+      3851,
+      544,
+      371
+     ],
+     [
+      80,
+      4928,
+      696,
+      475
+     ]
+    ],
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 0.63,
+     "speedCap": 1.01,
+     "crit": 15,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Hollow Blast Barrage",
+  "passive": "Los Lobos",
+  "checked": true,
+  "sprite": "whitewolf.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 106,
+   "interval": "1.59",
+   "hits": 1,
+   "power": 71,
+   "target": "All enemies",
+   "effects": [
+    "Every 5th hit → +60% ATK to every enemy"
+   ],
+   "levels": [
+    [
+     1,
+     561,
+     79,
+     54
+    ],
+    [
+     60,
+     3209,
+     453,
+     310
+    ]
+   ],
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 0.63,
+    "speedCap": 1.01,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "red-haired-captain",
+  "name": "Red-Haired Captain",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 660,
+  "atk": 66,
+  "speed": 0.76,
+  "traits": [
+   "Wave start enemy -20% damage",
+   "AoE Freeze"
+  ],
+  "awakening": {
+   "name": "Sovereign Emperor",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "special": "Divine Farewell",
+   "passive": "Emperor's Will",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "Wave start → all enemies STUN (1.2s) + WEAKEN (30%, 8s)"
+    ],
+    "levels": [
+     [
+      60,
+      4530,
+      453,
+      310
+     ],
+     [
+      80,
+      5797,
+      580,
+      396
+     ]
+    ],
+    "stats": {
+     "hp": 792,
+     "attack": 79,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "redhairedcaptain.png",
+  "passive": "Conqueror's Haki",
+  "special": "Conqueror's Will",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 79,
+   "target": "All enemies",
+   "effects": [
+    "Wave start → all enemies WEAKEN (20%, 5s)"
+   ],
+   "levels": [
+    [
+     1,
+     660,
+     66,
+     45
+    ],
+    [
+     60,
+     3775,
+     378,
+     258
+    ]
+   ],
+   "stats": {
+    "hp": 660,
+    "attack": 66,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "spiky-martial-artist",
+  "name": "Spiky Martial Artist",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 660,
+  "atk": 66,
+  "speed": 0.76,
+  "traits": [
+   "Survives first lethal hit with +30% Might"
+  ],
+  "awakening": {
+   "name": "Golden Warrior",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "passive": "Golden Reflexes",
+   "special": "Super Turtle Wave",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 116,
+    "target": "All enemies",
+    "effects": [
+     "Dodge +25%",
+     "On dodge → counter for 70% ATK",
+     "First lethal hit each wave → stay at 1 HP, recover 30%, then gain MIGHT (30%, 8s)"
+    ],
+    "levels": [
+     [
+      60,
+      4530,
+      453,
+      310
+     ],
+     [
+      80,
+      5797,
+      580,
+      396
+     ]
+    ],
+    "stats": {
+     "hp": 792,
+     "attack": 79,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 25,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Turtle Wave",
+  "passive": "Stubborn Comeback",
+  "checked": true,
+  "sprite": "spikymartialartist.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 3,
+   "power": 93,
+   "target": "All enemies",
+   "effects": [
+    "First lethal hit each wave → stay at 1 HP, recover 30%, then gain MIGHT (30%, 8s)"
+   ],
+   "levels": [
+    [
+     1,
+     660,
+     66,
+     45
+    ],
+    [
+     60,
+     3775,
+     378,
+     258
+    ]
+   ],
+   "stats": {
+    "hp": 660,
+    "attack": 66,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "sleigh-beggy",
+  "name": "Sleigh Beggy",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Support",
+  "element": "Nature",
+  "hp": 726,
+  "atk": 53,
+  "speed": 0.7,
+  "traits": [
+   "Wave start 10% shield",
+   "Team heal + 25% Might"
+  ],
+  "awakening": {
+   "name": "Dragon's Curse",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "special": "Dragon's Curse",
+   "passive": "Dragon's Curse",
+   "combat": {
+    "role": "Support",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 1,
+    "power": 52,
+    "target": "All enemies",
+    "effects": [
+     "+15% max HP, +20% healing",
+     "Wave start → team shield 18% max HP",
+     "After special → team REGEN (3%, 5s)",
+     "After special → team shield 12% max HP"
+    ],
+    "bonus": "25% Weaken. Team gains 25% Haste. · Team heal 15%",
+    "levels": [
+     [
+      60,
+      4983,
+      362,
+      248
+     ],
+     [
+      80,
+      6377,
+      464,
+      317
+     ]
+    ],
+    "stats": {
+     "hp": 1002,
+     "attack": 63,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "sleighbeggy.png",
+  "passive": "Night's Lover",
+  "special": "Night's Lover",
+  "combat": {
+   "role": "Support",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 51,
+   "target": "All enemies",
+   "effects": [
+    "Wave start → team shield 10% max HP"
+   ],
+   "bonus": "Team gains 25% Might. · Team heal 20%",
+   "onHit": "Heals the lowest-HP teammate",
+   "levels": [
+    [
+     1,
+     726,
+     53,
+     36
+    ],
+    [
+     60,
+     4153,
+     302,
+     206
+    ]
+   ],
+   "stats": {
+    "hp": 726,
+    "attack": 53,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "water-goddess",
+  "name": "Water Goddess",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Support",
+  "element": "Water",
+  "hp": 726,
+  "atk": 53,
+  "speed": 0.7,
+  "traits": [
+   "Team Guard",
+   "Cleanses ailments"
+  ],
+  "awakening": {
+   "name": "Goddess of the Sacred Flood",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "goddessofthesacredflood",
+   "special": "Sacred Create Water",
+   "passive": "Sacred Highness",
+   "combat": {
+    "role": "Support",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 2,
+    "power": 122,
+    "target": "All enemies",
+    "effects": [
+     "Immunity → POISON, SEAL, WEAKEN",
+     "Wave start → team GUARD (15%, 10s) + MIGHT (10%, 10s)",
+     "Wave start → all enemies SLOW (25%, 6s)"
+    ],
+    "bonus": "40% Slow and 25% Weaken. Cleanses the team and grants 30% Guard and 15% Might.",
+    "onHit": "Chance of SLOW · GUARD 10%, MIGHT 6%",
+    "levels": [
+     [
+      60,
+      4983,
+      362,
+      248
+     ],
+     [
+      80,
+      6377,
+      464,
+      317
+     ]
+    ],
+    "stats": {
+     "hp": 871,
+     "attack": 63,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "watergoddess.png",
+  "passive": "Goddess's Blessing",
+  "special": "God Blow and Blessing",
+  "combat": {
+   "role": "Support",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 75,
+   "target": "All enemies",
+   "effects": [
+    "Immunity → POISON",
+    "Wave start → team GUARD (10%, 8s)"
+   ],
+   "bonus": "25% Weaken on the front target. Cleanses the team and grants 20% Guard and 10% Might.",
+   "attack": "Create Water",
+   "onHit": "Chance of SLOW · GUARD 8%",
+   "levels": [
+    [
+     1,
+     726,
+     53,
+     36
+    ],
+    [
+     60,
+     4153,
+     302,
+     206
+    ]
+   ],
+   "stats": {
+    "hp": 726,
+    "attack": 53,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "braided-captain",
+  "name": "Braided Captain",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Healer",
+  "element": "Water",
+  "hp": 594,
+  "atk": 50,
+  "speed": 0.7,
+  "traits": [
+   "+25% healing",
+   "Team Regen"
+  ],
+  "awakening": {
+   "name": "Unbound Captain",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "bankaicaptain",
+   "special": "Final Release: Crimson Moon Ray",
+   "passive": "Unbound: Crimson Tide",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 54,
+    "target": "All enemies",
+    "effects": [
+     "+20% ATK, +30% healing",
+     "On hit → 40% chance of BLEED (8% ATK/s, 4s)",
+     "After special → team REGEN (3%, 5s)",
+     "Special → team cleanse"
+    ],
+    "bonus": "Bleed · Team heal 25%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      4077,
+      340,
+      232
+     ],
+     [
+      80,
+      5218,
+      435,
+      297
+     ]
+    ],
+    "stats": {
+     "hp": 713,
+     "attack": 71,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "braidedcaptain.png",
+  "passive": "Minazuki",
+  "special": "First Release: Moon Ray",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 43,
+   "target": "All enemies",
+   "effects": [
+    "+25% healing",
+    "After special → team REGEN (2%, 4s)"
+   ],
+   "bonus": "Team heal 20%",
+   "attack": "Minazuki",
+   "onHit": "Heal 3%",
+   "levels": [
+    [
+     1,
+     594,
+     50,
+     34
+    ],
+    [
+     60,
+     3398,
+     283,
+     193
+    ]
+   ],
+   "stats": {
+    "hp": 594,
+    "attack": 50,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "hairpin-healer",
+  "name": "Hairpin Healer",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Healer",
+  "element": "Light",
+  "hp": 594,
+  "atk": 50,
+  "speed": 0.7,
+  "traits": [
+   "12% HP shield on every ally at wave start"
+  ],
+  "awakening": {
+   "name": "Rejection Princess",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "special": "Four Petal Rebound Shield",
+   "passive": "Soten Kisshun",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "Wave start → team shield 20% max HP",
+     "First ally lost each wave → revive at 40% HP"
+    ],
+    "bonus": "Team heal 30%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      4077,
+      340,
+      232
+     ],
+     [
+      80,
+      5218,
+      435,
+      297
+     ]
+    ],
+    "stats": {
+     "hp": 713,
+     "attack": 59,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "hairpinhealer",
+  "passive": "Santen Kesshun",
+  "special": "Twin Petal Healing Shield",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 102,
+   "target": "One enemy",
+   "effects": [
+    "Wave start → team shield 12% max HP"
+   ],
+   "bonus": "Team heal 22%",
+   "attack": "Koten Zanshun",
+   "onHit": "Heal 3%",
+   "levels": [
+    [
+     1,
+     594,
+     50,
+     34
+    ],
+    [
+     60,
+     3398,
+     283,
+     193
+    ]
+   ],
+   "stats": {
+    "hp": 594,
+    "attack": 50,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "shield-hero",
+  "name": "Shield Hero",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Tank",
+  "element": "Dark",
+  "hp": 990,
+  "atk": 46,
+  "speed": 0.64,
+  "traits": [
+   "Taunt",
+   "30% DMG Reduct"
+  ],
+  "awakening": {
+   "name": "Wrath Shield Hero",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "wrathshieldhero",
+   "passive": "Shield of Wrath",
+   "special": "Spiked Maiden",
+   "combat": {
+    "role": "Tank",
+    "ratio": 110,
+    "interval": "1.65",
+    "hits": 1,
+    "power": 234,
+    "target": "One enemy",
+    "effects": [
+     "Damage received −35%",
+     "Always targeted first",
+     "When struck → 50% chance to apply BURN (5% ATK/s, 5s)",
+     "After special → team shield 18% max HP"
+    ],
+    "levels": [
+     [
+      60,
+      6795,
+      317,
+      217
+     ],
+     [
+      80,
+      8696,
+      406,
+      277
+     ]
+    ],
+    "stats": {
+     "hp": 1133,
+     "attack": 55,
+     "speed": 0.61,
+     "speedCap": 0.97,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 35,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Sky Guard Shield + Comet Shield",
+  "passive": "Legendary Shield",
+  "checked": true,
+  "sprite": "shieldhero.png",
+  "combat": {
+   "role": "Tank",
+   "ratio": 110,
+   "interval": "1.65",
+   "hits": 1,
+   "power": 47,
+   "target": "All enemies",
+   "effects": [
+    "Damage received −30%",
+    "Always targeted first",
+    "After special → team shield 12% max HP"
+   ],
+   "bonus": "Shields the team.",
+   "levels": [
+    [
+     1,
+     990,
+     46,
+     32
+    ],
+    [
+     60,
+     5663,
+     264,
+     181
+    ]
+   ],
+   "stats": {
+    "hp": 990,
+    "attack": 46,
+    "speed": 0.61,
+    "speedCap": 0.97,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 30,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "lightning-avenger",
+  "name": "Lightning Avenger",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Fighter",
+  "element": "Fire",
+  "hp": 660,
+  "atk": 66,
+  "speed": 0.76,
+  "traits": [
+   "Single-target finisher",
+   "Crit & dodge"
+  ],
+  "corrected": true,
+  "awakening": {
+   "name": "Eternal Eye Avenger",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "passive": "Eternal Mangekyo",
+   "special": "Storm Titan: Thunder Arrow",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "+10% Crit, Dodge +20%",
+     "On hit → 35% chance of BURN (8% ATK/s, 6s)"
+    ],
+    "attack": "Amaterasu",
+    "levels": [
+     [
+      60,
+      4530,
+      453,
+      310
+     ],
+     [
+      80,
+      5797,
+      580,
+      396
+     ]
+    ],
+    "stats": {
+     "hp": 792,
+     "attack": 79,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 15,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 20,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Lightning Chirp",
+  "passive": "Crimson Insight",
+  "checked": true,
+  "sprite": "lightningavenger.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "+10% Crit, Dodge +15%"
+   ],
+   "levels": [
+    [
+     1,
+     660,
+     66,
+     45
+    ],
+    [
+     60,
+     3775,
+     378,
+     258
+    ]
+   ],
+   "stats": {
+    "hp": 660,
+    "attack": 66,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 15,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 15,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "blindfold-sorcerer",
+  "name": "Blindfold Sorcerer",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Ranged",
+  "element": "Light",
+  "hp": 561,
+  "atk": 79,
+  "speed": 0.73,
+  "traits": [
+   "20% dodge",
+   "Single-target nuke"
+  ],
+  "awakening": {
+   "name": "Limitless Sorcerer",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "special": "Void Purple",
+   "passive": "Six Eyes",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 2,
+    "power": 122,
+    "target": "All enemies",
+    "effects": [
+     "+30% energy gain, Dodge +30%"
+    ],
+    "attack": "Infinity",
+    "levels": [
+     [
+      60,
+      3851,
+      544,
+      371
+     ],
+     [
+      80,
+      4928,
+      696,
+      475
+     ]
+    ],
+    "stats": {
+     "hp": 673,
+     "attack": 95,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 33,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 30,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "blindfoldsorcerer",
+  "passive": "Infinity",
+  "special": "Repel: Crimson",
+  "combat": {
+   "role": "DPS",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 1,
+   "power": 195,
+   "target": "One enemy",
+   "effects": [
+    "Dodge +20%"
+   ],
+   "attack": "Lapse: Blue",
+   "levels": [
+    [
+     1,
+     561,
+     79,
+     54
+    ],
+    [
+     60,
+     3209,
+     453,
+     310
+    ]
+   ],
+   "stats": {
+    "hp": 561,
+    "attack": 79,
+    "speed": 0.68,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 20,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "bald-hero",
+  "name": "Bald Hero",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 660,
+  "atk": 66,
+  "speed": 0.76,
+  "traits": [
+   "Executes non-Boss under 20% HP"
+  ],
+  "awakening": {
+   "name": "Serious Hero",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "serioushero.png",
+   "passive": "Serious Mode",
+   "special": "Earnest Punch",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 116,
+    "target": "All enemies",
+    "effects": [
+     "Execute under 35% HP except bosses",
+     "+30% boss & elite damage"
+    ],
+    "levels": [
+     [
+      60,
+      4530,
+      453,
+      310
+     ],
+     [
+      80,
+      5797,
+      580,
+      396
+     ]
+    ],
+    "stats": {
+     "hp": 792,
+     "attack": 79,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Ordinary Punch Barrage",
+  "passive": "One Punch",
+  "checked": true,
+  "sprite": "baldhero",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "Execute under 20% HP except bosses"
+   ],
+   "levels": [
+    [
+     1,
+     660,
+     66,
+     45
+    ],
+    [
+     60,
+     3775,
+     378,
+     258
+    ]
+   ],
+   "stats": {
+    "hp": 660,
+    "attack": 66,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "orange-ninja",
+  "name": "Orange Ninja",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Fighter",
+  "element": "Nature",
+  "hp": 660,
+  "atk": 66,
+  "speed": 0.76,
+  "traits": [
+   "Every hit echoes for +35%"
+  ],
+  "awakening": {
+   "name": "Nine-Tails Sage",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "passive": "Nine-Tails Chakra Mode",
+   "special": "Spiral Wind Shuriken",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 116,
+    "target": "All enemies",
+    "effects": [
+     "Delayed repeat hit → +50%",
+     "Wave start → team shield 10% max HP",
+     "Regen 1% max HP/s"
+    ],
+    "levels": [
+     [
+      60,
+      4530,
+      453,
+      310
+     ],
+     [
+      80,
+      5797,
+      580,
+      396
+     ]
+    ],
+    "stats": {
+     "hp": 792,
+     "attack": 79,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "orangeninja",
+  "passive": "Shadow Clone Jutsu",
+  "special": "Spiral Sphere",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "Delayed repeat hit → +35%"
+   ],
+   "levels": [
+    [
+     1,
+     660,
+     66,
+     45
+    ],
+    [
+     60,
+     3775,
+     378,
+     258
+    ]
+   ],
+   "stats": {
+    "hp": 660,
+    "attack": 66,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "rubber-pirate",
+  "name": "Rubber Pirate",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 660,
+  "atk": 66,
+  "speed": 0.76,
+  "traits": [
+   "20% DMG Reduct",
+   "AoE Skill"
+  ],
+  "awakening": {
+   "name": "Sun God Pirate",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "passive": "Sun God Nika",
+   "special": "Rubber Giant Fist",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "Damage received −25%",
+     "On hit → 20% chance of STUN (1s)",
+     "+4 Energy whenever hit"
+    ],
+    "attack": "Gear 5",
+    "levels": [
+     [
+      60,
+      4530,
+      453,
+      310
+     ],
+     [
+      80,
+      5797,
+      580,
+      396
+     ]
+    ],
+    "stats": {
+     "hp": 792,
+     "attack": 79,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 25,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Rubber Gatling",
+  "passive": "Rubber Body",
+  "checked": true,
+  "sprite": "rubberpirate",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 62,
+   "target": "All enemies",
+   "effects": [
+    "Damage received −20%"
+   ],
+   "attack": "Gum-Gum Pistol",
+   "levels": [
+    [
+     1,
+     660,
+     66,
+     45
+    ],
+    [
+     60,
+     3775,
+     378,
+     258
+    ]
+   ],
+   "stats": {
+    "hp": 660,
+    "attack": 66,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 20,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "true-vampire",
+  "name": "True Vampire",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Fighter",
+  "element": "Dark",
+  "hp": 660,
+  "atk": 66,
+  "speed": 0.84,
+  "traits": [
+   "Lifesteal",
+   "On-hit Bleed"
+  ],
+  "awakening": {
+   "name": "Bloody Valkyrie",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "bloodyvalkyrie.png",
+   "passive": "Spuit Lance",
+   "special": "Einherjar",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 85,
+    "interval": "1.27",
+    "hits": 3,
+    "power": 93,
+    "target": "All enemies",
+    "effects": [
+     "+10% ATK, +10% lifesteal",
+     "On hit → 40% chance of BLEED (8% ATK/s, 4s)",
+     "Below 40% HP: +30% ATK, 5% lifesteal"
+    ],
+    "levels": [
+     [
+      60,
+      4530,
+      453,
+      310
+     ],
+     [
+      80,
+      5797,
+      580,
+      396
+     ]
+    ],
+    "stats": {
+     "hp": 792,
+     "attack": 87,
+     "speed": 0.79,
+     "speedCap": 1.26,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 10,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Purifying Lance",
+  "passive": "Bloodlust",
+  "checked": true,
+  "sprite": "truevampire.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 85,
+   "interval": "1.27",
+   "hits": 2,
+   "power": 66,
+   "target": "All enemies",
+   "effects": [
+    "+6% lifesteal",
+    "On hit → 25% chance of BLEED (8% ATK/s, 4s)"
+   ],
+   "levels": [
+    [
+     1,
+     660,
+     66,
+     45
+    ],
+    [
+     60,
+     3775,
+     378,
+     258
+    ]
+   ],
+   "stats": {
+    "hp": 660,
+    "attack": 66,
+    "speed": 0.79,
+    "speedCap": 1.26,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 6,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "ghost-warlord",
+  "name": "Ghost Warlord",
+  "rarity": "Legendary",
+  "stars": 5,
+  "role": "Tank",
+  "element": "Dark",
+  "hp": 990,
+  "atk": 46,
+  "speed": 0.64,
+  "traits": [
+   "20% DMG Reduct",
+   "Reflects 10%"
+  ],
+  "awakening": {
+   "name": "Six Paths Warlord",
+   "stars": 6,
+   "cost": "10,000 Gems",
+   "sprite": "sixpathswarlord.png",
+   "passive": "Rinnegan: Six Paths",
+   "special": "Falling Heaven Meteor",
+   "combat": {
+    "role": "Tank",
+    "ratio": 110,
+    "interval": "1.65",
+    "hits": 2,
+    "power": 138,
+    "target": "All enemies",
+    "effects": [
+     "Damage received −30%",
+     "Reflect 25% incoming damage",
+     "Wave start → all enemies WEAKEN (25%, 6s)"
+    ],
+    "attack": "Truth-seeking balls",
+    "levels": [
+     [
+      60,
+      6795,
+      317,
+      217
+     ],
+     [
+      80,
+      8696,
+      406,
+      277
+     ]
+    ],
+    "stats": {
+     "speed": 0.61,
+     "speedCap": 0.97,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 30,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Grand Blaze Wave",
+  "passive": "Susanoo Armor",
+  "checked": true,
+  "sprite": "ghostwarlord",
+  "combat": {
+   "role": "Tank",
+   "ratio": 110,
+   "interval": "1.65",
+   "hits": 1,
+   "power": 110,
+   "target": "All enemies",
+   "effects": [
+    "Damage received −20%",
+    "Reflect 10% incoming damage"
+   ],
+   "levels": [
+    [
+     1,
+     990,
+     46,
+     32
+    ],
+    [
+     60,
+     5663,
+     264,
+     181
+    ]
+   ],
+   "stats": {
+    "speed": 0.61,
+    "speedCap": 0.97,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 20,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "cleaver-doctor",
+  "name": "Cleaver Doctor",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Healer",
+  "element": "Nature",
+  "hp": 518,
+  "atk": 44,
+  "speed": 0.7,
+  "traits": [
+   "Emergency 30% heal for allies under 25% HP"
+  ],
+  "awakening": {
+   "name": "No-Death Doctor",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Deathbed Medicine",
+   "special": "Deathbed Surgery",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "Once per ally per wave → under 30% HP, heal 50% and get MIGHT (20%, 6s)"
+    ],
+    "bonus": "Team heal 25%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3552,
+      299,
+      204
+     ],
+     [
+      80,
+      4546,
+      382,
+      261
+     ]
+    ],
+    "stats": {
+     "hp": 621,
+     "attack": 52,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "You Shall Not Fall",
+  "passive": "Thou Shalt Not Die",
+  "checked": true,
+  "sprite": "cleaverdoctor.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 102,
+   "target": "One enemy",
+   "effects": [
+    "Once per ally per wave → under 25% HP, heal 30%"
+   ],
+   "bonus": "Team heal 18%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     518,
+     44,
+     30
+    ],
+    [
+     60,
+     2960,
+     249,
+     170
+    ]
+   ],
+   "stats": {
+    "hp": 518,
+    "attack": 44,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "seal-mage",
+  "name": "Seal Mage",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Healer",
+  "element": "Light",
+  "hp": 518,
+  "atk": 44,
+  "speed": 0.7,
+  "traits": [
+   "Team heal that also Seals enemies"
+  ],
+  "awakening": {
+   "name": "Anti-Bird Seal Mage",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Eternal Prison",
+   "special": "Sealing Magic: Eternal Prison",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 54,
+    "target": "All enemies",
+    "effects": [
+     "+15% healing",
+     "On hit → 50% chance of SEAL (4s)",
+     "On hit → 15% chance of STUN (1s)"
+    ],
+    "bonus": "Stun · Team heal 22%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3552,
+      299,
+      204
+     ],
+     [
+      80,
+      4546,
+      382,
+      261
+     ]
+    ],
+    "stats": {
+     "hp": 621,
+     "attack": 52,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Sealing Magic",
+  "passive": "Sealing Magic",
+  "checked": true,
+  "sprite": "sealmage.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 43,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 25% chance of SEAL (3s)"
+   ],
+   "bonus": "Seal · Team heal 18%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     518,
+     44,
+     30
+    ],
+    [
+     60,
+     2960,
+     249,
+     170
+    ]
+   ],
+   "stats": {
+    "hp": 518,
+    "attack": 44,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "sky-dragon-slayer",
+  "name": "Sky Dragon Slayer",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Healer",
+  "element": "Nature",
+  "hp": 518,
+  "atk": 44,
+  "speed": 0.7,
+  "traits": [
+   "Team heal + 25% Haste"
+  ],
+  "awakening": {
+   "name": "Dragon Force Slayer",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Dragon Force: Arms + Armor",
+   "special": "Breaking Light: Heaven Drill",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 108,
+    "target": "One enemy",
+    "effects": [
+     "After special → team HASTE (30%, 6s) + MIGHT (20%, 6s) + GUARD (20%, 6s)"
+    ],
+    "bonus": "Team heal 22%",
+    "attack": "Sky Dragon's Crushing Fang",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3552,
+      299,
+      204
+     ],
+     [
+      80,
+      4546,
+      382,
+      261
+     ]
+    ],
+    "stats": {
+     "hp": 621,
+     "attack": 52,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Sky Wyrm's Howl",
+  "passive": "Vernier",
+  "checked": true,
+  "sprite": "skydragonslayer.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 43,
+   "target": "All enemies",
+   "effects": [
+    "After special → team HASTE (25%, 5s)"
+   ],
+   "bonus": "Team heal 15%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     518,
+     44,
+     30
+    ],
+    [
+     60,
+     2960,
+     249,
+     170
+    ]
+   ],
+   "stats": {
+    "hp": 518,
+    "attack": 44,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "surgeon-pirate",
+  "name": "Surgeon Pirate",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Healer",
+  "element": "Dark",
+  "hp": 518,
+  "atk": 44,
+  "speed": 0.7,
+  "traits": [
+   "Team cleanse + heal Skill"
+  ],
+  "awakening": {
+   "name": "Room Surgeon",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Gamma Knife",
+   "special": "Deep Field: Piercing Will",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 1,
+    "power": 127,
+    "target": "One enemy",
+    "effects": [
+     "After special → all enemies ARMOR BREAK (30%, 6s)",
+     "Special → team cleanse"
+    ],
+    "bonus": "Team heal 22%",
+    "attack": "Counter Shock",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3552,
+      299,
+      204
+     ],
+     [
+      80,
+      4546,
+      382,
+      261
+     ]
+    ],
+    "stats": {
+     "hp": 621,
+     "attack": 52,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Operating Field: Scramble",
+  "passive": "Room: Shambles",
+  "checked": true,
+  "sprite": "surgeonpirate.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 51,
+   "target": "All enemies",
+   "effects": [
+    "Special → team cleanse"
+   ],
+   "bonus": "Team heal 15%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     518,
+     44,
+     30
+    ],
+    [
+     60,
+     2960,
+     249,
+     170
+    ]
+   ],
+   "stats": {
+    "hp": 518,
+    "attack": 44,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "orange-reaper",
+  "name": "Orange Reaper",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Fighter",
+  "element": "Dark",
+  "hp": 575,
+  "atk": 58,
+  "speed": 0.87,
+  "traits": [
+   "+15% ATK SPD",
+   "AoE Skill"
+  ],
+  "corrected": true,
+  "awakening": {
+   "name": "Hollow Reaper",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "special": "Hollow Blast + Black Moon Fang",
+   "passive": "Hollowification",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 116,
+    "target": "All enemies",
+    "effects": [
+     "+15% ATK speed",
+     "Below 40% HP: +40% ATK, 5% lifesteal"
+    ],
+    "levels": [
+     [
+      60,
+      3947,
+      398,
+      272
+     ],
+     [
+      80,
+      5051,
+      509,
+      348
+     ]
+    ],
+    "stats": {
+     "hp": 690,
+     "attack": 70,
+     "speed": 0.82,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "orangereaper.png",
+  "passive": "Bankai: Tensa Zangetsu",
+  "special": "Moon Fang Slash",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 93,
+   "target": "All enemies",
+   "effects": [
+    "+15% ATK speed"
+   ],
+   "levels": [
+    [
+     1,
+     575,
+     58,
+     40
+    ],
+    [
+     60,
+     3289,
+     332,
+     227
+    ]
+   ],
+   "stats": {
+    "hp": 575,
+    "attack": 53,
+    "speed": 0.62,
+    "speedCap": 0.98,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "azure-archer",
+  "name": "Azure Archer",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Light",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.73,
+  "traits": [
+   "+20% energy gain",
+   "AoE Skill"
+  ],
+  "awakening": {
+   "name": "Seraph Archer",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Vollstandig",
+   "special": "Pentagram Burst",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 3,
+    "power": 122,
+    "target": "All enemies",
+    "effects": [
+     "+35% energy gain, +20% special damage"
+    ],
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "hp": 537,
+     "attack": 84,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 34,
+     "energyCap": 40,
+     "specialMultiplier": 1.2,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Rain of Light",
+  "passive": "Reishi Absorption",
+  "checked": true,
+  "sprite": "azurearcher.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 1,
+   "power": 97,
+   "target": "All enemies",
+   "effects": [
+    "+20% energy gain"
+   ],
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "hp": 439,
+    "attack": 70,
+    "speed": 0.68,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 30,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "clay-bomber",
+  "name": "Clay Bomber",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Nature",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.52,
+  "traits": [
+   "Splash basic hits",
+   "Explodes on defeat"
+  ],
+  "awakening": {
+   "name": "Clay Dragon Bomber",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "C0: Ultimate Art",
+   "special": "Grade 2: Clay Dragon",
+   "combat": {
+    "role": "DPS",
+    "ratio": 135,
+    "interval": "2.03",
+    "hits": 2,
+    "power": 169,
+    "target": "All enemies",
+    "effects": [
+     "Second target → 35% damage",
+     "On death → all enemies take 350% ATK + BURN (5% ATK/s, 5s)"
+    ],
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "hp": 537,
+     "attack": 84,
+     "speed": 0.49,
+     "speedCap": 0.79,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Grade 3: Giant Clay Bomb",
+  "passive": "Art Is an Explosion",
+  "checked": true,
+  "sprite": "claybomber.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 135,
+   "interval": "2.03",
+   "hits": 1,
+   "power": 135,
+   "target": "All enemies",
+   "effects": [
+    "Second target → 20% damage",
+    "On death → all enemies take 200% ATK"
+   ],
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "hp": 439,
+    "attack": 70,
+    "speed": 0.49,
+    "speedCap": 0.79,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "crow-ninja",
+  "name": "Crow Ninja",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Dark",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.73,
+  "traits": [
+   "15% on-hit Stun",
+   "AoE Skill"
+  ],
+  "awakening": {
+   "name": "Crimson Eye Ninja",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Amaterasu + Yata Mirror",
+   "special": "Storm Titan: Sealing Blade",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 2,
+    "power": 244,
+    "target": "One enemy",
+    "effects": [
+     "Damage received −15%",
+     "On hit → 20% chance of STUN (1.5s)",
+     "On hit → 50% chance of BURN (8% ATK/s, 5s)"
+    ],
+    "attack": "Amaterasu",
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "hp": 537,
+     "attack": 84,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 15,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Flame Style: Giant Fireball",
+  "passive": "Tsukuyomi",
+  "checked": true,
+  "sprite": "crowninja.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 2,
+   "power": 97,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 15% chance of STUN (1.5s)"
+   ],
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "hp": 439,
+    "attack": 70,
+    "speed": 0.68,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "flame-pirate",
+  "name": "Flame Pirate",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Fire",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.73,
+  "traits": [
+   "15% dodge",
+   "On-hit Burn"
+  ],
+  "awakening": {
+   "name": "Flame Emperor Pirate",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Flame Emperor",
+   "special": "Great Blaze: Emperor Sun",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 1,
+    "power": 122,
+    "target": "All enemies",
+    "effects": [
+     "Dodge +20%",
+     "On hit → 50% chance of BURN (7% ATK/s, 5s)"
+    ],
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "hp": 537,
+     "attack": 84,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 20,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Flame Bullets",
+  "passive": "Logia: Flame Body",
+  "checked": true,
+  "sprite": "flamepirate.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 1,
+   "power": 65,
+   "target": "All enemies",
+   "effects": [
+    "Dodge +15%",
+    "On hit → 20% chance of BURN (5% ATK/s, 5s)"
+   ],
+   "attack": "Fire Fist",
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "hp": 439,
+    "attack": 70,
+    "speed": 0.68,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 15,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "frost-maiden",
+  "name": "Frost Maiden",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Water",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.76,
+  "traits": [
+   "AoE Freeze",
+   "On-hit Slow"
+  ],
+  "awakening": {
+   "name": "Crystal Queen",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Eternal Frost",
+   "special": "Eternal Frost",
+   "combat": {
+    "role": "DPS",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 99,
+    "target": "All enemies",
+    "effects": [
+     "On attack → SLOW (40%, 4s)",
+     "On hit → 12% chance of FREEZE (1.2s)"
+    ],
+    "bonus": "Freeze",
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "hp": 537,
+     "attack": 84,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Spirit Icicle Storm",
+  "passive": "Puck's Chill",
+  "checked": true,
+  "sprite": "frostmaiden.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 79,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 30% chance of SLOW (40%, 4s)"
+   ],
+   "bonus": "Freeze",
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "hp": 439,
+    "attack": 70,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "proud-prince",
+  "name": "Proud Prince",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Dark",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.73,
+  "traits": [
+   "+20% vs Boss/Elite"
+  ],
+  "awakening": {
+   "name": "Golden Prince",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Golden Pride",
+   "special": "Last Flash",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 2,
+    "power": 122,
+    "target": "All enemies",
+    "effects": [
+     "+20% boss & elite damage",
+     "When struck → +4% ATK (cap +40%, per wave)"
+    ],
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "speed": 0.65,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Royal Violet Beam",
+  "passive": "Stubborn Pride",
+  "checked": true,
+  "sprite": "proudprince.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 2,
+   "power": 97,
+   "target": "All enemies",
+   "effects": [
+    "+20% boss & elite damage"
+   ],
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "speed": 0.65,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "spirit-finger",
+  "name": "Spirit Finger",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Dark",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.7,
+  "traits": [
+   "Every 5th hit +120% ATK"
+  ],
+  "awakening": {
+   "name": "Demon Spirit",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Demon Awakening",
+   "special": "Demon Spirit Blast",
+   "combat": {
+    "role": "DPS",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 1,
+    "power": 254,
+    "target": "One enemy",
+    "effects": [
+     "Every 4th hit → +180% ATK",
+     "Below 50% HP: +30% ATK"
+    ],
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "hp": 537,
+     "attack": 84,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Spirit Scatter Shot",
+  "passive": "Spirit Gun",
+  "checked": true,
+  "sprite": "spiritfinger.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 102,
+   "target": "All enemies",
+   "effects": [
+    "Every 5th hit → +120% ATK"
+   ],
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "hp": 439,
+    "attack": 70,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "teal-sniper",
+  "name": "Teal Sniper",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Light",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.44,
+  "traits": [
+   "20% crit",
+   "AoE pierce Skill"
+  ],
+  "awakening": {
+   "name": "Golden Valkyrie",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Sun Goddess's Aim",
+   "special": "Solar Annihilation",
+   "combat": {
+    "role": "DPS",
+    "ratio": 127,
+    "interval": "1.91",
+    "hits": 1,
+    "power": 159,
+    "target": "All enemies",
+    "effects": [
+     "+20% Crit, +40% Crit DMG"
+    ],
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "hp": 537,
+     "attack": 84,
+     "speed": 0.52,
+     "speedCap": 0.84,
+     "crit": 25,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Bullet Line Pierce",
+  "passive": "Bullet Line",
+  "checked": true,
+  "sprite": "tealsniper.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 161,
+   "interval": "2.41",
+   "hits": 1,
+   "power": 161,
+   "target": "All enemies",
+   "effects": [
+    "+15% Crit"
+   ],
+   "attack": "Anti-materiel rifle",
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "hp": 439,
+    "attack": 70,
+    "speed": 0.41,
+    "speedCap": 0.66,
+    "crit": 20,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "masked-ninja",
+  "name": "Masked Ninja",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 575,
+  "atk": 58,
+  "speed": 0.76,
+  "traits": [
+   "Gains energy when enemies cast"
+  ],
+  "awakening": {
+   "name": "Lightning Blade Ninja",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Kamui",
+   "special": "Dimension Warp",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "Dodge +20%",
+     "+40 Energy whenever an enemy uses a special"
+    ],
+    "levels": [
+     [
+      60,
+      3947,
+      398,
+      272
+     ],
+     [
+      80,
+      5051,
+      509,
+      348
+     ]
+    ],
+    "stats": {
+     "hp": 690,
+     "attack": 70,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Thunder Edge",
+  "passive": "Copy Ninja",
+  "checked": true,
+  "sprite": "maskedninja.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "+25 Energy whenever an enemy uses a special"
+   ],
+   "levels": [
+    [
+     1,
+     575,
+     58,
+     40
+    ],
+    [
+     60,
+     3289,
+     332,
+     227
+    ]
+   ],
+   "stats": {
+    "hp": 575,
+    "attack": 53,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "scout-captain",
+  "name": "Scout Captain",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Fighter",
+  "element": "Nature",
+  "hp": 575,
+  "atk": 58,
+  "speed": 0.76,
+  "traits": [
+   "25% base crit",
+   "AoE Skill"
+  ],
+  "awakening": {
+   "name": "Humanity's Blade",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Thunder Spear Ace",
+   "special": "Strongest Soldier",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "+30% Crit",
+     "On crit → BLEED (8% ATK/s, 4s)"
+    ],
+    "attack": "Thunder Spear",
+    "levels": [
+     [
+      60,
+      3947,
+      398,
+      272
+     ],
+     [
+      80,
+      5051,
+      509,
+      348
+     ]
+    ],
+    "stats": {
+     "hp": 690,
+     "attack": 70,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 35,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Captain's Whirlwind",
+  "passive": "Humanity's Strongest",
+  "checked": true,
+  "sprite": "scoutcaptain",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 62,
+   "target": "All enemies",
+   "effects": [
+    "+20% Crit"
+   ],
+   "levels": [
+    [
+     1,
+     575,
+     58,
+     40
+    ],
+    [
+     60,
+     3289,
+     332,
+     227
+    ]
+   ],
+   "stats": {
+    "hp": 575,
+    "attack": 53,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 25,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "silver-assassin",
+  "name": "Silver Assassin",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 575,
+  "atk": 58,
+  "speed": 0.76,
+  "traits": [
+   "On-hit Stun chance"
+  ],
+  "awakening": {
+   "name": "Godspeed Assassin",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Godspeed",
+   "special": "Lightning Speed: Thunder Lance",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 78,
+    "target": "All enemies",
+    "effects": [
+     "+25% ATK speed",
+     "On hit → 30% chance of STUN (1s)"
+    ],
+    "attack": "Godspeed",
+    "levels": [
+     [
+      60,
+      3947,
+      398,
+      272
+     ],
+     [
+      80,
+      5051,
+      509,
+      348
+     ]
+    ],
+    "stats": {
+     "hp": 690,
+     "attack": 70,
+     "speed": 0.89,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Thunder Palm",
+  "passive": "Lightning Palm",
+  "checked": true,
+  "sprite": "silverassassin.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "On hit → 20% chance of STUN (0.8s)"
+   ],
+   "attack": "Rhythm Echo",
+   "levels": [
+    [
+     1,
+     575,
+     58,
+     40
+    ],
+    [
+     60,
+     3289,
+     332,
+     227
+    ]
+   ],
+   "stats": {
+    "hp": 575,
+    "attack": 53,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "three-sword-swordsman",
+  "name": "Three-Sword Swordsman",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Fighter",
+  "element": "Dark",
+  "hp": 575,
+  "atk": 58,
+  "speed": 0.76,
+  "traits": [
+   "Every 3rd hit +50% and Bleed"
+  ],
+  "awakening": {
+   "name": "Asura Swordsman",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Asura",
+   "special": "Nine Blade Demon",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "+10% Crit",
+     "Every 3rd hit → +120% ATK and inflicts BLEED (10% ATK/s, 4s)"
+    ],
+    "attack": "Pound Cannon",
+    "levels": [
+     [
+      60,
+      3947,
+      398,
+      272
+     ],
+     [
+      80,
+      5051,
+      509,
+      348
+     ]
+    ],
+    "stats": {
+     "hp": 690,
+     "attack": 70,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 15,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Three Sword Cyclone",
+  "passive": "Three-Sword Style",
+  "checked": true,
+  "sprite": "threeswordswordsman.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "Every 3rd hit → +50% ATK and inflicts BLEED (8% ATK/s, 4s)"
+   ],
+   "attack": "Oni Giri",
+   "levels": [
+    [
+     1,
+     575,
+     58,
+     40
+    ],
+    [
+     60,
+     3289,
+     332,
+     227
+    ]
+   ],
+   "stats": {
+    "hp": 575,
+    "attack": 53,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "cherry-blossom-medic",
+  "name": "Cherry Blossom Medic",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Healer",
+  "element": "Nature",
+  "hp": 518,
+  "atk": 44,
+  "speed": 0.7,
+  "traits": [
+   "+20% healing",
+   "Heals on normals"
+  ],
+  "awakening": {
+   "name": "Hundred Healings Medic",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Hundred Healings",
+   "special": "Hundred Strength Mark",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "+30% healing",
+     "First lethal hit each wave → stay at 1 HP, recover 50%"
+    ],
+    "bonus": "Team heal 25%",
+    "attack": "Strength of a Hundred",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3552,
+      299,
+      204
+     ],
+     [
+      80,
+      4546,
+      382,
+      261
+     ]
+    ],
+    "stats": {
+     "hp": 621,
+     "attack": 52,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Blossom Smash",
+  "passive": "Medical Ninjutsu",
+  "checked": true,
+  "sprite": "cherryblossommedic.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 51,
+   "target": "All enemies",
+   "effects": [
+    "+20% healing"
+   ],
+   "bonus": "Team heal 15%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     518,
+     44,
+     30
+    ],
+    [
+     60,
+     2960,
+     249,
+     170
+    ]
+   ],
+   "stats": {
+    "hp": 518,
+    "attack": 44,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "diamond-pompadour",
+  "name": "Diamond Pompadour",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Healer",
+  "element": "Light",
+  "hp": 518,
+  "atk": 44,
+  "speed": 0.7,
+  "traits": [
+   "+20% healing",
+   "Cannot heal himself"
+  ],
+  "awakening": {
+   "name": "Crazy Diamond",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Restoration Homing",
+   "special": "ORYAAAAA!",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 127,
+    "target": "One enemy",
+    "effects": [
+     "+25% healing",
+     "On hit → 30% chance of BLEED (8% ATK/s, 4s)",
+     "Healing cleanses debuffs",
+     "No self-healing"
+    ],
+    "bonus": "Team heal 26%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3552,
+      299,
+      204
+     ],
+     [
+      80,
+      4546,
+      382,
+      261
+     ]
+    ],
+    "stats": {
+     "hp": 621,
+     "attack": 52,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Shining Diamond: Mend",
+  "passive": "Crazy Diamond",
+  "checked": true,
+  "sprite": "diamondpompadour.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 34,
+   "target": "All enemies",
+   "effects": [
+    "+20% healing",
+    "No self-healing"
+   ],
+   "bonus": "Team heal 20%",
+   "attack": "Crazy Diamond",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     518,
+     44,
+     30
+    ],
+    [
+     60,
+     2960,
+     249,
+     170
+    ]
+   ],
+   "stats": {
+    "hp": 518,
+    "attack": 44,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "gem-hunter-master",
+  "name": "Gem Hunter Master",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Healer",
+  "element": "Nature",
+  "hp": 518,
+  "atk": 44,
+  "speed": 0.7,
+  "traits": [
+   "Team heal + Regen"
+  ],
+  "awakening": {
+   "name": "True Form Master",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "True Form",
+   "special": "True Form Rush",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 1,
+    "power": 108,
+    "target": "One enemy",
+    "effects": [
+     "+25% ATK",
+     "On hit → 20% chance of STUN (1s)",
+     "After special → team REGEN (3%, 5s)"
+    ],
+    "bonus": "Team heal 25%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3552,
+      299,
+      204
+     ],
+     [
+      80,
+      4546,
+      382,
+      261
+     ]
+    ],
+    "stats": {
+     "hp": 621,
+     "attack": 65,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Miracle Spa",
+  "passive": "Magical Esthetician",
+  "checked": true,
+  "sprite": "gemhuntermaster.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 86,
+   "target": "One enemy",
+   "effects": [
+    "After special → team REGEN (2%, 4s)"
+   ],
+   "bonus": "Team heal 18%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     518,
+     44,
+     30
+    ],
+    [
+     60,
+     2960,
+     249,
+     170
+    ]
+   ],
+   "stats": {
+    "hp": 518,
+    "attack": 44,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "reindeer-doctor",
+  "name": "Reindeer Doctor",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Healer",
+  "element": "Nature",
+  "hp": 518,
+  "atk": 44,
+  "speed": 0.7,
+  "traits": [
+   "On-hit Armor Break chance"
+  ],
+  "awakening": {
+   "name": "Monster Point Doctor",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Monster Point",
+   "special": "Hoof Print Cross",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "Team → +8% Crit",
+     "On attack → ARMOR BREAK (25%, 5s)"
+    ],
+    "bonus": "Team heal 22%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3552,
+      299,
+      204
+     ],
+     [
+      80,
+      4546,
+      382,
+      261
+     ]
+    ],
+    "stats": {
+     "hp": 621,
+     "attack": 52,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Power Pill: Scan",
+  "passive": "Scope Point",
+  "checked": true,
+  "sprite": "reindeerdoctor.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 102,
+   "target": "One enemy",
+   "effects": [
+    "On hit → 30% chance of ARMOR BREAK (20%, 5s)"
+   ],
+   "bonus": "Team heal 15%",
+   "attack": "Heavy Point",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     518,
+     44,
+     30
+    ],
+    [
+     60,
+     2960,
+     249,
+     170
+    ]
+   ],
+   "stats": {
+    "hp": 518,
+    "attack": 44,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "crusader-knight",
+  "name": "Crusader Knight",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Tank",
+  "element": "Light",
+  "hp": 992,
+  "atk": 41,
+  "speed": 0.64,
+  "traits": [
+   "Taunt after Skill",
+   "ATK ramps when hit"
+  ],
+  "awakening": {
+   "name": "Unbreakable Crusader",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Unbreakable",
+   "special": "Bring It On!",
+   "combat": {
+    "role": "Tank",
+    "ratio": 110,
+    "interval": "1.65",
+    "hits": 1,
+    "power": 69,
+    "target": "All enemies",
+    "effects": [
+     "+25% max HP, Damage received −30%",
+     "When struck → +4% ATK (cap +60%, per wave)",
+     "Basic miss rate 25%",
+     "Always targeted first",
+     "First lethal hit each wave → stay at 1 HP, recover 30%"
+    ],
+    "bonus": "Team heal 12%",
+    "levels": [
+     [
+      60,
+      5920,
+      279,
+      190
+     ],
+     [
+      80,
+      7576,
+      357,
+      244
+     ]
+    ],
+    "stats": {
+     "hp": 1294,
+     "attack": 49,
+     "speed": 0.61,
+     "speedCap": 0.97,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 30,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "alternateHp": 863,
+  "special": "Decoy!",
+  "passive": "Crusader's Resolve",
+  "checked": true,
+  "sprite": "crusaderknight.png",
+  "combat": {
+   "role": "Tank",
+   "ratio": 110,
+   "interval": "1.65",
+   "hits": 1,
+   "power": 110,
+   "target": "All enemies",
+   "effects": [
+    "+15% max HP, Damage received −20%",
+    "When struck → +3% ATK (cap +45%, per wave)",
+    "Basic miss rate 35%",
+    "After special → gets TAUNT (5s)"
+   ],
+   "bonus": "Taunt",
+   "levels": [
+    [
+     1,
+     863,
+     41,
+     28
+    ],
+    [
+     60,
+     4934,
+     232,
+     159
+    ]
+   ],
+   "stats": {
+    "hp": 992,
+    "attack": 41,
+    "speed": 0.61,
+    "speedCap": 0.97,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 20,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "scout-rebel",
+  "name": "Scout Rebel",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Tank",
+  "element": "Nature",
+  "hp": 863,
+  "atk": 41,
+  "speed": 0.64,
+  "traits": [
+   "Regenerates below half HP"
+  ],
+  "awakening": {
+   "name": "Rage Titan",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "The Coordinate",
+   "special": "The Great March",
+   "combat": {
+    "role": "Tank",
+    "ratio": 110,
+    "interval": "1.65",
+    "hits": 1,
+    "power": 138,
+    "target": "All enemies",
+    "effects": [
+     "Team → +8% ATK",
+     "Below 60% HP: regenerates 2.5% max HP/s"
+    ],
+    "levels": [
+     [
+      60,
+      5920,
+      279,
+      190
+     ],
+     [
+      80,
+      7576,
+      357,
+      244
+     ]
+    ],
+    "stats": {
+     "hp": 1035,
+     "attack": 49,
+     "speed": 0.61,
+     "speedCap": 0.97,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Giant Shift",
+  "passive": "Titan Regeneration",
+  "checked": true,
+  "sprite": "scoutrebel.png",
+  "combat": {
+   "role": "Tank",
+   "ratio": 110,
+   "interval": "1.65",
+   "hits": 2,
+   "power": 110,
+   "target": "All enemies",
+   "effects": [
+    "Below 50% HP: regenerates 1.5% max HP/s"
+   ],
+   "levels": [
+    [
+     1,
+     863,
+     41,
+     28
+    ],
+    [
+     60,
+     4934,
+     232,
+     159
+    ]
+   ],
+   "stats": {
+    "hp": 863,
+    "attack": 41,
+    "speed": 0.61,
+    "speedCap": 0.97,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "rocket-punk",
+  "name": "Rocket Punk",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Ranged",
+  "element": "Water",
+  "hp": 489,
+  "atk": 70,
+  "speed": 0.56,
+  "traits": [
+   "Haste after kills",
+   "Slow base speed"
+  ],
+  "awakening": {
+   "name": "Mega Rocket Punk",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "Super Mega Excited!",
+   "special": "Super Mega Rocket",
+   "combat": {
+    "role": "DPS",
+    "ratio": 127,
+    "interval": "1.91",
+    "hits": 1,
+    "power": 159,
+    "target": "All enemies",
+    "effects": [
+     "On kill → HASTE (50%, 6s) + MIGHT (20%, 6s)"
+    ],
+    "levels": [
+     [
+      60,
+      3355,
+      478,
+      326
+     ],
+     [
+      80,
+      4293,
+      611,
+      418
+     ]
+    ],
+    "stats": {
+     "hp": 537,
+     "attack": 84,
+     "speed": 0.52,
+     "speedCap": 0.84,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Chomper Party",
+  "passive": "Get Excited!",
+  "checked": true,
+  "sprite": "rocketpunk.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 127,
+   "interval": "1.91",
+   "hits": 1,
+   "power": 113,
+   "target": "All enemies",
+   "effects": [
+    "On kill → HASTE (30%, 4s)"
+   ],
+   "levels": [
+    [
+     1,
+     489,
+     70,
+     48
+    ],
+    [
+     60,
+     2796,
+     398,
+     272
+    ]
+   ],
+   "stats": {
+    "hp": 439,
+    "attack": 70,
+    "speed": 0.52,
+    "speedCap": 0.84,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "flame-pillar",
+  "name": "Flame Pillar",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Fighter",
+  "element": "Fire",
+  "hp": 575,
+  "atk": 58,
+  "speed": 0.76,
+  "traits": [
+   "+30% ATK below half HP"
+  ],
+  "awakening": {
+   "name": "Purgatory Flame",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "special": "Ninth Stance: Purgatory Blaze",
+   "passive": "Purgatory",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "Below 50% HP: +50% ATK",
+     "First lethal hit each wave → stay at 1 HP, recover 20%"
+    ],
+    "attack": "Second Form",
+    "levels": [
+     [
+      60,
+      3947,
+      398,
+      272
+     ],
+     [
+      80,
+      5051,
+      509,
+      348
+     ]
+    ],
+    "stats": {
+     "hp": 690,
+     "attack": 70,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "flamepillar.png",
+  "passive": "Set Your Heart Ablaze",
+  "special": "Fifth Stance: Blaze Tiger",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 74,
+   "target": "All enemies",
+   "effects": [
+    "Below 50% HP: +30% ATK"
+   ],
+   "attack": "Flame Breathing, First Form",
+   "levels": [
+    [
+     1,
+     575,
+     58,
+     40
+    ],
+    [
+     60,
+     3289,
+     332,
+     227
+    ]
+   ],
+   "stats": {
+    "hp": 575,
+    "attack": 53,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "goblin-hunter",
+  "name": "Goblin Hunter",
+  "rarity": "Epic",
+  "stars": 4,
+  "role": "Fighter",
+  "element": "Water",
+  "hp": 575,
+  "atk": 58,
+  "speed": 0.76,
+  "traits": [
+   "Strong first hit",
+   "Bleed Skill"
+  ],
+  "awakening": {
+   "name": "Merciless Goblin Hunter",
+   "stars": 5,
+   "cost": "5,000 Gems",
+   "passive": "No Goblin Left Alive",
+   "special": "Gate Scroll Flood",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 3,
+    "power": 116,
+    "target": "All enemies",
+    "effects": [
+     "Damage received −15%",
+     "On hit → 30% chance of BLEED (8% ATK/s, 4s)",
+     "Execute under 12% HP except bosses",
+     "Opening hit each wave → +120% damage"
+    ],
+    "bonus": "Slow",
+    "levels": [
+     [
+      60,
+      3947,
+      398,
+      272
+     ],
+     [
+      80,
+      5051,
+      509,
+      348
+     ]
+    ],
+    "stats": {
+     "hp": 690,
+     "attack": 70,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 15,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Goblin Hunter's Ambush",
+  "passive": "Prepared for Anything",
+  "checked": true,
+  "sprite": "goblinhunter.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "Damage received −10%",
+    "Opening hit each wave → +80% damage"
+   ],
+   "bonus": "Bleed",
+   "levels": [
+    [
+     1,
+     575,
+     58,
+     40
+    ],
+    [
+     60,
+     3289,
+     332,
+     227
+    ]
+   ],
+   "stats": {
+    "hp": 575,
+    "attack": 55,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 10,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "tide-witch",
+  "name": "Tide Witch",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Ranged",
+  "element": "Water",
+  "hp": 425,
+  "atk": 60,
+  "speed": 0.73,
+  "traits": [
+   "Team heal + AoE damage"
+  ],
+  "awakening": {
+   "name": "Dragon Tide Witch",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Water Dragon Body",
+   "special": "Water Dragon",
+   "combat": {
+    "role": "DPS",
+    "ratio": 97,
+    "interval": "1.46",
+    "hits": 2,
+    "power": 61,
+    "target": "All enemies",
+    "effects": [
+     "Dodge +25%",
+     "Regen 1% max HP/s"
+    ],
+    "bonus": "Team heal 20%",
+    "levels": [
+     [
+      60,
+      2917,
+      412,
+      281
+     ],
+     [
+      80,
+      3733,
+      527,
+      360
+     ]
+    ],
+    "stats": {
+     "hp": 510,
+     "attack": 72,
+     "speed": 0.68,
+     "speedCap": 1.1,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 0.25,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 25,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Tidal Wave",
+  "passive": "Water Body",
+  "checked": true,
+  "sprite": "tidewitch.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 97,
+   "interval": "1.46",
+   "hits": 1,
+   "power": 49,
+   "target": "All enemies",
+   "effects": [
+    "Dodge +15%"
+   ],
+   "bonus": "Team heal 12%",
+   "levels": [
+    [
+     1,
+     425,
+     60,
+     41
+    ],
+    [
+     60,
+     2431,
+     343,
+     235
+    ]
+   ],
+   "stats": {
+    "hp": 425,
+    "attack": 60,
+    "speed": 0.68,
+    "speedCap": 1.1,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 0.15,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 15,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "butterfly-swordswoman",
+  "name": "Butterfly Swordswoman",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Healer",
+  "element": "Nature",
+  "hp": 450,
+  "atk": 38,
+  "speed": 0.7,
+  "traits": [
+   "40% on-hit Poison",
+   "Team heal"
+  ],
+  "awakening": {
+   "name": "Venom Butterfly",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Venom Butterfly",
+   "special": "Hexagon Sting",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 127,
+    "target": "One enemy",
+    "effects": [
+     "On attack → POISON (1.5% max HP/s, 6s)",
+     "On hit → 30% chance of WEAKEN (25%, 5s)"
+    ],
+    "bonus": "Team heal 20%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3089,
+      257,
+      176
+     ],
+     [
+      80,
+      3953,
+      329,
+      225
+     ]
+    ],
+    "stats": {
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Butterfly Waltz: Whim",
+  "passive": "Wisteria Poison",
+  "checked": true,
+  "sprite": "butterflyswordswoman.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 34,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 40% chance of POISON (1% max HP/s, 6s)"
+   ],
+   "bonus": "Team heal 12%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     450,
+     38,
+     26
+    ],
+    [
+     60,
+     2574,
+     215,
+     147
+    ]
+   ],
+   "stats": {
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "flower-mage",
+  "name": "Flower Mage",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Healer",
+  "element": "Nature",
+  "hp": 450,
+  "atk": 38,
+  "speed": 0.7,
+  "traits": [
+   "Heal-over-time aura"
+  ],
+  "awakening": {
+   "name": "Flower Princess Mage",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Princess Flower Garden",
+   "special": "Princess Flower Garden",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "On hit → 30% chance of SLOW (40%, 4s)",
+     "Team healing per second → 10.6% ATK"
+    ],
+    "bonus": "Slow · Team heal 25%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3089,
+      257,
+      176
+     ],
+     [
+      80,
+      3953,
+      329,
+      225
+     ]
+    ],
+    "stats": {
+     "hp": 540,
+     "attack": 45,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Healing Flower Cradle",
+  "passive": "Healing Flower Cradle",
+  "checked": true,
+  "sprite": "flowermage.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 51,
+   "target": "All enemies",
+   "effects": [
+    "Team healing per second → 5.3% ATK"
+   ],
+   "bonus": "Team heal 18%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     450,
+     38,
+     26
+    ],
+    [
+     60,
+     2574,
+     215,
+     147
+    ]
+   ],
+   "stats": {
+    "hp": 450,
+    "attack": 33,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "golden-marksman",
+  "name": "Golden Marksman",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Ranged",
+  "element": "Fire",
+  "hp": 425,
+  "atk": 60,
+  "speed": 0.94,
+  "traits": [
+   "+10% crit",
+   "AoE Skill"
+  ],
+  "corrected": true,
+  "awakening": {
+   "name": "Phoenix Marksman",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "special": "Hawk's Eye",
+   "passive": "Hawk's Eye",
+   "combat": {
+    "role": "DPS",
+    "ratio": 114,
+    "interval": "1.72",
+    "hits": 1,
+    "power": 286,
+    "target": "One enemy",
+    "effects": [
+     "+15% Crit",
+     "Opening hit each wave → +150% damage"
+    ],
+    "levels": [
+     [
+      60,
+      2917,
+      412,
+      281
+     ],
+     [
+      80,
+      3733,
+      527,
+      360
+     ]
+    ],
+    "stats": {
+     "hp": 510,
+     "attack": 72,
+     "speed": 0.58,
+     "speedCap": 0.93,
+     "crit": 20,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "goldenmarksman.png",
+  "passive": "Steady Aim",
+  "special": "Covering Fire",
+  "combat": {
+   "role": "DPS",
+   "ratio": 80,
+   "interval": "1.21",
+   "hits": 2,
+   "power": 54,
+   "target": "All enemies",
+   "effects": [
+    "+10% Crit"
+   ],
+   "levels": [
+    [
+     1,
+     425,
+     60,
+     41
+    ],
+    [
+     60,
+     2431,
+     343,
+     235
+    ]
+   ],
+   "stats": {
+    "hp": 425,
+    "attack": 60,
+    "speed": 0.83,
+    "speedCap": 1.33,
+    "crit": 15,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "checker-gunner",
+  "name": "Checker Gunner",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Ranged",
+  "element": "Fire",
+  "hp": 425,
+  "atk": 60,
+  "speed": 0.8,
+  "traits": [
+   "Every 6th hit +80% ATK"
+  ],
+  "corrected": true,
+  "awakening": {
+   "name": "Bullet Squad Gunner",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "special": "Golden Squad Frenzy",
+   "passive": "Bullet Squad Relay",
+   "combat": {
+    "role": "DPS",
+    "ratio": 89,
+    "interval": "1.33",
+    "hits": 3,
+    "power": 86,
+    "target": "All enemies",
+    "effects": [
+     "Every 6th hit → +100% ATK to every enemy"
+    ],
+    "levels": [
+     [
+      60,
+      2917,
+      412,
+      281
+     ],
+     [
+      80,
+      3733,
+      527,
+      360
+     ]
+    ],
+    "stats": {
+     "speed": 0.75,
+     "speedCap": 1.2,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "checkergunner.png",
+  "passive": "Six Pistols",
+  "special": "Bullet Squad Relay",
+  "combat": {
+   "role": "DPS",
+   "ratio": 89,
+   "interval": "1.33",
+   "hits": 1,
+   "power": 59,
+   "target": "All enemies",
+   "effects": [
+    "Every 6th hit → +80% ATK"
+   ],
+   "levels": [
+    [
+     1,
+     425,
+     60,
+     41
+    ],
+    [
+     60,
+     2431,
+     343,
+     235
+    ]
+   ],
+   "stats": {
+    "speed": 0.75,
+    "speedCap": 1.2,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "goggle-slinger",
+  "name": "Goggle Slinger",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Ranged",
+  "element": "Nature",
+  "hp": 425,
+  "atk": 60,
+  "speed": 0.84,
+  "traits": [
+   "20% on-hit Blind"
+  ],
+  "awakening": {
+   "name": "Vine Dragon Slinger",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Pop Green: Trampolia",
+   "special": "Green Shot: Vine Dragon",
+   "combat": {
+    "role": "DPS",
+    "ratio": 80,
+    "interval": "1.21",
+    "hits": 2,
+    "power": 86,
+    "target": "All enemies",
+    "effects": [
+     "On hit → 35% chance of BLIND (50%, 4s)",
+     "On hit → 25% chance of SLOW (40%, 4s)"
+    ],
+    "levels": [
+     [
+      60,
+      2917,
+      412,
+      281
+     ],
+     [
+      80,
+      3733,
+      527,
+      360
+     ]
+    ],
+    "stats": {
+     "hp": 510,
+     "attack": 72,
+     "speed": 0.83,
+     "speedCap": 1.33,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Flame Bird Shot",
+  "passive": "Tabasco Star",
+  "checked": true,
+  "sprite": "goggleslinger.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 85,
+   "interval": "1.27",
+   "hits": 1,
+   "power": 85,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 20% chance of BLIND (50%, 3s)"
+   ],
+   "levels": [
+    [
+     1,
+     425,
+     60,
+     41
+    ],
+    [
+     60,
+     2431,
+     343,
+     235
+    ]
+   ],
+   "stats": {
+    "hp": 425,
+    "attack": 60,
+    "speed": 0.79,
+    "speedCap": 1.26,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "scarlet-sharpshooter",
+  "name": "Scarlet Sharpshooter",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Ranged",
+  "element": "Fire",
+  "hp": 425,
+  "atk": 60,
+  "speed": 0.6,
+  "traits": [
+   "AoE Skill",
+   "Short Burn chance"
+  ],
+  "awakening": {
+   "name": "Phoenix Sharpshooter",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Phoenix Rounds",
+   "special": "Phoenix Strafe",
+   "combat": {
+    "role": "DPS",
+    "ratio": 119,
+    "interval": "1.78",
+    "hits": 2,
+    "power": 132,
+    "target": "All enemies",
+    "effects": [
+     "On hit → 50% chance of BURN (6% ATK/s, 5s)",
+     "+15% damage against BURN"
+    ],
+    "levels": [
+     [
+      60,
+      2917,
+      412,
+      281
+     ],
+     [
+      80,
+      3733,
+      527,
+      360
+     ]
+    ],
+    "stats": {
+     "hp": 510,
+     "attack": 72,
+     "speed": 0.56,
+     "speedCap": 0.9,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Spiral Buster",
+  "passive": "Explosive Rounds",
+  "checked": true,
+  "sprite": "scarletsharpshooter.png",
+  "combat": {
+   "role": "DPS",
+   "ratio": 119,
+   "interval": "1.78",
+   "hits": 1,
+   "power": 119,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 25% chance of BURN (5% ATK/s, 5s)"
+   ],
+   "levels": [
+    [
+     1,
+     425,
+     60,
+     41
+    ],
+    [
+     60,
+     2431,
+     343,
+     235
+    ]
+   ],
+   "stats": {
+    "hp": 425,
+    "attack": 60,
+    "speed": 0.56,
+    "speedCap": 0.9,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "black-leg-cook",
+  "name": "Black Leg Cook",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Fighter",
+  "element": "Fire",
+  "hp": 500,
+  "atk": 50,
+  "speed": 0.76,
+  "traits": [
+   "Short on-hit Burn"
+  ],
+  "awakening": {
+   "name": "Ifrit Leg Cook",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Ifrit Jambe",
+   "special": "Inferno Leg: Heavy Cut",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "+15% ATK speed",
+     "On attack → BURN (6% ATK/s, 5s)"
+    ],
+    "attack": "Ifrit Jambe",
+    "levels": [
+     [
+      60,
+      3432,
+      343,
+      235
+     ],
+     [
+      80,
+      4392,
+      439,
+      300
+     ]
+    ],
+    "stats": {
+     "hp": 600,
+     "attack": 60,
+     "speed": 0.82,
+     "speedCap": 1.3,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Blazing Leg",
+  "passive": "Diable Jambe",
+  "checked": true,
+  "sprite": "blacklegcook.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "On hit → 25% chance of BURN (5% ATK/s, 5s)"
+   ],
+   "attack": "Collier Shoot",
+   "levels": [
+    [
+     1,
+     500,
+     50,
+     34
+    ],
+    [
+     60,
+     2860,
+     286,
+     195
+    ]
+   ],
+   "stats": {
+    "hp": 500,
+    "attack": 50,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "boar-swordsman",
+  "name": "Boar Swordsman",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Fighter",
+  "element": "Nature",
+  "hp": 500,
+  "atk": 50,
+  "speed": 0.76,
+  "traits": [
+   "Splash basic hits",
+   "AoE Skill"
+  ],
+  "awakening": {
+   "name": "Beast King",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Beast King",
+   "special": "Sixth Tusk: Saw Bite",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 116,
+    "target": "All enemies",
+    "effects": [
+     "On hit → 30% chance of BLEED (8% ATK/s, 4s)",
+     "Second target → 60% damage"
+    ],
+    "attack": "Spatial Awareness",
+    "levels": [
+     [
+      60,
+      3432,
+      343,
+      235
+     ],
+     [
+      80,
+      4392,
+      439,
+      300
+     ]
+    ],
+    "stats": {
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Fifth Tusk: Wild Slashes",
+  "passive": "Spatial Awareness",
+  "checked": true,
+  "sprite": "boarswordsman.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 93,
+   "target": "All enemies",
+   "effects": [
+    "Second target → 30% damage"
+   ],
+   "attack": "Beast Breathing",
+   "levels": [
+    [
+     1,
+     500,
+     50,
+     34
+    ],
+    [
+     60,
+     2860,
+     286,
+     195
+    ]
+   ],
+   "stats": {
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "checkered-swordsman",
+  "name": "Checkered Swordsman",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Fighter",
+  "element": "Fire",
+  "hp": 500,
+  "atk": 50,
+  "speed": 0.76,
+  "traits": [
+   "+20% vs enemies under half HP"
+  ],
+  "awakening": {
+   "name": "Sun Dance Swordsman",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "special": "Sun Dragon Dance",
+   "passive": "Sunfire Dance",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 116,
+    "target": "All enemies",
+    "effects": [
+     "On hit → 30% chance of BURN (5% ATK/s, 5s)",
+     "+35% damage against targets under 50% HP"
+    ],
+    "attack": "Hinokami Kagura",
+    "levels": [
+     [
+      60,
+      3432,
+      343,
+      235
+     ],
+     [
+      80,
+      4392,
+      439,
+      300
+     ]
+    ],
+    "stats": {
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "checkeredswordsman",
+  "passive": "Scent of the Gap",
+  "special": "Water Style: Endless Current",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 93,
+   "target": "All enemies",
+   "effects": [
+    "+20% damage against targets under 50% HP"
+   ],
+   "attack": "Water Breathing",
+   "levels": [
+    [
+     1,
+     500,
+     50,
+     34
+    ],
+    [
+     60,
+     2860,
+     286,
+     195
+    ]
+   ],
+   "stats": {
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "jungle-boy",
+  "name": "Jungle Boy",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Fighter",
+  "element": "Nature",
+  "hp": 500,
+  "atk": 50,
+  "speed": 0.76,
+  "traits": [
+   "Every 4th hit +100% ATK"
+  ],
+  "awakening": {
+   "name": "Grown-Up Hunter",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Adult Form",
+   "special": "Grown-Up Form: Final Rock",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "Every 4th hit → +250% ATK"
+    ],
+    "levels": [
+     [
+      60,
+      3432,
+      343,
+      235
+     ],
+     [
+      80,
+      4392,
+      439,
+      300
+     ]
+    ],
+    "stats": {
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Ready.. Set.. Rock!",
+  "passive": "Stonebreak Fist",
+  "checked": true,
+  "sprite": "jungleboy.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "Every 4th hit → +100% ATK"
+   ],
+   "attack": "Jajanken",
+   "levels": [
+    [
+     1,
+     500,
+     50,
+     34
+    ],
+    [
+     60,
+     2860,
+     286,
+     195
+    ]
+   ],
+   "stats": {
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "pink-brawler",
+  "name": "Pink Brawler",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Fighter",
+  "element": "Dark",
+  "hp": 500,
+  "atk": 50,
+  "speed": 0.76,
+  "traits": [
+   "Hits echo for +20%"
+  ],
+  "awakening": {
+   "name": "Black Flash Brawler",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "special": "Dark Spark x4",
+   "passive": "Black Flash",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 2,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "On hit → 15% chance of +150% damage",
+     "Delayed repeat hit → +25%"
+    ],
+    "levels": [
+     [
+      60,
+      3432,
+      343,
+      235
+     ],
+     [
+      80,
+      4392,
+      439,
+      300
+     ]
+    ],
+    "stats": {
+     "hp": 600,
+     "attack": 60,
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "pinkbrawler.png",
+  "passive": "Divergent Fist",
+  "special": "Dark Spark",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 2,
+   "power": 186,
+   "target": "One enemy",
+   "effects": [
+    "Delayed repeat hit → +20%"
+   ],
+   "attack": "Divergent Fist",
+   "levels": [
+    [
+     1,
+     500,
+     50,
+     34
+    ],
+    [
+     60,
+     2860,
+     286,
+     195
+    ]
+   ],
+   "stats": {
+    "hp": 500,
+    "attack": 50,
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "thunder-swordsman",
+  "name": "Thunder Swordsman",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Fighter",
+  "element": "Light",
+  "hp": 500,
+  "atk": 50,
+  "speed": 0.76,
+  "traits": [
+   "+150% first attack each wave"
+  ],
+  "awakening": {
+   "name": "Thunder God",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Thunder God",
+   "special": "Seventh Stance: Blazing Thunder Dragon",
+   "combat": {
+    "role": "Balanced",
+    "ratio": 93,
+    "interval": "1.4",
+    "hits": 1,
+    "power": 233,
+    "target": "One enemy",
+    "effects": [
+     "On hit → 15% chance of STUN (0.8s)",
+     "Opening hit each wave → +300% damage"
+    ],
+    "attack": "Thunderclap and Flash",
+    "levels": [
+     [
+      60,
+      3432,
+      343,
+      235
+     ],
+     [
+      80,
+      4392,
+      439,
+      300
+     ]
+    ],
+    "stats": {
+     "speed": 0.72,
+     "speedCap": 1.15,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Thunder Flash: Six Steps",
+  "passive": "Sleeping Thunder",
+  "checked": true,
+  "sprite": "thunderswordsman.png",
+  "combat": {
+   "role": "Balanced",
+   "ratio": 93,
+   "interval": "1.4",
+   "hits": 1,
+   "power": 62,
+   "target": "All enemies",
+   "effects": [
+    "Opening hit each wave → +150% damage"
+   ],
+   "levels": [
+    [
+     1,
+     500,
+     50,
+     34
+    ],
+    [
+     60,
+     2860,
+     286,
+     195
+    ]
+   ],
+   "stats": {
+    "speed": 0.72,
+    "speedCap": 1.15,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "bamboo-demon-girl",
+  "name": "Bamboo Demon Girl",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Healer",
+  "element": "Fire",
+  "hp": 450,
+  "atk": 38,
+  "speed": 0.7,
+  "traits": [
+   "Self-regen",
+   "Burn chance"
+  ],
+  "awakening": {
+   "name": "Blood Blossom Demon",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "special": "Awakened Bursting Blood",
+   "passive": "Exploding Blood",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "On attack → BURN (5% ATK/s, 5s)",
+     "Regen 1.5% max HP/s",
+     "Healing cleanses debuffs"
+    ],
+    "bonus": "Team heal 25%",
+    "onHit": "Team heal 4%",
+    "levels": [
+     [
+      60,
+      3089,
+      257,
+      176
+     ],
+     [
+      80,
+      3953,
+      329,
+      225
+     ]
+    ],
+    "stats": {
+     "hp": 540,
+     "attack": 45,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "bamboodemongirl.png",
+  "passive": "Demon Regeneration",
+  "special": "Demon Art: Bursting Blood",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 51,
+   "target": "All enemies",
+   "effects": [
+    "On hit → 30% chance of BURN (5% ATK/s, 5s)",
+    "Regen 1% max HP/s"
+   ],
+   "bonus": "Team heal 15%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     450,
+     38,
+     26
+    ],
+    [
+     60,
+     2574,
+     215,
+     147
+    ]
+   ],
+   "stats": {
+    "hp": 450,
+    "attack": 33,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "verdant-healer",
+  "name": "Verdant Healer",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Healer",
+  "element": "Water",
+  "hp": 450,
+  "atk": 38,
+  "speed": 0.7,
+  "traits": [
+   "Entry team heal"
+  ],
+  "awakening": {
+   "name": "Namekian Guardian",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Guardian's Full Restore",
+   "special": "Guardian of the Lookout",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "+30% healing",
+     "Every 8s → heal lowest-HP teammate for 266% ATK"
+    ],
+    "bonus": "Team heal 30%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3089,
+      257,
+      176
+     ],
+     [
+      80,
+      3953,
+      329,
+      225
+     ]
+    ],
+    "stats": {
+     "hp": 540,
+     "attack": 45,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Green Sage Healing",
+  "passive": "Verdant Renewal",
+  "checked": true,
+  "sprite": "namekianhealer.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 102,
+   "target": "One enemy",
+   "effects": [
+    "+15% healing"
+   ],
+   "bonus": "Team heal 20%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     450,
+     38,
+     26
+    ],
+    [
+     60,
+     2574,
+     215,
+     147
+    ]
+   ],
+   "stats": {
+    "hp": 450,
+    "attack": 33,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "reverse-cursed-doctor",
+  "name": "Reverse Cursed Doctor",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Healer",
+  "element": "Light",
+  "hp": 450,
+  "atk": 38,
+  "speed": 0.7,
+  "traits": [
+   "Entry team heal"
+  ],
+  "awakening": {
+   "name": "Chief Cursed Doctor",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "RCT Output",
+   "special": "Output Overdrive",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "+20% healing",
+     "Every 4s → heal lowest-HP teammate for 79.8% ATK"
+    ],
+    "bonus": "Team heal 25%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3089,
+      257,
+      176
+     ],
+     [
+      80,
+      3953,
+      329,
+      225
+     ]
+    ],
+    "stats": {
+     "hp": 540,
+     "attack": 45,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Reverse Energy Healing",
+  "passive": "Reverse Cursed Technique",
+  "checked": true,
+  "sprite": "reversecurseddoctor.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 51,
+   "target": "All enemies",
+   "effects": [
+    "+15% healing"
+   ],
+   "bonus": "Team heal 18%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     450,
+     38,
+     26
+    ],
+    [
+     60,
+     2574,
+     215,
+     147
+    ]
+   ],
+   "stats": {
+    "hp": 450,
+    "attack": 33,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "twilight-nun",
+  "name": "Twilight Nun",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Healer",
+  "element": "Light",
+  "hp": 450,
+  "atk": 38,
+  "speed": 0.7,
+  "traits": [
+   "Entry team heal"
+  ],
+  "awakening": {
+   "name": "Twilight Saint",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "passive": "Twilight Healing: Balance",
+   "special": "Twilight Healing: Balance",
+   "combat": {
+    "role": "Healer",
+    "ratio": 102,
+    "interval": "1.52",
+    "hits": 2,
+    "power": 64,
+    "target": "All enemies",
+    "effects": [
+     "+45% healing"
+    ],
+    "bonus": "Team heal 28%",
+    "onHit": "Heal 4%",
+    "levels": [
+     [
+      60,
+      3089,
+      257,
+      176
+     ],
+     [
+      80,
+      3953,
+      329,
+      225
+     ]
+    ],
+    "stats": {
+     "hp": 540,
+     "attack": 45,
+     "speed": 0.66,
+     "speedCap": 1.05,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "special": "Twilight Healing",
+  "passive": "Twilight Healing",
+  "checked": true,
+  "sprite": "twilightnun.png",
+  "combat": {
+   "role": "Healer",
+   "ratio": 102,
+   "interval": "1.52",
+   "hits": 1,
+   "power": 102,
+   "target": "One enemy",
+   "effects": [
+    "+25% healing",
+    "No self-healing"
+   ],
+   "bonus": "Team heal 20%",
+   "onHit": "Team heal 3%",
+   "levels": [
+    [
+     1,
+     450,
+     38,
+     26
+    ],
+    [
+     60,
+     2574,
+     215,
+     147
+    ]
+   ],
+   "stats": {
+    "hp": 450,
+    "attack": 33,
+    "speed": 0.66,
+    "speedCap": 1.05,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ },
+ {
+  "id": "sand-ninja",
+  "name": "Sand Ninja",
+  "rarity": "Rare",
+  "stars": 3,
+  "role": "Tank",
+  "element": "Nature",
+  "hp": 750,
+  "atk": 35,
+  "speed": 0.64,
+  "traits": [
+   "20% HP shield at wave start"
+  ],
+  "awakening": {
+   "name": "Sand Spirit Guardian",
+   "stars": 4,
+   "cost": "3,000 Gems",
+   "special": "Desert Tidal Wave",
+   "passive": "Ultimate Sand Defense",
+   "combat": {
+    "role": "Tank",
+    "ratio": 110,
+    "interval": "1.65",
+    "hits": 2,
+    "power": 138,
+    "target": "All enemies",
+    "effects": [
+     "Wave start → shield 35% max HP",
+     "Wave start → team shield 10% max HP"
+    ],
+    "levels": [
+     [
+      60,
+      5148,
+      240,
+      164
+     ],
+     [
+      80,
+      6588,
+      307,
+      210
+     ]
+    ],
+    "stats": {
+     "hp": 900,
+     "attack": 42,
+     "speed": 0.61,
+     "speedCap": 0.97,
+     "crit": 5,
+     "critCap": 60,
+     "energy": 25,
+     "energyCap": 40,
+     "specialMultiplier": 1,
+     "lifesteal": 0,
+     "lifestealCap": 15,
+     "defense": 0,
+     "defenseCap": 75,
+     "dodge": 0,
+     "dodgeCap": 40
+    }
+   }
+  },
+  "checked": true,
+  "sprite": "sandninja",
+  "passive": "Sand Shield",
+  "special": "Sand Tomb + Sand Crush",
+  "combat": {
+   "role": "Tank",
+   "ratio": 110,
+   "interval": "1.65",
+   "hits": 1,
+   "power": 220,
+   "target": "One enemy",
+   "effects": [
+    "Wave start → shield 20% max HP"
+   ],
+   "levels": [
+    [
+     1,
+     750,
+     35,
+     24
+    ],
+    [
+     60,
+     4290,
+     200,
+     137
+    ]
+   ],
+   "stats": {
+    "hp": 750,
+    "attack": 35,
+    "speed": 0.61,
+    "speedCap": 0.97,
+    "crit": 5,
+    "critCap": 60,
+    "energy": 25,
+    "energyCap": 40,
+    "specialMultiplier": 1,
+    "lifesteal": 0,
+    "lifestealCap": 15,
+    "defense": 0,
+    "defenseCap": 75,
+    "dodge": 0,
+    "dodgeCap": 40
+   }
+  }
+ }
+]
